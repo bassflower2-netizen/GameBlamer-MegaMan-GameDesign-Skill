@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 – 2026-12-24
+- Classic Design-DNA als titelübergreifende, differenzierte Synthese mit sieben Entwicklungsfragen und fünf zeitlichen Entscheidungsebenen.
+- 14 zusätzliche Quellen, darunter gelesene Entwicklerpassagen zu MM9/10, Shovel Knight, 20XX, MM11 und MM5-Handbuchtranskription.
+- Vergleich weiterer Side-Scroller, sieben Transferexperimente, DD01–DD20; neue Selektoren und Strukturprüfungen.
+- Keine Spielmessung und keine Engine-Verifizierung; Referenzquellen von eigenen Transferhypothesen getrennt.
+
 ## 0.4.0 – 2026-12-24
 - Vertiefte Side-Shooter-Planung: Stage-Rhythmus, gemessene Sprunghülle, Gegnerrollen, Encounter-Zellen, Bedrohungsbudgets, Kampf und Boss-/Checkpoint-Flow; acht zusätzliche Transferexperimente.
 - 30 neue Quellen (P27–P49, D08–D14) mit Schwerpunkt offizielle UE 5.9-Dokumentation und Entwicklerberichte; Auszüge/Fundstellen, keine eigene Engine-Messung.

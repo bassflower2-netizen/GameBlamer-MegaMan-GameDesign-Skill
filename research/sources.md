@@ -145,3 +145,24 @@ Evidenz: offizielle Herstellerdokumentation (A), Entwicklerbeiträge (D). Die Qu
 | P47 | https://dev.epicgames.com/documentation/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?lang=pl | A; UE 5.9 Windows-C++-Toolchain und VS-Workloads |
 | P48 | https://dev.epicgames.com/documentation/unreal-engine/hardware-and-software-specifications-for-unreal-engine | A; UE 5.9 Entwicklungsanforderungen, kein Leistungsversprechen |
 | P49 | https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project?lang=de | A; UE 5.9 Build, Cook, Stage und Packaging |
+
+## Vertiefung: klassische Design-DNA und vergleichbare Spiele (2026-12-24)
+
+Relektüre D01 (Kitamura, Abschnitt Level Design and Replayability) und D05 (Oda/Tsuchiya, Abschnitte Boss/Stage, Art, Gear-Kombination) anhand zugänglicher Textpassagen. Entwicklererinnerungen belegen Entscheidungen und Absichten, keine allgemeingültige Erfolgsformel. Nachfolgend weitere gelesene Abschnitte bzw. Suchauszüge, wie angegeben. Mechanische Transferregeln und Experimente sind eigene Entwürfe; keine Levelkarten oder Originalparameter übernommen.
+
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| D15 | https://shmuplations.com/mm9and10/ | D; übersetzte Interviews, Abschnitte zur Schwierigkeit von MM9/10 und Easy-Modus (gelesen) |
+| D16 | https://shmuplations.com/megaman9/ | D; übersetztes Mitarbeiterinterview aus Begleittexten, Inafune/Onishi/Background Design (gelesene Passagen); einfache Silhouetten und Projektilkontrast |
+| D17 | https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-1-5/ | D; Yacht Club Games, Game-wide Planning; Suchauszug |
+| D18 | https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-2-5/ | D; Yacht Club Games, Plotting Rooms & Encounters und Ramping (gelesene Passagen); Mikro-/Makrorhythmus |
+| D19 | https://www.yachtclubgames.com/blog/specter-of-torment-level-design-deep-dive-4-5/ | D; Timing- und Background-Art-Pass (gelesen); visuelle Kommunikation und Iteration |
+| D20 | https://www.yachtclubgames.com/blog/check-point-design/ | D; Iteration des Checkpoint-Systems von Shovel Knight (gelesene Passagen); sichtbare Rücksetzpunkte, Frustrationsreduktion |
+| D21 | https://www.gamedeveloper.com/design/crafting-the-visuals-of-i-20xx-i-for-maximum-comprehensibility | D/C; Entwicklerinterview, Parseable at a glance (Passage gelesen); Lesbarkeit unter Zeitdruck |
+| D22 | https://www.gamedeveloper.com/business/making-20xx-listening-well-and-lucking-out | D; Entwicklerpostmortem, Einleitung (Suchauszug); prozedurale Action und Iteration, keine Qualitätsmessung |
+| D23 | https://nintendoeverything.com/mega-man-11-devs-on-how-capcom-brought-back-the-series-visual-style-double-gear-system-difficulty-future-more/3/ | D/C; übersetztes Interview, Verbindung Boss/Welt/Waffe (gelesen); nicht exakte Reproduktion |
+| D24 | https://nintendoeverything.com/mega-man-11-devs-on-how-capcom-brought-back-the-series-visual-style-double-gear-system-difficulty-future-more/2/ | D/C; Interviewabschnitt Gear-System (Suchauszug); Zugang ohne trivialisierte Kernherausforderung |
+| D25 | https://www.siliconera.com/mighty-9-developer-inti-creates-develop-games/ | D/C; berichtete Aizu-Aussage zu Produktionsreihenfolge und Vertical Slice (Suchauszug) |
+| P50 | https://www.vgmuseum.com/mrp/manual-mm5.htm | A (Transkription); US-NES-Handbuch, S. 9–13, Waffen/Hilfsgeräte/optionale Sammlung/Ressourcen; Textpassagen gelesen |
+| P51 | https://gunvolt.com/en/GV2/character/ | A; Inti Creates, Waffen-/Zielmarkierungsbeziehung; Suchauszug |
+| P52 | https://www.gunvolt.com/en/GV1/steam/update00.html | A; Steam-Varianten und optionale Score-/Speedrun-Modi; Suchauszug, versionsspezifisch |

@@ -18,7 +18,10 @@ MODULES = {
     "cl10": ["research/classic/CL10-mega-man-10.md"],
     "cl11": ["research/classic/CL11-mega-man-11.md"],
     "classic-full": ["research/classic/full-comparison.md", "rules/classic-full.md", "rules/classic-early.md"],
-    "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "rules/shooter-production.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
+    "classic-depth": ["research/classic/design-dna.md", "rules/design-depth.md"],
+    "genre-design": ["research/genre-comparison.md", "rules/design-depth.md"],
+    "production-depth": ["rules/design-depth.md"],
+    "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "rules/shooter-production.md", "rules/design-depth.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
     "shooter-level": ["research/sidescroller-encounters.md", "rules/shooter-production.md"],
     "shooter-gameplay": ["engine/ue59-gameplay.md", "rules/shooter-production.md"],
     "shooter-build": ["engine/ue59-production.md", "rules/shooter-production.md"],
@@ -42,7 +45,7 @@ MODULES = {
     "qa": ["tests/acceptance.md"],
     "qwen": ["exports/qwen-lm-studio.md"],
 }
-SERIES = {f"cl{i:02d}" for i in range(1, 12)} | {"classic-full", "sidescroll", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
+SERIES = {"classic-depth", "genre-design"} | {f"cl{i:02d}" for i in range(1, 12)} | {"classic-full", "sidescroll", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
 
 def select(topics):
     invalid = set(topics) - MODULES.keys()
