@@ -1,0 +1,19 @@
+{
+  "schema":1,"source":"synthetic","build_id":"fixture-only","map":"neutral-test","profile":"neutral","unit":"cm","plane_y":0,
+  "bounds":{"xmin":-50,"xmax":1000,"zmin":-200,"zmax":400},
+  "policy":{"radius":20,"height":80,"horizontal_margin":8,"hazard_margin":5,"max_step":0,"min_runup":35,
+    "bands":[{"min_dz":-80,"max_dz":0,"max_dx":290},{"min_dz":0,"max_dz":40,"max_dx":250}]},
+  "platforms":[
+    {"id":"start","rect":[0,240,-30,0],"anchor":120,"required":true,"actor":"Synthetic_Start"},
+    {"id":"bridge","rect":[360,540,10,40],"anchor":410,"required":true,"actor":"Synthetic_Bridge"},
+    {"id":"goal","rect":[665,950,-30,0],"anchor":730,"required":true,"actor":"Synthetic_Goal"}
+  ],
+  "blockers":[{"id":"wall","rect":[570,610,200,300],"actor":"Synthetic_Wall"}],
+  "hazards":[{"id":"pit","rect":[240,360,-120,-50],"actor":"Synthetic_Pit"}],
+  "checkpoints":[{"id":"cp_start","platform":"start","x":120},{"id":"cp_bridge","platform":"bridge","x":410}],
+  "start":"start","goal":"goal",
+  "links":[
+    {"id":"first","from":"start","to":"bridge","kind":"jump","path":[[120,0],[205,0],[285,118],[410,40]],"takeoff_index":1},
+    {"id":"second","from":"bridge","to":"goal","kind":"jump","path":[[410,40],[500,40],[605,116],[730,0]],"takeoff_index":1}
+  ]
+}

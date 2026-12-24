@@ -254,3 +254,10 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 |---|---|---|
 | P106 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/EMontageNotifyTickType__Type | UE5.9 MontageNotifyTickType Queued und BranchingPoint |
 | P107 | https://dev.epicgames.com/documentation/unreal-engine/random-streams-in-unreal-engine?application_version=5.9 | UE5.9 Random Streams, seedbasierte wiederholbare Zufallszahlen |
+
+## Layout-Export und Geometrie (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P108 | https://dev.epicgames.com/documentation/unreal-engine/simple-versus-complex-collision-in-unreal-engine?lang=en-US | UE5.9 Simple und Complex Collision, Settings und Query-Verhalten |
+| P109 | https://dev.epicgames.com/documentation/unreal-engine/scripting-and-automating-the-unreal-editor | UE5.9 Editor-Scripting via Blueprint/Python, Automatisierung |
+| P110 | https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/EditorScriptingUtilities/UEditorLevelLibrary/GetAllLevelActor- | UE5.9 GetAllLevelActorsComponents, nur geladene Editor-Komponenten und Deprecation-Hinweis |

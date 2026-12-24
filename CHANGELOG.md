@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.14.0 – 2026-12-24
+- Layout-Lab: konservatives statisches X/Z-Screening, Graph, Anlauf und kombinierte Hülle, kontinuierliche Segmentprüfung und Checkpoint-Freiheit; 25 Modelltests und acht echte QA-Fälle.
+- P108–P110, Selektor und CI. Keine reale UE-Map-/Physics-Messung.
+
 ## v0.13.0 – 2026-12-24
 - Combat Runtime Lab: eigener Attack-State-Vertrag, geordnete Ereignis-Capture und 28 synthetische Ledger-Prüfungen; RT01–RT10 echte Projektabnahme.
 - Quellen P106/P107, Selektor und CI. Kein realer Combat-/Render-Test.
