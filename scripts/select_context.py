@@ -22,6 +22,8 @@ MODULES = {
     "genre-design": ["research/genre-comparison.md", "rules/design-depth.md"],
     "ue-runtime": ["engine/ue59-runtime-recipes.md", "rules/design-depth.md"],
     "ue-verify": ["engine/ue59-verification.md", "tests/shooter-production-protocol.md"],
+    "combat-depth": ["research/combat-balance.md", "rules/combat-depth.md", "examples/neutral-balance.json"],
+    "art-pipeline": ["engine/ue59-art-pipeline.md", "rules/presentation.md"],
     "production-depth": ["rules/design-depth.md"],
     "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "rules/shooter-production.md", "rules/design-depth.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
     "shooter-level": ["research/sidescroller-encounters.md", "rules/shooter-production.md"],
@@ -39,15 +41,15 @@ MODULES = {
     "spinoffs": ["research/spinoffs.md"],
     "research": ["research/methodology.md", "research/catalog.tsv", "research/catalog-notes.md", "research/sources.md"],
     "movement": ["rules/movement.md"],
-    "combat": ["rules/combat-boss.md"],
-    "boss": ["rules/combat-boss.md"],
+    "combat": ["rules/combat-boss.md", "rules/combat-depth.md"],
+    "boss": ["rules/combat-boss.md", "rules/combat-depth.md"],
     "levels": ["rules/levels-progression.md"],
     "presentation": ["rules/presentation.md"],
     "ue5": ["engine/unreal-engine-5.md"],
     "qa": ["tests/acceptance.md"],
     "qwen": ["exports/qwen-lm-studio.md"],
 }
-SERIES = {"classic-depth", "genre-design"} | {f"cl{i:02d}" for i in range(1, 12)} | {"classic-full", "sidescroll", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
+SERIES = {"classic-depth", "genre-design", "combat-depth"} | {f"cl{i:02d}" for i in range(1, 12)} | {"classic-full", "sidescroll", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
 
 def select(topics):
     invalid = set(topics) - MODULES.keys()

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.0 – 2026-12-24
+- Combat-Balance-Lab, 12 überprüfbare Verträge CB01–CB12, synthetischer Boss-/Waffen-Zeitfensterprüfer mit 20 Gegenproben.
+- Eigenständige UE5.9 Art-Pipeline für Rig, Mesh, Pixel-Look, HUD, visuelle Nachweise; D26 und P76–P88 ergänzt.
+- Selektoren combat-depth und art-pipeline, Installations- und CI-Prüfungen aktualisiert. Keine Engine- oder menschlichen Playtests.
+
 ## 0.6.0 – 2026-12-24
 - 23 weitere offizielle API-/Dokumentationsfundstellen (P53–P75); zwei ältere API-Abrufe ausdrücklich versionsgebunden und lokal zu verifizieren.
 - UE5.9 Runtime-Rezepte: exakte Zuständigkeiten, Input-Kanten, Jump- und Dash-Verträge, Kamera, Collider/Sweep, Damage-Epoch, stabile Reward-IDs, sichere Saves und Cook-Referenzen.

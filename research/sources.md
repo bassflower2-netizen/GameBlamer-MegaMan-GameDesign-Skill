@@ -196,3 +196,22 @@ A: offizielle Epic-Dokumentation bzw. API-Referenz. Suchauszüge sind begrenzt; 
 | P73 | https://dev.epicgames.com/documentation/unreal-engine/screenshot-comparison-tool-in-unreal-engine?application_version=5.9 | UE 5.9; Screenshot-Functional-Test und kontrollierter Vergleich |
 | P74 | https://dev.epicgames.com/documentation/unreal-engine/write-cplusplus-tests-in-unreal-engine | UE 5.9; C++-Automation-Makros; Testtyp und Kontext |
 | P75 | https://dev.epicgames.com/documentation/unreal-engine/automation-driver-in-unreal-engine | UE 5.9; Desktop-Eingaben (Keyboard/Maus), weitergehende Controller-Unterstützung nicht behaupten |
+
+## Balance- und Art-Produktion (2026-12-24)
+D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind offizielle UE5.9-Dokumentationen. Die konkreten Bewertungen, Modellzahlen, Produktionsentscheidungen und Beispiele des Skills sind eigene Entwürfe. Keine empirische Bestätigung.
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| D26 | https://www.gamedeveloper.com/design/boss-battle-design-and-structure | Mike Stout, 2010; Boss als Anwendung erlernter Fähigkeiten, Vorbereitung von Angriffen, Thema und Verlauf; Abschnitt A Boss is a Test gelesen |
+| P76 | https://dev.epicgames.com/documentation/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine | Mesh, UVs, Animation, LODs im FBX-Workflow |
+| P77 | https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine | Animation und FBX-Version 2020.2 |
+| P78 | https://dev.epicgames.com/documentation/unreal-engine/fbx-import-options-reference-in-unreal-engine | Importoptionen für Meshes und Skel Meshes, Collision |
+| P79 | https://dev.epicgames.com/documentation/unreal-engine/fbx-material-pipeline-in-unreal-engine?application_version=5.9 | nur grundlegende Materialkonvertierung |
+| P80 | https://dev.epicgames.com/documentation/unreal-engine/skeletons-in-unreal-engine | Skeleton und Animation |
+| P81 | https://dev.epicgames.com/documentation/unreal-engine/modeling-mode-in-unreal-engine | Editierwerkzeuge für Geometrie, UV, Kollision |
+| P82 | https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-sockets-in-unreal-engine | Socket-Attachments |
+| P83 | https://dev.epicgames.com/documentation/unreal-engine/umg-anchors-in-unreal-engine-ui | UMG-Anchors |
+| P84 | https://dev.epicgames.com/documentation/unreal-engine/state-machines-in-unreal-engine?application_version=5.9 | AnimBP State Machines |
+| P85 | https://dev.epicgames.com/documentation/unreal-engine/paper-2d-setting-up-an-animation-state-machine-in-unreal-engine | alternative 2D-Flipbook-Zustände |
+| P86 | https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine | Texture-Filter, Mips, Streaming, Compression |
+| P87 | https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine | Eigenschaften und Grenzen ISM |
+| P88 | https://dev.epicgames.com/documentation/unreal-engine/dpi-scaling-in-unreal-engine | DPI-Skalierung und Kurve |

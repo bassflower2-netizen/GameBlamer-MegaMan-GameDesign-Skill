@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "roles": ["distance", "close", "group", "window"],
+  "weapons": [
+    {"id": "base", "damage": 4, "start_ms": 150, "interval_ms": 250, "speed_cm_s": 2000, "energy_cost": 0, "max_energy": null, "roles": [2, 2, 1, 2]},
+    {"id": "fan", "damage": 7, "start_ms": 170, "interval_ms": 450, "speed_cm_s": 1800, "energy_cost": 2, "max_energy": 12, "roles": [1, 3, 3, 1]},
+    {"id": "anchor", "damage": 14, "start_ms": 400, "interval_ms": 600, "speed_cm_s": 2200, "energy_cost": 3, "max_energy": 15, "roles": [3, 1, 0, 3]}
+  ],
+  "bosses": [
+    {"id": "neutral-test", "reward": "fan", "phases": [
+      {"id": "first", "hp": 45, "cycle_ms": 3000, "open_ms": 950, "distance_cm": 400, "telegraph_ms": 1000, "reaction_ms": 300, "escape_ms": 400, "margin_ms": 150},
+      {"id": "second", "hp": 25, "cycle_ms": 2600, "open_ms": 750, "distance_cm": 600, "telegraph_ms": 850, "reaction_ms": 300, "escape_ms": 320, "margin_ms": 150}
+    ]}
+  ]
+}

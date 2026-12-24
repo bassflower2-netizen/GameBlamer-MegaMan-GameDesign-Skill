@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.6.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.7.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -13,6 +13,11 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 
 ## Stand
 v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Combat Balance und Art Production (v0.7.0)
+- [Combat Balance Lab](research/combat-balance.md), [12 Verträge CB01–CB12](rules/combat-depth.md): Boss-Zeitfenster, Waffenrollen, Ressourcen, Difficulty, Messblatt.
+- [UE5.9 Art-Pipeline](engine/ue59-art-pipeline.md): eigenes 3D-Mesh/Rig, FBX-Import, Pixel-Look, modularer Levelbau, UMG und visuelles Gate.
+- Synthetisches Timing-Modell: python scripts/check_balance_contract.py --self-test und --balance examples/neutral-balance.json. Keine Engine-Ausführung. Selektoren combat-depth und art-pipeline.
 
 ## UE5.9 Runtime und tatsächliche Testnachweise (v0.6.0)
 - [Runtime-Rezepte](engine/ue59-runtime-recipes.md): Migration, Zustand, Eingabe, mathematische Jump-Startschätzung, Kamera, Sweep, HitResolver, Save, Reward, Actor-Lebenszeiten. API-nahe **unkompilierte Referenzen**, lokal verifizieren.
@@ -47,7 +52,7 @@ v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Pro
 - [Gesamtsynthese](research/classic/full-comparison.md) · [Classic-Regeln F01–F16](rules/classic-full.md) · [Side-Scrolling-Forschung](research/sidescrolling.md) · [Kamera-Regeln S01–S18](rules/sidescrolling.md) · [16 Abnahmetests](tests/sidescrolling-protocol.md)
 - [Vergleich](research/classic/early-comparison.md) · [16 Regeln](rules/classic-early.md) · [Testprotokoll](tests/classic-early-protocol.md)
 - Qwen/Glimmer: `python scripts/select_context.py cl11` oder `python scripts/select_context.py classic-full sidescroll ue5 qa`. Für direkte Implementierung ohne Forschungsballast: `python scripts/select_context.py prototype`.
-- Für Bionic: installierten Snapshot kontrolliert durch v0.6.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
+- Für Bionic: installierten Snapshot kontrolliert durch v0.7.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
 
 ## Roadmap
 1. Classic 1–11 quellenbasiert analysiert. Projektfokus aktuell Classic und moderner 2.5D-Sidescroller; als Nächstes eigener spielbarer Graybox-Vertikalschnitt und echte Tests nach G0–G5, erst dann Ausbau G6.

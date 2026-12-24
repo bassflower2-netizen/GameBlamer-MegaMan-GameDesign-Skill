@@ -43,6 +43,9 @@ def main():
     assert "engine/ue59-runtime-recipes.md" in select(["ue-runtime"])
     assert "engine/ue59-verification.md" in select(["ue-verify"])
     assert (ROOT / "scripts/check_ue_test_log.py").is_file()
+    assert "research/combat-balance.md" in select(["combat-depth"])
+    assert "engine/ue59-art-pipeline.md" in select(["art-pipeline"])
+    assert (ROOT / "scripts/check_balance_contract.py").is_file()
     assert not any(p.startswith("research/") for p in prototype)
     for topic, mandatory in {
         "shooter-level": "research/sidescroller-encounters.md",
@@ -59,7 +62,8 @@ def main():
               "research/sidescrolling.md", "tests/sidescrolling-protocol.md", "engine/unreal-engine-5.md"]:
         assert p in full, p
     assert not any(p.startswith("research/classic/CL") for p in full)
-    for path, prefix, count in [("rules/design-depth.md", "DD", 20),
+    for path, prefix, count in [("rules/combat-depth.md", "CB", 12),
+                                ("rules/design-depth.md", "DD", 20),
                                 ("rules/classic-full.md", "F", 16),
                                 ("rules/sidescrolling.md", "S", 18),
                                 ("tests/sidescrolling-protocol.md", "SC", 16),
@@ -70,7 +74,7 @@ def main():
     source_keys = re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M)
     sources = set(source_keys)
     assert len(source_keys) == len(sources), "Duplicate source ID"
-    for path in ["engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
+    for path in ["research/combat-balance.md", "engine/ue59-art-pipeline.md", "engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
         source_mentions = set(re.findall(r"\b[PDR]\d{2}\b", (ROOT / path).read_text(encoding="utf-8")))
         assert source_mentions <= sources and len(source_mentions) >= 3, (path, source_mentions)
     with (ROOT / "research/catalog.tsv").open(encoding="utf-8", newline="") as fp:
