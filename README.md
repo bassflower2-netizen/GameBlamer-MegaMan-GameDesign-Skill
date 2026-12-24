@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.10.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.11.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,9 +12,14 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.10.0: alle elf Classic-Hauptspiele vertieft; 115 synthetische Selbsttests in sieben Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 181 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.11.0: alle elf Classic-Hauptspiele vertieft; 137 synthetische Selbsttests in acht Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 185 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Bewegungslabor (v0.11.0)
+- [Motion Lab](engine/ue59-motion-lab.md), ML01–ML08: Controller-/Sprung-/Stop-/Framerate-Tests mit dokumentiertem Capture.
+- python scripts/check_motion_trace.py --self-test; Beispiel: python scripts/check_motion_trace.py --trace examples/neutral-motion-trace.json --policy examples/neutral-motion-policy.json.
+- 22 neue synthetische Prüfungen, keine UE-Physikmessung; echte Messungen mit gesonderter Provenienz. Selektor motion-lab.
 
 ## Lokale Modelle – Kontext und Agentenprüfung (v0.10.0)
 - python scripts/prepare_context.py cl11 --describe: Modulgrößen und relevante IDs; python scripts/prepare_context.py cl11 --max-chars 32000 erzeugt vollständige Module mit den passenden Quellenzeilen, sofern das Zeichenbudget reicht. Zeichen sind keine Token.

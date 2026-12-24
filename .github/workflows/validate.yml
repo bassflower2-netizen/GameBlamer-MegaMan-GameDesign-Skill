@@ -42,3 +42,6 @@ jobs:
       - run: python scripts/prepare_context.py --self-test
       - run: python scripts/prepare_context.py cl11 --describe
       - run: python scripts/select_context.py agent-eval
+      - run: python scripts/select_context.py motion-lab
+      - run: python scripts/check_motion_trace.py --self-test
+      - run: python scripts/check_motion_trace.py --trace examples/neutral-motion-trace.json --policy examples/neutral-motion-policy.json

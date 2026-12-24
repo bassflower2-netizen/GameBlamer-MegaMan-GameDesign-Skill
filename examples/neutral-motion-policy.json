@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "profile": "neutral",
+  "rates": [
+    30,
+    60
+  ],
+  "min_repeats": 1,
+  "plane_y_cm": 0,
+  "max_plane_error_cm": 0.5,
+  "max_sample_gap_s": 0.04,
+  "level_floor_tolerance_cm": 1,
+  "stop_speed_cm_s": 5,
+  "stop_dwell_s": 0.1,
+  "min_hold_gain_cm": 30,
+  "limits": {
+    "jump_short": {
+      "hold_s": [
+        0.06,
+        0.08
+      ],
+      "ascent_cm": [
+        65,
+        85
+      ],
+      "flight_s": [
+        0.37,
+        0.43
+      ],
+      "action_to_takeoff_s": [
+        0,
+        0.02
+      ],
+      "travel_cm": [
+        105,
+        140
+      ]
+    },
+    "jump_hold": {
+      "hold_s": [
+        0.29,
+        0.31
+      ],
+      "ascent_cm": [
+        125,
+        145
+      ],
+      "flight_s": [
+        0.57,
+        0.63
+      ],
+      "action_to_takeoff_s": [
+        0,
+        0.02
+      ],
+      "travel_cm": [
+        165,
+        195
+      ]
+    },
+    "run_stop": {
+      "hold_s": [
+        0.39,
+        0.41
+      ],
+      "peak_speed_cm_s": [
+        390,
+        410
+      ],
+      "stop_s": [
+        0.14,
+        0.2
+      ],
+      "action_to_motion_s": [
+        0,
+        0.04
+      ],
+      "stop_travel_cm": [
+        23,
+        35
+      ]
+    }
+  },
+  "across_rates": {
+    "jump_short": {
+      "ascent_cm": 4,
+      "flight_s": 0.035,
+      "travel_cm": 12
+    },
+    "jump_hold": {
+      "ascent_cm": 4,
+      "flight_s": 0.035,
+      "travel_cm": 12
+    },
+    "run_stop": {
+      "peak_speed_cm_s": 5,
+      "stop_s": 0.035,
+      "stop_travel_cm": 8
+    }
+  }
+}

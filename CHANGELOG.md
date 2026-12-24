@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.11.0 – 2026-12-24
+- Motion Lab mit acht Engine-Abnahmefällen, numerischer Capture-Policy, neutraler Trace-Fixture, 22 synthetischen Tests; keine tatsächlichen UE-Messwerte.
+- Quellen P100–P103, dreistellige Quellen-ID-Prüfung, Selektor und CI.
+
 ## v0.10.0 – 2026-12-24
 - Selektive Kontextgenerierung mit relevanten Quellen-IDs, Budgetprüfung und 15 Selbsttests; Zeichenbudget statt behaupteter Tokenmessung.
 - Vier kleine Slice-Selektoren und zwölf A/B-Aufgaben AE01–AE12 zur tatsächlichen Agentenkompetenz, keine lokalen Modellmessungen.

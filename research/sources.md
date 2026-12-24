@@ -234,3 +234,11 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P97 | https://git-scm.com/docs/git-worktree | Git-Dokumentation, unabhängige Working Trees |
 | P98 | https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage?platform=windows | GitHub-Dokumentation, git lfs track und gitattributes |
 | P99 | https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage | GitHub-Dokumentation, Pointer vs. Binärdaten |
+
+## Motion-Labor und Instrumentierung (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P100 | https://dev.epicgames.com/documentation/unreal-engine/movement-components-in-unreal-engine?lang=en-US | UE5.9 Movement Components, CMC-Modi und Friction/Gravity/Speed |
+| P101 | https://dev.epicgames.com/documentation/en-us/unreal-engine/characters-in-unreal-engine | UE5.9 Character, Capsule, Skeletal Mesh, CMC |
+| P102 | https://dev.epicgames.com/documentation/unreal-engine/trace-quick-start-guide-in-unreal-engine?lang=en-US | UE5.9 Trace.Bookmark und Steuerung von Trace-Aufnahmen |
+| P103 | https://dev.epicgames.com/documentation/unreal-engine/developer-guide-to-tracing-in-unreal-engine?lang=en-US | UE5.9 TRACE_BOOKMARK für seltene Zustandswechsel und strukturierte Trace-Events |
