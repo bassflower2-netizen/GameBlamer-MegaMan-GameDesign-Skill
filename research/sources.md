@@ -55,3 +55,56 @@ A: Hersteller/Handbuch. D: Entwicklerzeugnis, ggf. übersetzt oder sekundär ber
 | R17 | https://videogamecritic.com/nesmm.htm | C; subjektive NES-Rezension, technische und Designbeobachtungen; Suchauszug |
 | R18 | https://strategywiki.org/wiki/Mega_Man_3/Weapons | C; qualitative Waffenrollen; Suchauszug, keine Schadensmatrix übernommen |
 | R19 | https://gamefaqs.gamespot.com/nes/563443-mega-man-3/reviews/165300 | C; kritische Rezension der Zusatzphase; Suchauszug |
+
+## Vertiefung CL04–CL11 und Side-Scrolling (2026-12-24)
+
+Die folgenden Fundstellen wurden über Suchauszüge erschlossen; sie dokumentieren Mechaniken, nicht eigene Spielbeobachtungen. Bei Handbuchindizes wurde die jeweils sichtbare Quellenbeschreibung geprüft, nicht das vollständige Handbuch. Keine Originaltabellen, Karten, Texte oder Assets übernommen.
+
+| ID | Quelle | Fundstelle/Evidenz |
+|---|---|---|
+| P08 | https://captown.capcom.com/en/classic_games/46 | A; Capcom Town, CL04: aufladbarer Grundangriff |
+| P09 | https://frameadvance.net/sources/mega-man-4-nes-manual/ | Quellenindex zum US-Handbuch 1992, dokumentiert Ausgabe |
+| P10 | https://frameadvance.net/sources/mega-man-5-nes-manual/ | Quellenindex US-Handbuch 1992, acht Missionen, Beat, Super Arrow, Tanks, Passwort |
+| P11 | https://www.digitpress.com/library/manuals/nes/Mega%20Man%206.pdf | A; US-Handbuch, MORE POWER TO YOU: Transformationsmechanik, Einschränkungen |
+| P12 | https://www.videogamemanual.com/snes/Mega%20Man%207%20%28USA%29.pdf | A; US-Handbuch S. 12, Suche und Händler |
+| P13 | https://news.capcomusa.com/2017/08/08/mega-man-legacy-collection-2-is-available-now/ | A; CL07–10, Spielmerkmale und besondere Sammlungsversion |
+| P14 | https://megaman.capcom.com/mmlc2.html | A; CL07–10, Darstellung, DLC, Zusatzmodi der Sammlung |
+| P15 | https://news.capcomusa.com/lets/browse/hands-on-with-mega-man-10-at-ces | A/C; Herstellerbericht zu Presse-Hands-on, Easy-Modus |
+| P16 | https://news.capcomusa.com/lets/browse/all-your-bass-questions-are-belong-to-us | A; Capcom-Beschreibung des zusätzlichen Charakters in CL10 |
+| P17 | https://news.capcomusa.com/mega_man/blog/2018/10/02/ready-mega-man-11-is-out-now | A; CL11, vier Schwierigkeitsoptionen, konkrete Assistenzmechanismen |
+| P18 | https://blog.playstation.com/2018/05/29/mega-man-11-out-october-2-first-look-at-new-double-gear-system/ | A; Capcom-Artikel auf PlayStation Blog, Gear-Mechanik und Überhitzung |
+| D04 | https://www.superphillipcentral.com/2008/07/mega-man-9-interview-with-producer.html | D/C; sekundär wiedergegebenes 1UP-Interview Hironobu Takeshita, bewusster Verzicht auf Slide/Charge; Absicht statt Wirkung |
+| D05 | https://primagames.com/eguides/mega-man-11-eguide/behind-the-scenes-of-mega-man-11/with-game-director-koji-oda-and-producer-kazuhiro-tsuchiya | D; Interview Oda/Tsuchiya, lesbare Bosskonzepte und Levelentwurf |
+| D06 | https://www.gdcvault.com/play/1022244/Scroll-Back-The-Theory-and | D; Itay Keren, GDC 2015, Kameratechnik an Spielmechanik anpassen; Vortragsbeschreibung, kein vollständig gesichteter Vortrag |
+| R20 | https://gamefaqs.gamespot.com/nes/563444-mega-man-4/faqs/76932/controls | C; Schussaufladung; andere Eingabedetails nicht übernommen |
+| R21 | https://megaman.retropixel.net/mm/4/ | C; unterschiedliche Waffenrollen und Schutz |
+| R22 | https://www.mmhp.net/GameHints/MM5.html | C; Sammelaufgabe und alternative Levelherausforderungen |
+| R23 | https://megamanwiki.com/wiki/Data%3AStar_Man | C; Bestätigung Waffenarten CL05; keine konkreten Schadenszahlen übernommen |
+| R24 | https://www.honestgamers.com/10562/nes/mega-man-6/review.html | C; Rezensent beschreibt Kraftform, Flugzeit und alternative Routen; subjektiv |
+| R25 | https://www.mmhp.net/GameHints/MM6-Data.html | C; Waffenrollen |
+| R26 | https://megaman.retropixel.net/mm/6/ | C; Waffen- und Transformationsbeschreibung |
+| R27 | https://en.wikipedia.org/wiki/Mega_Man_7 | C; vier Missionen pro Auswahlgruppe, Sammel-/Upgrade-System; Detailabgleich nötig |
+| R28 | https://megaman.retropixel.net/mm/7/weapons.php | C; Waffenrollen, Ladestufen |
+| R29 | https://gamefaqs.gamespot.com/ps/250604-mega-man-8/faqs/3996 | C; PS/Saturn-FAQ, Begrenzungen und Varianten, Händler und Hilfen |
+| R30 | https://www.megaman.retropixel.net/mm/8/weapons.php | C; Spezialwaffen und paralleler Grundangriff |
+| R31 | https://www.nintendolife.com/news/2008/09/mega_man_9_challenge_list | C; optionale Leistungsziele |
+| R32 | https://www.mmhp.net/GameHints/MM9-Data.html | C; unterschiedliche Spezialwaffenrollen |
+| R33 | https://www.megamanwiki.com/wiki/Data%3AMega_Buster/Mega_Man_9 | C; Grundangriff ohne Spezialenergie |
+| R34 | https://www.megamanwiki.com/wiki/Data%3AMega_Man_10 | C; Sonderwaffen, Charakter- und Schwierigkeitsunterschiede |
+| R35 | https://www.justpushstart.com/game-guides/mega-man-10-boss-strategy-guide/ | C; Easy-Modus, Bosse als Waffenbelohnung; subjektive Bewertung |
+| R36 | https://gamedev.stackexchange.com/questions/6712/mega-man-style-screen-scrolling-design | C; Entwicklerbeobachtung gemischter Scroll- und Raumsysteme; nicht für jeden Titel verifiziert |
+| R37 | https://www.gamedeveloper.com/design/video-how-to-design-the-best-camera-for-your-side-scrolling-game | C/D; GDC-Vortragsbeschreibung zur kontextspezifischen Kamera |
+| P19 | https://dev.epicgames.com/documentation/unreal-engine/variants-in-game-templates?lang=en-US | A; UE 5.9, Third Person Side Scroller Variant, ebene Bewegung, feste Kamera, Pickups, Plattformkollision |
+| P20 | https://dev.epicgames.com/documentation/en-us/unreal-engine/orthographic-camera-in-unreal-engine | A; UE 5.9 orthografische Projektion, Rendering-Integration und Einstellungen |
+| P21 | https://www.konami.com/crossmedia/us/en/products/contra/ | A; Herstellerklassifikation: Run-and-Gun, Seitenscrollen, Koop als Schwerpunkt |
+| D07 | https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers | D; Keren, Kamera-Fenster, vertikale Landefokussierung, Vermeidung unnötiger Bewegung |
+| P22 | https://www.snk-corp.co.jp/us/games/acaneogeo/metalslug/ | A; Metal Slug: temporäre Waffen und Fahrzeuge |
+| P23 | https://manuals.sega.com/genesismini/pdf/GUNSTAR_HEROES.pdf | A; Gunstar Heroes Handbuch S. 7, kombinierbare Waffen; keine Kombinationstabelle übernommen |
+| P24 | https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Utilities/Struct/MakePlanarConstraint?lang=en-US | A; UE 5.9 Ebenenbeschränkung, Normalvektor |
+| P25 | https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine | A; UE Functional Test Actor, Setup und Ausführung |
+| P26 | https://dev.epicgames.com/documentation/unreal-engine/input-overview-in-unreal-engine?application_version=5.9 | A; UE 5.9 Enhanced Input, Actions und Mapping |
+| R38 | https://mmhp.net/GameHints/MM4-Data.html | C; CL04 zielsuchendes Projektil und zeitlich auslösbare Detonation |
+| R39 | https://www.mmhp.net/GameHints/MM5-Data.html | C; CL05 Bewegungsangriff und abprallende Projektilrollen |
+| R40 | https://www.mmhp.net/GameHints/MM7-Data.html | C; CL07 temporäre Bindung von Zielen, Richtungskontrolle, Schild |
+| R41 | https://www.mmhp.net/GameHints/MM8-Data.html | C; CL08 Kurzdistanz, Flächenangriff, Schutz während Wirkung |
+| R42 | https://www.mmhp.net/GameHints/MM10-Data.html | C; CL10 Fallen-/Projektilinteraktion, räumliche Begrenzung |

@@ -9,6 +9,17 @@ MODULES = {
     "cl01": ["research/classic/CL01-mega-man.md"],
     "cl02": ["research/classic/CL02-mega-man-2.md"],
     "cl03": ["research/classic/CL03-mega-man-3.md"],
+    "cl04": ["research/classic/CL04-mega-man-4.md"],
+    "cl05": ["research/classic/CL05-mega-man-5.md"],
+    "cl06": ["research/classic/CL06-mega-man-6.md"],
+    "cl07": ["research/classic/CL07-mega-man-7.md"],
+    "cl08": ["research/classic/CL08-mega-man-8.md"],
+    "cl09": ["research/classic/CL09-mega-man-9.md"],
+    "cl10": ["research/classic/CL10-mega-man-10.md"],
+    "cl11": ["research/classic/CL11-mega-man-11.md"],
+    "classic-full": ["research/classic/full-comparison.md", "rules/classic-full.md", "rules/classic-early.md"],
+    "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
+    "sidescroll": ["research/sidescrolling.md", "rules/sidescrolling.md", "tests/sidescrolling-protocol.md"],
     "classic-early": ["research/classic/early-comparison.md", "rules/classic-early.md", "tests/classic-early-protocol.md"],
     "x": ["research/x-series.md"],
     "zero": ["research/zero-zx.md"],
@@ -27,7 +38,7 @@ MODULES = {
     "qa": ["tests/acceptance.md"],
     "qwen": ["exports/qwen-lm-studio.md"],
 }
-SERIES = {"cl01", "cl02", "cl03", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
+SERIES = {f"cl{i:02d}" for i in range(1, 12)} | {"classic-full", "sidescroll", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
 
 def select(topics):
     invalid = set(topics) - MODULES.keys()

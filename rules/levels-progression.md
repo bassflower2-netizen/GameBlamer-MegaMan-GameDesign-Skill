@@ -9,3 +9,5 @@ L07: Zugänglichkeit: Rebinding, Farb-/Formcodes, Untertitel, optionale Effektre
 
 L08: Verpflichtende Ressourcenwege als abstraktes Zustandsmodell beschreiben und alle erreichbaren Nicht-Zielzustände auf Rückkehr/Sieg prüfen; E01–E03 aus rules/classic-early.md und scripts/check_progression.py nutzen.
 L09: Wiederholung mit neuer Entscheidung rechtfertigen, nach hoher Belastung einen Kompetenzmoment anbieten (E09/E15); Prüfergebnis nicht aus angenommener Spielqualität ableiten.
+
+Für kontinuierliches Scrolling prüfen: Landeflächen/Abzweige sichtbar vor Commit, bidirektionale Rückkehr soweit erlaubt, Gegneraktivierung unabhängig vom Rendern und persistente Belohnungen. Siehe sidescrolling.md.

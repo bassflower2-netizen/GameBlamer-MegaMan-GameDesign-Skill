@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.2.0
+# GameBlamer MegaMan GameDesign Skill – v0.3.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -11,7 +11,7 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 ## Arbeitsstart
 1. Lies README.md und diese Datei. Prüfe Version und Git-Status; überschreibe keine fremden Änderungen.
 2. Wähle genau einen Arbeitsmodus: RESEARCH, DESIGN, IMPLEMENT oder QA. Formuliere Ziel, Akzeptanzkriterien und betroffene Dateien. Bei einem autonomen Auftrag arbeite in einem überprüfbaren Block und beende ihn erst nach Tests oder dokumentiertem Blocker.
-3. Lies nur relevante Module aus der Tabelle. Für Qwen: exports/qwen-lm-studio.md lesen; keine pauschale Volltextladung aller Forschungsdateien.
+3. Lies nur relevante Module aus der Tabelle. Für Qwen, Glimmer in Bionic und andere lokale Agenten: exports/qwen-lm-studio.md lesen; keine pauschale Volltextladung aller Forschungsdateien.
 4. Nutze bei Tatsachenbehauptungen die Quellen in research/sources.md und die Forschungsregeln. Überprüfe Versionsunterschiede. Keine erfundenen Messwerte oder behaupteten Spieltests.
 5. Dokumentiere neu belegte Erkenntnisse mit Quellen, Status, Transferidee und Gegenprobe. Nutze eindeutige Titel-IDs und aktualisiere Katalog, Changelog und Abdeckungsstatus. Offene Fragen bleiben offen.
 
@@ -22,6 +22,17 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | CL01 / Mega Man 1 | research/classic/CL01-mega-man.md |
 | CL02 / Mega Man 2 | research/classic/CL02-mega-man-2.md |
 | CL03 / Mega Man 3 | research/classic/CL03-mega-man-3.md |
+| CL04 / Mega Man 4 | research/classic/CL04-mega-man-4.md |
+| CL05 / Mega Man 5 | research/classic/CL05-mega-man-5.md |
+| CL06 / Mega Man 6 | research/classic/CL06-mega-man-6.md |
+| CL07 / Mega Man 7 | research/classic/CL07-mega-man-7.md |
+| CL08 / Mega Man 8 | research/classic/CL08-mega-man-8.md |
+| CL09 / Mega Man 9 | research/classic/CL09-mega-man-9.md |
+| CL10 / Mega Man 10 | research/classic/CL10-mega-man-10.md |
+| CL11 / Mega Man 11 | research/classic/CL11-mega-man-11.md |
+| Classic 1–11 Vergleich / Projektentwurf | research/classic/full-comparison.md, rules/classic-full.md |
+| Kontinuierliches Side-Scrolling / Kamera / Spawns | research/sidescrolling.md, rules/sidescrolling.md |
+| Side-Scrolling Implementierung / QA | rules/sidescrolling.md, engine/unreal-engine-5.md, tests/sidescrolling-protocol.md |
 | Classic 1–3 Vergleich | research/classic/early-comparison.md, rules/classic-early.md |
 | Classic 1–3 Prototyp oder QA | rules/classic-early.md, tests/classic-early-protocol.md |
 | X / actionorientierte Mobilität | research/x-series.md |
@@ -40,12 +51,14 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 Für jede Regel: Erkenntnis → möglicher Wirkmechanismus → eigenständige Variante → prüfbare Erwartung → Test → Entscheidung. Baue nicht blind mehrere widersprüchliche Systeme zusammen. Priorisiere die Identität und Spielschleife des eigenen Projekts. Ein ausgewogenes Beispiel ist kein Beweis, dass es für jede Zielgruppe funktioniert.
 
 ## Forschungsstand und Modulwahl
-Die frühe Classic-Trilogie ist quellenbasiert vertieft (researched), aber ohne eigenen Playtest. Verwende den Titel-Selektor cl01, cl02, cl03; classic-early lädt nur die Synthese und neuen Prüfregeln. Bei allen Designs aus diesen Spielen rules/classic-early.md beachten. Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py in abstrakten Modellen prüfen. Keine echten Spielewerte daraus ableiten.
+Alle elf nummerierten Classic-Hauptspiele sind quellenbasiert vertieft (researched), ohne eigenen Playtest. Nutze cl01 bis cl11 titelgenau; classic-full lädt Synthese und Regeln, nicht sämtliche Einzelberichte. Für direkte Entwicklung nutze den kompakten Selektor prototype (Regeln, Engine und Protokoll ohne Forschungsregister im Kontext). Für das aktuelle Projekt bleiben andere Reihen nachrangig. Bei Designs rules/classic-early.md und rules/classic-full.md beachten. Projektstandard: originelles, kontinuierlich scrollendes 2.5D-Action-Plattformspiel in UE5, X/Z-Bewegung, lila/pinker Hauptcharakter und acht eigenständige Bosse als langfristiges Ziel. Bossarenen dürfen begrenzt sein; Autoscroll kein Standard. Lies rules/sidescrolling.md für Kamera/Spawn und tests/sidescrolling-protocol.md für Abnahme. Zuerst eine eigene Graybox und einen Boss; keine Kopie eines bestehenden Spiels.
+
+Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py prüfen; Kamera-/Aktivierungsmodell mit scripts/check_camera_contract.py. Beide sind synthetische Referenzmodelle, kein Engine-Test. Glimmer-Installation ist laut Nutzer ein lokaler Snapshot; Version ausdrücklich prüfen und neue GitHub-Version kontrolliert neu installieren.
 
 ## Freigabegate
 - Basisfähigkeiten ermöglichen regulären Spielfortschritt; optionale Verstärker eröffnen Alternativen.
 - Treffer, Gefahren, Zustände und Zeitfenster sind klar erkennbar. Scheitern erklärt sich aus Regeln, nicht aus verborgenem Wissen oder Technikfehlern.
 - Jede neue Mechanik hat ein Messverfahren, Grenzfälle und mindestens einen automatisierbaren Test.
 - Keine geschützten Assets oder nachgebauten Levels; keine originalgetreue Kopie einer konkreten Spielidentität.
-- Führe python scripts/validate.py aus. Dies prüft die Wissensdatenbank, nicht die tatsächliche Spielqualität.
+- Führe python scripts/validate.py und die beiden Modell-Selbsttests aus. Dies prüft die Wissensdatenbank und synthetische Invarianten, nicht die tatsächliche Spielqualität. Bei Implementierung SC01–SC16 soweit anwendbar im Engine-Projekt ausführen und tatsächliche Ergebnisse kennzeichnen.
 - Bericht: bearbeitete Dateien, Evidenz, Tests mit Ergebnissen, offene Punkte, nächster sinnvoller Schritt. Bei fehlender Engine oder Live-Messung nur tatsächlich ausgeführte Prüfungen als bestanden melden.

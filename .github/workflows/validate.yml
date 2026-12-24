@@ -15,4 +15,8 @@ jobs:
       - run: python scripts/validate.py
       - run: python scripts/select_context.py classic movement boss qa
       - run: python scripts/select_context.py cl02
+      - run: python scripts/select_context.py cl11
+      - run: python scripts/select_context.py classic-full sidescroll ue5 qa
+      - run: python scripts/select_context.py prototype
       - run: python scripts/check_progression.py --self-test
+      - run: python scripts/check_camera_contract.py --self-test

@@ -8,3 +8,5 @@ M06: Controller und Tastatur gleichwertig unterstützen; Deadzones, Rebinding, d
 M07: State Machine: Idle/Move/Air plus explizite Sonderzustände; definierte Übergangsprioritäten, Unterbrechungen und Abbruchbedingungen; Zustände in Tests reproduzieren.
 
 M08: Für neue Bewegungszustände E05/E13 aus rules/classic-early.md anwenden. Übergänge bei Kante, blockiertem Raum, gleichzeitigem Angriff und Trefferwirkung separat testen; keine Originalparameter übernehmen.
+
+Für das aktuelle 2.5D-Projekt gilt zusätzlich der Kameravertrag in sidescrolling.md (S01–S18). Bewegungsphysik nicht vom Kameraoffset, Pixel-Look oder Viewport abhängig machen.

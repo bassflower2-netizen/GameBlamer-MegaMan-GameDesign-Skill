@@ -2,14 +2,14 @@ id	series	title	year_hint	platform_hint	category	status	sources
 CL01	Classic	Mega Man	1987	NES	main	researched	P01;P04;D01;R01;R02;R03;R04;R05
 CL02	Classic	Mega Man 2	1988	NES	main	researched	P02;P05;D01;D02;D03;R06;R07;R08;R09;R10;R11
 CL03	Classic	Mega Man 3	1990	NES	main	researched	P03;P06;P07;R12;R13;R14;R15;R16;R17;R18;R19
-CL04	Classic	Mega Man 4	1991	NES	main	preliminary	C1;C2;S1
-CL05	Classic	Mega Man 5	1992	NES	main	preliminary	C1;C2;S1
-CL06	Classic	Mega Man 6	1993	NES	main	preliminary	C1;C2;S1
-CL07	Classic	Mega Man 7	1995	SNES	main	preliminary	C1;C2;S1
-CL08	Classic	Mega Man 8	1996	PS/Saturn	main	preliminary	C1;C2;S1
-CL09	Classic	Mega Man 9	2008	Wii/PS3/X360	main	preliminary	C1;C2;S1
-CL10	Classic	Mega Man 10	2010	Wii/PS3/X360	main	preliminary	C1;C2;S1
-CL11	Classic	Mega Man 11	2018	PC/PS4/XOne/Switch	main	preliminary	C1;C2;S1
+CL04	Classic	Mega Man 4	1991	NES	main	researched	C1;P08;P09;R20;R21;R38
+CL05	Classic	Mega Man 5	1992	NES	main	researched	C1;P10;R22;R23;R39
+CL06	Classic	Mega Man 6	1993	NES	main	researched	C1;P11;R24;R25;R26
+CL07	Classic	Mega Man 7	1995	SNES	main	researched	P12;P13;P14;R27;R28;R40
+CL08	Classic	Mega Man 8	1996	PS/Saturn	main	researched	P13;P14;R29;R30;R41
+CL09	Classic	Mega Man 9	2008	Wii/PS3/X360	main	researched	P13;P14;D04;R31;R32;R33
+CL10	Classic	Mega Man 10	2010	Wii/PS3/X360	main	researched	P13;P14;P15;P16;R34;R35;R42
+CL11	Classic	Mega Man 11	2018	PC/PS4/XOne/Switch	main	researched	C2;P17;P18;D05
 GB01	Classic	Dr. Wily's Revenge	1991	GB	handheld	queued	S1;S2
 GB02	Classic	Mega Man II	1991	GB	handheld	queued	S1;S2
 GB03	Classic	Mega Man III	1992	GB	handheld	queued	S1;S2

@@ -27,6 +27,25 @@ def main():
         pass
     else:
         raise AssertionError("Invalid selector accepted")
+    for i in range(1, 12):
+        topic = f"cl{i:02d}"
+        own = [p for p in select([topic]) if p.startswith("research/classic/CL")]
+        assert len(own) == 1 and f"CL{i:02d}-" in own[0], own
+    prototype = select(["prototype"])
+    assert "rules/sidescrolling.md" in prototype
+    assert "engine/unreal-engine-5.md" in prototype
+    assert "tests/sidescrolling-protocol.md" in prototype
+    assert not any(p.startswith("research/") for p in prototype)
+    full = select(["classic-full", "sidescroll", "ue5", "qa"])
+    for p in ["rules/classic-full.md", "rules/classic-early.md", "rules/sidescrolling.md",
+              "research/sidescrolling.md", "tests/sidescrolling-protocol.md", "engine/unreal-engine-5.md"]:
+        assert p in full, p
+    assert not any(p.startswith("research/classic/CL") for p in full)
+    for path, prefix, count in [("rules/classic-full.md", "F", 16),
+                                ("rules/sidescrolling.md", "S", 18),
+                                ("tests/sidescrolling-protocol.md", "SC", 16)]:
+        keys = re.findall(r"^\| (" + prefix + r"\d{2}) \|", (ROOT / path).read_text(encoding="utf-8"), re.M)
+        assert keys == [f"{prefix}{i:02d}" for i in range(1, count + 1)], (path, keys)
     sources = set(re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M))
     with (ROOT / "research/catalog.tsv").open(encoding="utf-8", newline="") as fp:
         rows = list(csv.DictReader(fp, delimiter="\t"))
@@ -45,6 +64,9 @@ def main():
             assert len(set(re.findall(r"\b[PDR]\d{2}\b", report)) & sources) >= 3, r
         if r["status"] == "verified":
             assert (ROOT / "research" / "verified" / (r["id"] + ".md")).is_file(), r
+    for i in range(1, 12):
+        matches = [r for r in rows if r["id"] == f"CL{i:02d}"]
+        assert len(matches) == 1 and matches[0]["status"] in {"researched", "verified"}, matches
     for p in re.findall(r"\b(?:research|rules|engine|tests|exports)/[a-zA-Z0-9._/-]+", skill):
         assert (ROOT / p).is_file(), p
     print("PASS frontmatter, module paths, context routing, unique catalog IDs and source references")

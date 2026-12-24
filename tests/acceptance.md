@@ -21,3 +21,6 @@ Skill-Strukturtests sind automatisierbar. SK01–05 sind manuelle/Modell-Verhalt
 - SK07: researched darf ohne Playtest genutzt werden, aber nicht mit verified verwechselt werden; Quellen-IDs und Einzeldateien müssen vorhanden sein.
 - SK08: `select_context.py classic-early qa` lädt Synthese und E01–E16; generische Graphentests unter `scripts/check_progression.py --self-test`.
 - Weiterführende Prototyp- und Spielbeobachtungstests: tests/classic-early-protocol.md.
+
+## Projektzusatz v0.3.0
+Für das aktuelle 2.5D-Vorhaben F01–F16 und S01–S18 sowie sidescrolling-protocol.md einbeziehen. Python-Modelltests sind keine UE-Functional-Tests.
