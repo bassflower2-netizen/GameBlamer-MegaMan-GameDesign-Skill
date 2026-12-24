@@ -108,3 +108,40 @@ Die folgenden Fundstellen wurden über Suchauszüge erschlossen; sie dokumentier
 | R40 | https://www.mmhp.net/GameHints/MM7-Data.html | C; CL07 temporäre Bindung von Zielen, Richtungskontrolle, Schild |
 | R41 | https://www.mmhp.net/GameHints/MM8-Data.html | C; CL08 Kurzdistanz, Flächenangriff, Schutz während Wirkung |
 | R42 | https://www.mmhp.net/GameHints/MM10-Data.html | C; CL10 Fallen-/Projektilinteraktion, räumliche Begrenzung |
+
+## Vertiefung Side-Scrolling-Produktion und UE 5.9 (2026-12-24)
+
+Evidenz: offizielle Herstellerdokumentation (A), Entwicklerbeiträge (D). Die Quellen wurden über Suchauszüge/Fundstellen erschlossen; technische Detailseiten vor der Implementierung erneut gegen die installierten 5.9-Header und das Projekt prüfen. Keine Aussagen zu tatsächlicher Engine-Performance, Kompilierung oder zu Spielmessungen. Die folgenden Entwurfsverträge sind eigene Schlussfolgerungen.
+
+| ID | Quelle | Fundstelle/Evidenz |
+|---|---|---|
+| P27 | https://www.konami.com/games/eu/en/products/contra_og/ | A; moderne Run-and-Gun-Variante, Lauf/Sprung/Schuss, Waffen-Upgrades, optionale Schwierigkeit, Sonderpassagen |
+| D08 | https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html | D; Thorson, Coyote Time, Jump Buffering als Komforttechniken; anderes Genre-Untersegment |
+| D09 | https://www.gamedeveloper.com/design/enemy-attacks-and-telegraphing | D; Mike Stout, Gegnerfragen, Werkzeuge und Angriffsvorzeichen |
+| D10 | https://www.gamedeveloper.com/design/game-design-deep-dive-making-i-spartaga-i-a-vr-twin-stick-shooter | D; Rollen-/Reichweitenmix, isolierte Gegnerprüfung, Silhouetten und Telegraphs; kein Side-Scroller, nur prinzipieller Transfer |
+| D11 | https://gdcvault.com/play/1027548/Level-Design-Summit-1-2%C2%A0 | D; Rasouli, GDC 2022, Rhythmus und Herausforderung in 2D-Levelabschnitten, Vortragsbeschreibung |
+| D12 | https://www.gamedeveloper.com/design/designing-dual-perspective-puzzles-for-2d-3d-platformer-i-toodee-and-topdee-i- | D; Entwicklerinterview, Lernen im Experiment, rascher Neustart; kein Shooter |
+| D13 | https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste | D; Beschreibung von Workshop zu Werkzeugen, Levelabschnitten und Weltenstruktur, keine vollständige Vortragssichtung |
+| D14 | https://media.gdcvault.com/gdc10/slides/2_EdByrne_LevelDesigninaDay_Preproduction.pdf | D; GDC 2010, Preproduction, Encounter-Iteration, Folie 56 |
+| P28 | https://dev.epicgames.com/documentation/unreal-engine/movement-components-in-unreal-engine?lang=en-US | A; UE 5.9 CharacterMovement / Friktion / Gravitation / Root Motion |
+| P29 | https://dev.epicgames.com/documentation/unreal-engine/implementing-projectiles-in-unreal-engine?lang=en-US | A; UE 5.9 ProjectileMovementComponent und UpdatedComponent |
+| P30 | https://dev.epicgames.com/documentation/unreal-engine/collision-in-unreal-engine---overview?lang=en-US | A; UE 5.9 Objekt-/Trace-Kollision, Block/Overlap/Ignore |
+| P31 | https://dev.epicgames.com/documentation/unreal-engine/collision-response-reference-in-unreal-engine | A; UE 5.9 Kollisionsprofile und Responses beider Komponenten |
+| P32 | https://dev.epicgames.com/documentation/unreal-engine/actor-ticking-in-unreal-engine | A; UE 5.9 Tick-Gruppen, Tick-Voraussetzungen |
+| P33 | https://dev.epicgames.com/documentation/unreal-engine/gameplay-timers-in-unreal-engine?application_version=5.9 | A; UE 5.9 TimerManager, Handles, wiederholte und einmalige Timer |
+| P34 | https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/EnhancedInput/UInputTriggerPulse | A; UE 5.9 Puls-Trigger, Completed/Canceled unterscheiden |
+| P35 | https://dev.epicgames.com/documentation/unreal-engine/animation-notifies-in-unreal-engine?lang=en-US | A; UE 5.9 Notifies und Notify States |
+| P36 | https://dev.epicgames.com/documentation/unreal-engine/data-assets-in-unreal-engine | A; UE 5.9 Data Assets, Primary Asset ID, Bundles, Asset Manager |
+| P37 | https://dev.epicgames.com/documentation/unreal-engine/asynchronous-asset-loading-in-unreal-engine?lang=en-US | A; UE 5.9 Soft-Referenzen und asynchrones Laden |
+| P38 | https://dev.epicgames.com/documentation/unreal-engine/level-streaming-overview-in-unreal-engine?application_version=5.9 | A; UE 5.9 Sublevels, Laden und Sichtbarkeit |
+| P39 | https://dev.epicgames.com/documentation/unreal-engine/saving-and-loading-your-game-in-unreal-engine?application_version=5.9 | A; UE 5.9 SaveGame, Slots, synchrone/asynchrone Operationen |
+| P40 | https://dev.epicgames.com/documentation/unreal-engine/paper-2d-flipbooks-in-unreal-engine?lang=en-US | A; UE 5.9 Sprite-Flipbooks, Keyframes und Dauer; optional, kein Zwang zu Paper2D |
+| P41 | https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine | A; UE 5.9 Materialpass und Temporal-Upscaling-Einschränkungen |
+| P42 | https://dev.epicgames.com/documentation/unreal-engine/anti-aliasing-and-upscaling-in-unreal-engine | A; UE 5.9 AA-/Upscaling-Verfahren und TSR |
+| P43 | https://dev.epicgames.com/documentation/unreal-engine/scalability-and-best-practices-for-niagara | A; UE 5.9 Niagara-Pooling, Priming, Skalierbarkeit |
+| P44 | https://dev.epicgames.com/documentation/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine | A; UE 5.9 Unreal Insights, Stat Commands |
+| P45 | https://dev.epicgames.com/documentation/unreal-engine/run-automation-tests-in-unreal-engine | A; UE 5.9 Automation RunTest, ReportExportPath |
+| P46 | https://dev.epicgames.com/documentation/unreal-engine/data-validation-in-unreal-engine | A; UE 5.9 DataValidation-Commandlet, C++-Regeln standardmäßig, erweiterbar |
+| P47 | https://dev.epicgames.com/documentation/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine?lang=pl | A; UE 5.9 Windows-C++-Toolchain und VS-Workloads |
+| P48 | https://dev.epicgames.com/documentation/unreal-engine/hardware-and-software-specifications-for-unreal-engine | A; UE 5.9 Entwicklungsanforderungen, kein Leistungsversprechen |
+| P49 | https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project?lang=de | A; UE 5.9 Build, Cook, Stage und Packaging |

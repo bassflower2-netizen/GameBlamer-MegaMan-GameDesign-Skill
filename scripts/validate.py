@@ -35,7 +35,18 @@ def main():
     assert "rules/sidescrolling.md" in prototype
     assert "engine/unreal-engine-5.md" in prototype
     assert "tests/sidescrolling-protocol.md" in prototype
+    assert "rules/shooter-production.md" in prototype
     assert not any(p.startswith("research/") for p in prototype)
+    for topic, mandatory in {
+        "shooter-level": "research/sidescroller-encounters.md",
+        "shooter-gameplay": "engine/ue59-gameplay.md",
+        "shooter-build": "engine/ue59-production.md",
+        "shooter-qa": "tests/shooter-production-protocol.md",
+    }.items():
+        paths = select([topic])
+        assert mandatory in paths and "rules/shooter-production.md" in paths, topic
+        assert not any(p.startswith("research/classic/CL") for p in paths), paths
+    assert "examples/neutral-shooter-stage.json" in select(["shooter-qa"])
     full = select(["classic-full", "sidescroll", "ue5", "qa"])
     for p in ["rules/classic-full.md", "rules/classic-early.md", "rules/sidescrolling.md",
               "research/sidescrolling.md", "tests/sidescrolling-protocol.md", "engine/unreal-engine-5.md"]:
@@ -43,10 +54,17 @@ def main():
     assert not any(p.startswith("research/classic/CL") for p in full)
     for path, prefix, count in [("rules/classic-full.md", "F", 16),
                                 ("rules/sidescrolling.md", "S", 18),
-                                ("tests/sidescrolling-protocol.md", "SC", 16)]:
+                                ("tests/sidescrolling-protocol.md", "SC", 16),
+                                ("rules/shooter-production.md", "SP", 24),
+                                ("tests/shooter-production-protocol.md", "SH", 24)]:
         keys = re.findall(r"^\| (" + prefix + r"\d{2}) \|", (ROOT / path).read_text(encoding="utf-8"), re.M)
         assert keys == [f"{prefix}{i:02d}" for i in range(1, count + 1)], (path, keys)
-    sources = set(re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M))
+    source_keys = re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M)
+    sources = set(source_keys)
+    assert len(source_keys) == len(sources), "Duplicate source ID"
+    for path in ["research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
+        source_mentions = set(re.findall(r"\b[PDR]\d{2}\b", (ROOT / path).read_text(encoding="utf-8")))
+        assert source_mentions <= sources and len(source_mentions) >= 3, (path, source_mentions)
     with (ROOT / "research/catalog.tsv").open(encoding="utf-8", newline="") as fp:
         rows = list(csv.DictReader(fp, delimiter="\t"))
     ids=set()
@@ -67,8 +85,8 @@ def main():
     for i in range(1, 12):
         matches = [r for r in rows if r["id"] == f"CL{i:02d}"]
         assert len(matches) == 1 and matches[0]["status"] in {"researched", "verified"}, matches
-    for p in re.findall(r"\b(?:research|rules|engine|tests|exports)/[a-zA-Z0-9._/-]+", skill):
-        assert (ROOT / p).is_file(), p
+    for p in re.findall(r"\b(?:research|rules|engine|tests|exports|examples)/[a-zA-Z0-9._/-]+", skill):
+        assert (ROOT / p.rstrip(".")).is_file(), p
     print("PASS frontmatter, module paths, context routing, unique catalog IDs and source references")
     print("Catalog:", len(rows), dict(Counter(r["status"] for r in rows)))
     print("No game build or playtest executed.")

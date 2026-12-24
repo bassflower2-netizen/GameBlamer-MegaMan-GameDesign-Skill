@@ -27,3 +27,6 @@ Dennis' Ziel: eigenes 2.5D-Action-Plattformspiel, 3D-Modelle mit Pixel-Look, kon
 
 ### Meilenstein M1 – Side-Scroller-Vertikalschnitt
 Neutraler eigener Parcours: Laufen beidseitig, Sprung, Feuer, eine ungefährliche Einführungsfläche, Plattformvariation, zwei Gegnerrollen, optionaler Abzweig, begrenzte Bossarena, eigener einfacher Boss, Checkpoint/Belohnung/Neustart. Tests: SC01–SC09, SC11–SC14, SC16 in der Engine ausführen; SC10 erst wenn tatsächliche Zusatzfähigkeit existiert. Kein Acht-Bosse-Massenbau vor Basisfreigabe. Unterschiede der Projektvariante, Zielplattform und Farbpallette später in eigenen Design-Dokumenten versionieren.
+
+## Erweiterung ab v0.4.0
+Für konkrete UE5.9-Implementierung die detaillierten Module gezielt laden: ue59-gameplay.md (Input, Physik, Collision, Waffen, Gegner/Stage/Save), ue59-production.md (lokaler Preflight, Render, Pipeline, Build/G0–G6). Das kompakte Regelmodul rules/shooter-production.md und tests/shooter-production-protocol.md sind zusätzliche Freigabeverträge. UE5.9-Build und Tests werden erst im tatsächlich zugänglichen Projekt ausgeführt. Vorhandene Animationen/Assets und das Template nicht ungefragt ersetzen; keine Serienassets.

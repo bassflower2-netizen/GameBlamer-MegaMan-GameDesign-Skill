@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "id": "neutral_synthetic_stage",
+  "evidence": "synthetic_only",
+  "units": "cm_s",
+  "base_capabilities": [
+    "move",
+    "jump",
+    "fire"
+  ],
+  "optional_capabilities": [
+    "short_reach_modifier"
+  ],
+  "tuning": {
+    "min_landing_cm": 160,
+    "jump_margin_cm": 25,
+    "rise_gap_envelope_cm": [
+      {
+        "max_rise_cm": 0,
+        "max_gap_cm": 250
+      },
+      {
+        "max_rise_cm": 50,
+        "max_gap_cm": 190
+      },
+      {
+        "max_rise_cm": 100,
+        "max_gap_cm": 120
+      }
+    ],
+    "reaction_s": 0.45,
+    "escape_cm": 85,
+    "camera_lag_cm": 30,
+    "max_drop_cm": 100
+  },
+  "weapon": {
+    "id": "base_test_attack",
+    "cooldown_s": 0.2,
+    "speed_cm_s": 800,
+    "ttl_s": 1.1,
+    "max_in_flight": 6,
+    "damage": 5,
+    "special_cost": 0
+  },
+  "roles": {
+    "pressure": {
+      "telegraph_s": 0.65,
+      "active_s": 0.3,
+      "recovery_s": 0.5
+    },
+    "zone_control": {
+      "telegraph_s": 0.8,
+      "active_s": 0.45,
+      "recovery_s": 0.75
+    }
+  },
+  "start": "entry",
+  "goal": "reward",
+  "cells": [
+    {
+      "id": "entry",
+      "kind": "start",
+      "required": true,
+      "teaches": [],
+      "uses": [],
+      "attack_budget": 1,
+      "attacks": []
+    },
+    {
+      "id": "introduction",
+      "kind": "learn",
+      "required": true,
+      "teaches": [
+        "pressure_read"
+      ],
+      "uses": [],
+      "attack_budget": 1,
+      "attacks": []
+    },
+    {
+      "id": "practice",
+      "kind": "practice",
+      "required": true,
+      "teaches": [
+        "zone_read"
+      ],
+      "uses": [
+        "pressure_read"
+      ],
+      "attack_budget": 1,
+      "attacks": [
+        {
+          "id": "pressure_single",
+          "role": "pressure",
+          "start_s": 0.5,
+          "relative_speed_cm_s": 780,
+          "preview_cm": 500
+        }
+      ]
+    },
+    {
+      "id": "optional_ledge",
+      "kind": "optional",
+      "required": false,
+      "teaches": [],
+      "uses": [
+        "pressure_read"
+      ],
+      "attack_budget": 1,
+      "attacks": []
+    },
+    {
+      "id": "combination",
+      "kind": "combine",
+      "required": true,
+      "teaches": [],
+      "uses": [
+        "pressure_read",
+        "zone_read"
+      ],
+      "attack_budget": 2,
+      "attacks": [
+        {
+          "id": "pressure_a",
+          "role": "pressure",
+          "start_s": 0.25,
+          "relative_speed_cm_s": 800,
+          "preview_cm": 530
+        },
+        {
+          "id": "zone_b",
+          "role": "zone_control",
+          "start_s": 0.7,
+          "relative_speed_cm_s": 550,
+          "preview_cm": 420
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "kind": "checkpoint",
+      "required": true,
+      "teaches": [],
+      "uses": [],
+      "attack_budget": 1,
+      "attacks": []
+    },
+    {
+      "id": "arena",
+      "kind": "boss",
+      "required": true,
+      "teaches": [],
+      "uses": [
+        "pressure_read",
+        "zone_read"
+      ],
+      "attack_budget": 1,
+      "attacks": [
+        {
+          "id": "boss_question",
+          "role": "zone_control",
+          "start_s": 0.6,
+          "relative_speed_cm_s": 650,
+          "preview_cm": 500
+        }
+      ]
+    },
+    {
+      "id": "reward",
+      "kind": "goal",
+      "required": true,
+      "teaches": [],
+      "uses": [],
+      "attack_budget": 1,
+      "attacks": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "entry",
+      "to": "introduction",
+      "gap_cm": 0,
+      "rise_cm": 0,
+      "landing_cm": 200,
+      "requires": []
+    },
+    {
+      "from": "introduction",
+      "to": "practice",
+      "gap_cm": 100,
+      "rise_cm": 0,
+      "landing_cm": 190,
+      "requires": [
+        "jump"
+      ]
+    },
+    {
+      "from": "practice",
+      "to": "optional_ledge",
+      "gap_cm": 60,
+      "rise_cm": 50,
+      "landing_cm": 190,
+      "requires": [
+        "jump"
+      ]
+    },
+    {
+      "from": "optional_ledge",
+      "to": "practice",
+      "gap_cm": 60,
+      "rise_cm": -50,
+      "landing_cm": 190,
+      "requires": []
+    },
+    {
+      "from": "practice",
+      "to": "combination",
+      "gap_cm": 105,
+      "rise_cm": 50,
+      "landing_cm": 220,
+      "requires": [
+        "jump"
+      ]
+    },
+    {
+      "from": "combination",
+      "to": "recovery",
+      "gap_cm": 70,
+      "rise_cm": 50,
+      "landing_cm": 190,
+      "requires": [
+        "jump"
+      ]
+    },
+    {
+      "from": "recovery",
+      "to": "arena",
+      "gap_cm": 0,
+      "rise_cm": 0,
+      "landing_cm": 250,
+      "requires": []
+    },
+    {
+      "from": "arena",
+      "to": "reward",
+      "gap_cm": 0,
+      "rise_cm": 0,
+      "landing_cm": 250,
+      "requires": [
+        "fire"
+      ]
+    }
+  ],
+  "arena": {
+    "cell": "arena",
+    "checkpoint": "recovery",
+    "clear_enemies": [
+      "neutral_boss_entity"
+    ],
+    "reward_id": "neutral_completion",
+    "restart_policy": "invalidate_epoch"
+  }
+}

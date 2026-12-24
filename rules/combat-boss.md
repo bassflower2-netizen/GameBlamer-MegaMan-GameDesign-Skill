@@ -8,3 +8,5 @@ C06: Lernkurve: erst Einzelmechanik, später Kombination. Neue Phasen müssen vo
 C07: Teste Ausweichen, Blockierung, Wiederanlauf und Bossbesiegung aus jedem zugelassenen Zustand. Suche nach unentrinnbaren Kombinationen und unbegrenzten Ressourcenloops.
 
 C08: Rollenmatrix nutzbarer Fähigkeiten über mehrere Gegner- und Raumtypen prüfen (E10/E11). Nie ausschließlich DPS als Balancekriterium verwenden.
+
+SP05–SP18: Kritische Schadens- und Epoch-Invarianten sowie Angriffsbudgets der neuen Shooter-Verträge und SH04–SH15 sind für die Engine-Implementierung maßgeblich.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 – 2026-12-24
+- Vertiefte Side-Shooter-Planung: Stage-Rhythmus, gemessene Sprunghülle, Gegnerrollen, Encounter-Zellen, Bedrohungsbudgets, Kampf und Boss-/Checkpoint-Flow; acht zusätzliche Transferexperimente.
+- 30 neue Quellen (P27–P49, D08–D14) mit Schwerpunkt offizielle UE 5.9-Dokumentation und Entwicklerberichte; Auszüge/Fundstellen, keine eigene Engine-Messung.
+- Zwei neue technisch detaillierte UE5.9-Module: Gameplay-/Collision-/Combat-/Save-Architektur sowie Projektorganisation, Pixel-Look, Profiling und echte Build-/Automation-/Packaging-Gates G0–G6.
+- SP01–SP24, SH01–SH24, vier neue Kontextselektoren, neutraler synthetischer JSON-Datensatz und 23 neue Python-Selbsttests; vorhandene 19 Modelltests beibehalten.
+- Keine Spiel-Assets, Engine-Kompilierung, Performancewerte oder Playtests behauptet.
+
 ## 0.3.0 – 2026-12-24
 - CL04–CL11: acht weitere quellenbasierte Analysen; alle elf nummerierten Classic-Hauptspiele jetzt researched.
 - Gesamtsynthese, genreübergreifende Side-Scrolling-Orientierung und 34 weitere Design-/Kameraregeln (F01–F16, S01–S18), 16 Abnahmefälle SC01–SC16.

@@ -10,3 +10,5 @@ M07: State Machine: Idle/Move/Air plus explizite Sonderzustände; definierte Üb
 M08: Für neue Bewegungszustände E05/E13 aus rules/classic-early.md anwenden. Übergänge bei Kante, blockiertem Raum, gleichzeitigem Angriff und Trefferwirkung separat testen; keine Originalparameter übernehmen.
 
 Für das aktuelle 2.5D-Projekt gilt zusätzlich der Kameravertrag in sidescrolling.md (S01–S18). Bewegungsphysik nicht vom Kameraoffset, Pixel-Look oder Viewport abhängig machen.
+
+SP01/SP08/SP09: Für Pflichtsprünge reale kombinierte Hülle aus Anlauf, Höhe und Landefläche bestimmen. One-way und bewegte Plattformen separat prüfen.

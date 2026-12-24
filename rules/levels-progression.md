@@ -11,3 +11,5 @@ L08: Verpflichtende Ressourcenwege als abstraktes Zustandsmodell beschreiben und
 L09: Wiederholung mit neuer Entscheidung rechtfertigen, nach hoher Belastung einen Kompetenzmoment anbieten (E09/E15); Prüfergebnis nicht aus angenommener Spielqualität ableiten.
 
 Für kontinuierliches Scrolling prüfen: Landeflächen/Abzweige sichtbar vor Commit, bidirektionale Rückkehr soweit erlaubt, Gegneraktivierung unabhängig vom Rendern und persistente Belohnungen. Siehe sidescrolling.md.
+
+SP01–SP07/SP17–SP18 und research/sidescroller-encounters.md: Stage-Zellen als Lern-/Spawn-Einheiten, nicht als Bildwechsel. JSON-Screening ergänzt echte sichere Pfade, ersetzt sie nicht.

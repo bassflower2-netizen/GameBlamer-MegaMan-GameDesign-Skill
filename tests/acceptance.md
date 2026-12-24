@@ -24,3 +24,6 @@ Skill-Strukturtests sind automatisierbar. SK01–05 sind manuelle/Modell-Verhalt
 
 ## Projektzusatz v0.3.0
 Für das aktuelle 2.5D-Vorhaben F01–F16 und S01–S18 sowie sidescrolling-protocol.md einbeziehen. Python-Modelltests sind keine UE-Functional-Tests.
+
+## Projektzusatz v0.4.0
+SP01–SP24 und SH01–SH24 verpflichtend soweit anwendbar; Quelle tests/shooter-production-protocol.md. G0–G6 dokumentieren. Testreport mit tatsächlich ausgeführten erwarteten IDs abgleichen. Nur synthetische Prüfungen sind in diesem Repository nachgewiesen.

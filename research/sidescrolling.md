@@ -31,3 +31,6 @@ Schussrichtung, Feuerfrequenz, Projektilgeschwindigkeit, Trefferfläche, Recover
 
 ## Messplan
 Erhebe Kamera-Offset, Sichtzeit vor Gefahrenkontakt, Input-to-action, Landing Error, Anzahl unerwarteter Offscreen-Treffer, Wechsel der aktiven Gegner, gefühlte Kameraruhe (freiwilliges Feedback), Zeit bis Restart und Ergebnis bei mehreren Seitenverhältnissen. Gegenprobe: gleiche Graybox mit Raumwechsel- versus Scrollkamera; fließende Variante nur freigeben, wenn mindestens dieselbe Lesbarkeit und stabile Eingabe erreicht werden. Kein numerischer Schwellenwert aus einem Originalspiel behaupten. Siehe rules/sidescrolling.md und tests/sidescrolling-protocol.md für unsere Verträge und Prüfgates.
+
+## Vertiefung v0.4.0
+Die konkrete Planung von Encounter-Zellen, Waffen, Warn-/Aktivintervallen, Sprunghülle, Lernfolge und Bossen steht in sidescroller-encounters.md. UE5.9-spezifische Umsetzung siehe engine/ue59-gameplay.md und engine/ue59-production.md.

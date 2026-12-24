@@ -18,5 +18,11 @@ jobs:
       - run: python scripts/select_context.py cl11
       - run: python scripts/select_context.py classic-full sidescroll ue5 qa
       - run: python scripts/select_context.py prototype
+      - run: python scripts/select_context.py shooter-level
+      - run: python scripts/select_context.py shooter-gameplay
+      - run: python scripts/select_context.py shooter-build
+      - run: python scripts/select_context.py shooter-qa
       - run: python scripts/check_progression.py --self-test
       - run: python scripts/check_camera_contract.py --self-test
+      - run: python scripts/check_shooter_contract.py --self-test
+      - run: python scripts/check_shooter_contract.py --stage examples/neutral-shooter-stage.json

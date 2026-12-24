@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.3.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.4.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,7 +12,14 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-v0.3.0 vertieft alle elf nummerierten Classic-Hauptspiele, ergänzt einen Gesamtreihenvergleich, Side-Scrolling-Genreanalyse, 34 neue Design-/Kameraregeln, UE5.9-Umsetzungsvertrag, Transferexperimente, Abnahmeprotokoll und Kamera-Referenzmodell. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Side-Scroller-Produktion (v0.4.0)
+- [Level/Encounter-Forschung](research/sidescroller-encounters.md) · [SP01–SP24](rules/shooter-production.md)
+- [UE5.9 Gameplay und Kollision](engine/ue59-gameplay.md) · [UE5.9 Rendering, Build und Gates G0–G6](engine/ue59-production.md)
+- [24 Abnahmefälle SH01–SH24](tests/shooter-production-protocol.md) · [synthetische Stage-Deklaration](examples/neutral-shooter-stage.json)
+- Modulauswahl: prototype als kompakter Start; shooter-level, shooter-gameplay, shooter-build und shooter-qa bei konkreten Fragen.
+- Prüfungen: python scripts/check_shooter_contract.py --self-test und python scripts/check_shooter_contract.py --stage examples/neutral-shooter-stage.json. Referenzdaten sind erfunden, keine reale UE-Leveldatei.
 
 ## Vertiefte Classic-Analyse
 - [Mega Man 1](research/classic/CL01-mega-man.md)
@@ -29,10 +36,10 @@ v0.3.0 vertieft alle elf nummerierten Classic-Hauptspiele, ergänzt einen Gesamt
 - [Gesamtsynthese](research/classic/full-comparison.md) · [Classic-Regeln F01–F16](rules/classic-full.md) · [Side-Scrolling-Forschung](research/sidescrolling.md) · [Kamera-Regeln S01–S18](rules/sidescrolling.md) · [16 Abnahmetests](tests/sidescrolling-protocol.md)
 - [Vergleich](research/classic/early-comparison.md) · [16 Regeln](rules/classic-early.md) · [Testprotokoll](tests/classic-early-protocol.md)
 - Qwen/Glimmer: `python scripts/select_context.py cl11` oder `python scripts/select_context.py classic-full sidescroll ue5 qa`. Für direkte Implementierung ohne Forschungsballast: `python scripts/select_context.py prototype`.
-- Für Bionic: installierten Snapshot kontrolliert durch v0.3.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
+- Für Bionic: installierten Snapshot kontrolliert durch v0.4.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
 
 ## Roadmap
-1. Classic 1–11 quellenbasiert analysiert. Projektfokus aktuell Classic und moderner 2.5D-Sidescroller; als Nächstes eigener spielbarer Graybox-Vertikalschnitt und echte Tests.
+1. Classic 1–11 quellenbasiert analysiert. Projektfokus aktuell Classic und moderner 2.5D-Sidescroller; als Nächstes eigener spielbarer Graybox-Vertikalschnitt und echte Tests nach G0–G5, erst dann Ausbau G6.
 2. Später, nur nach Auftrag: X, Zero, ZX: Mobilität, Kampfstile und Fortschritt; Unterschiede und Gegenbeispiele.
 3. Legends, Battle Network, Star Force und Nebenreihen: genreübergreifende Erkenntnisse und Grenzen des Transfers.
 4. Nebenprodukte, regionale Varianten, Remakes und Neuauflagen: Katalogabgleich, keine Doppelzählung.
