@@ -49,6 +49,7 @@ MODULES = {
     "starforce": ["research/network-starforce.md"],
     "spinoffs": ["research/spinoffs.md"],
     "research": ["research/methodology.md", "research/catalog.tsv", "research/catalog-notes.md", "research/sources.md"],
+    "stage-portfolio": ["rules/stage-portfolio.md"],
     "playtest-lab": ["research/playtest-iteration.md", "examples/neutral-playtest.json"],
     "release-evidence": ["engine/ue59-release-evidence.md", "examples/neutral-release-evidence.json"],
     "visual-review": ["engine/ue59-visual-review.md", "rules/presentation.md", "examples/neutral-palette.json"],

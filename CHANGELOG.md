@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.18.0 – 2026-12-24
+- Stage-Portfolio: acht originelle hypothetische Stage-Fragen, Boss-Prüfideen und situative Reward-Verben mit Rolle, Grenze und alternativen Gelegenheiten.
+- Lernbogen, Boss-Formular und PF01–PF10 als Produktionsentscheidungen; kein Ersatz vorhandener Projektinhalte, keine reale Stage-Abnahme.
+
 ## v0.17.0 – 2026-12-24
 - Playtest- und Iterationslabor mit methodischen Quellen D29–D31/P112–P115, UE5.9 lokaler Capture-Architektur, PT01–PT08 und 19 synthetischen Fällen.
 - Kohortenbezogene Deskriptivanalyse, unterschiedliche Expositionsnenner, Abbruch-/Retry-/Waffen-Verfügbarkeitskontrakte. Keine menschliche Playtest-Ausführung oder echte UE-Telemetrie.
