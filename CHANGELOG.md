@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.18.1 – 2026-12-24
+- Portfolio-Beispiel-IDs STG-A–STG-H und RV-A–RV-H von bestehenden Quellen-/Regel-IDs entkoppelt; verhindert irrelevante Quellen im lokalen Kontextbundle. Neuer Regressionstest für Quellen und 32.000-Zeichen-Budget.
+
 ## v0.18.0 – 2026-12-24
 - Stage-Portfolio: acht originelle hypothetische Stage-Fragen, Boss-Prüfideen und situative Reward-Verben mit Rolle, Grenze und alternativen Gelegenheiten.
 - Lernbogen, Boss-Formular und PF01–PF10 als Produktionsentscheidungen; kein Ersatz vorhandener Projektinhalte, keine reale Stage-Abnahme.

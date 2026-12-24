@@ -19,14 +19,14 @@ Nicht alle acht gleichzeitig bauen. Wähle eine Idee, die zur bereits geplanten 
 
 | ID | Eigenes Arbeitsmotiv / Raumsprache | Primärfrage | Sekundärfrage | Boss-Prüfidee | Eigenes Reward-Verb |
 |---|---|---|---|---|---|
-| S01 | Schichtregister – versetzt angeordnete Service-Ebenen, gut lesbare technische Zustände | Wann löst sich eine Sperre? | Wann kann ich während einer kurzen Öffnung schießen? | sichtbare mechanische Zustandswechsel, kontrollierbare Slot-Konkurrenz | R01 **verankern** |
-| S02 | Richtfeld-Park – offene Messfelder mit beweglicher Abschirmung | Welche Schusslinie ist gerade frei? | Wähle Distanz oder Flankenposition in X/Z | gut erkennbare Abschirmung und alternative Höhenlinien | R02 **umlenken** |
-| S03 | Lastkai – eigener modularer Materialtransport mit freien, sichtbaren Landezonen | Lande ich sicher auf bewegter Fläche? | Wann lohnt Bewegung plus Feuer? | räumliche Trennung von Lastbereich und sicherem Boden, angekündigte Betriebszustände | R03 **abfedern** |
-| S04 | Faserwerk – parallele Durchgänge, Energiekanäle, bewusste Abzweige | Nutze ich Deckung oder einen offenen Angriffskorridor? | Vorwärts- gegen Rückzugsentscheidung | sichtbare Änderung verfügbarer Korridore mit verbleibender Route | R04 **durchleiten** |
-| S05 | Signalsortierhalle – deutlich markierte Impulsanzeigen an Oberflächen statt Soundzwang | Wie erkenne ich Wiederholung und Recovery? | Wann lohnt kurzer eigener Angriff? | visuell/optional akustisch klar voneinander unterscheidbare Signaltypen | R05 **verzögern** |
-| S06 | Inspektionsgalerie – identische Objektfamilien mit eindeutigem Funktionssignal | Welches Ziel ist relevant und welches nur Attrappe? | Sicher bleiben statt reflexartiger Schuss-Spam | bewusst lesbare echte/ungefährliche Zielzustände; keine reine Farb- oder Tonfalle | R06 **markieren** |
-| S07 | Auftriebslabor – abgestufte Podeste mit kontrollierbaren, langsameren Übergängen | Entscheide ich zwischen hoher und niedriger Route? | Behalte ich beim Höhenwechsel die Kameraübersicht? | erreichbare Höhenzonen und kontrollierter Stellungswechsel | R07 **überbrücken** |
-| S08 | Rückgewinnungsdepot – zerlegbare eigene Industrieelemente, Raum weitet und verengt sich | Welche Gefahr priorisiere ich beim veränderten Raum? | Wie setze ich die gekannte Basiskombination um? | klar angekündigte modulare Phasen mit jeweils sicherer Alternative | R08 **unterbrechen** |
+| STG-A | Schichtregister – versetzt angeordnete Service-Ebenen, gut lesbare technische Zustände | Wann löst sich eine Sperre? | Wann kann ich während einer kurzen Öffnung schießen? | sichtbare mechanische Zustandswechsel, kontrollierbare Slot-Konkurrenz | RV-A **verankern** |
+| STG-B | Richtfeld-Park – offene Messfelder mit beweglicher Abschirmung | Welche Schusslinie ist gerade frei? | Wähle Distanz oder Flankenposition in X/Z | gut erkennbare Abschirmung und alternative Höhenlinien | RV-B **umlenken** |
+| STG-C | Lastkai – eigener modularer Materialtransport mit freien, sichtbaren Landezonen | Lande ich sicher auf bewegter Fläche? | Wann lohnt Bewegung plus Feuer? | räumliche Trennung von Lastbereich und sicherem Boden, angekündigte Betriebszustände | RV-C **abfedern** |
+| STG-D | Faserwerk – parallele Durchgänge, Energiekanäle, bewusste Abzweige | Nutze ich Deckung oder einen offenen Angriffskorridor? | Vorwärts- gegen Rückzugsentscheidung | sichtbare Änderung verfügbarer Korridore mit verbleibender Route | RV-D **durchleiten** |
+| STG-E | Signalsortierhalle – deutlich markierte Impulsanzeigen an Oberflächen statt Soundzwang | Wie erkenne ich Wiederholung und Recovery? | Wann lohnt kurzer eigener Angriff? | visuell/optional akustisch klar voneinander unterscheidbare Signaltypen | RV-E **verzögern** |
+| STG-F | Inspektionsgalerie – identische Objektfamilien mit eindeutigem Funktionssignal | Welches Ziel ist relevant und welches nur Attrappe? | Sicher bleiben statt reflexartiger Schuss-Spam | bewusst lesbare echte/ungefährliche Zielzustände; keine reine Farb- oder Tonfalle | RV-F **markieren** |
+| STG-G | Auftriebslabor – abgestufte Podeste mit kontrollierbaren, langsameren Übergängen | Entscheide ich zwischen hoher und niedriger Route? | Behalte ich beim Höhenwechsel die Kameraübersicht? | erreichbare Höhenzonen und kontrollierter Stellungswechsel | RV-G **überbrücken** |
+| STG-H | Rückgewinnungsdepot – zerlegbare eigene Industrieelemente, Raum weitet und verengt sich | Welche Gefahr priorisiere ich beim veränderten Raum? | Wie setze ich die gekannte Basiskombination um? | klar angekündigte modulare Phasen mit jeweils sicherer Alternative | RV-H **unterbrechen** |
 
 Diese Identitäten sind nicht "Feuer-, Eis-, Elektro-Bosse". Ein Motiv soll aus der Spielmechanik erwachsen. Umgebung kennt eigene Ursache/Wirkung, wiedererkennbare Formmotive und originelle Technik. Farben/VFX helfen, dürfen nicht die einzige Unterscheidung sein. Jede der Ideen kann als andere optische Welt gestaltet werden; testet erst die Aktion, dann das Motiv.
 
@@ -35,30 +35,30 @@ Die folgende hypothetische Liste enthält keine konkreten historischen Waffen. D
 
 | Reward | Beispiel für Nutzen | Reales Abwägen | Harte Grenze/Test |
 |---|---|---|---|
-| R01 verankern | temporärer eigener Positionsstabilitätsmodus gegen erkennbaren Schub | mobil bleiben oder kurz sicheren Stand wählen | niemals in Geometrie verankern; kein dauerhaftes IFrame; Druckphase ohne Werkzeug lösbar |
-| R02 umlenken | Projektilwirkung einmal kontrolliert zu anderem Ziel lenken | zusätzlicher Input/Zeit statt sofortiger Basislinie | begrenzte Ziele und Winkel, keine unendliche Kette, keine automatische Zielsuche hinter Wänden |
-| R03 abfedern | kurzer eigener Abfangimpuls gegen definierte Projektilklasse | begrenzte Ladung vs. sicherer Ausweichweg | keine Vollimmunität, keine zwingend abzufangenden Treffer |
-| R04 durchleiten | Wirkung entlang kurzer aufeinanderfolgender sichtbarer Ziele oder eigener Leitungspunkte | effiziente Gruppe vs. Einzelziel | begrenzte Reichweite/Effektzahl; kein unkontrolliertes Mehrfachtreffen; B00 bleibt regulär wirksam |
-| R05 verzögern | vorbereitete Wirkung löst später an markiertem Ort aus | Vorausplanung vs. sofortiger Schuss | sichtbarer Countdown, Lebensdauer und gleichzeitiges Limit; Cancel-/Reset-Regel; kein unendlicher Trap-Stack |
-| R06 markieren | kurze Information über schwach erkennbare Situation oder Zielpriorität, optional taktische Wirkung | Analyse-/Aktionszeit vs. sofortiges Feuer | Kernsignale immer ohne Fähigkeit lesbar, keine Geheimschwäche nötig |
-| R07 überbrücken | eigene kontrollierte Zusatzreichweite zur **optionalen** Landefläche | alternative Route vs. Grundpfad | keine Kollisionstunnel; Pflichtpfad ohne Werkzeug; Rückweg und Reset gesichert |
-| R08 unterbrechen | definierte anfällige Vorbereitungsaktion vor Aktivphase stoppen | gezielt timen vs. ausweichen | Cooldown/Resistenz, keine permanente Stunlock-Schleife; kein Abbruch versteckter aktiver Gefahren |
+| RV-A verankern | temporärer eigener Positionsstabilitätsmodus gegen erkennbaren Schub | mobil bleiben oder kurz sicheren Stand wählen | niemals in Geometrie verankern; kein dauerhaftes IFrame; Druckphase ohne Werkzeug lösbar |
+| RV-B umlenken | Projektilwirkung einmal kontrolliert zu anderem Ziel lenken | zusätzlicher Input/Zeit statt sofortiger Basislinie | begrenzte Ziele und Winkel, keine unendliche Kette, keine automatische Zielsuche hinter Wänden |
+| RV-C abfedern | kurzer eigener Abfangimpuls gegen definierte Projektilklasse | begrenzte Ladung vs. sicherer Ausweichweg | keine Vollimmunität, keine zwingend abzufangenden Treffer |
+| RV-D durchleiten | Wirkung entlang kurzer aufeinanderfolgender sichtbarer Ziele oder eigener Leitungspunkte | effiziente Gruppe vs. Einzelziel | begrenzte Reichweite/Effektzahl; kein unkontrolliertes Mehrfachtreffen; B00 bleibt regulär wirksam |
+| RV-E verzögern | vorbereitete Wirkung löst später an markiertem Ort aus | Vorausplanung vs. sofortiger Schuss | sichtbarer Countdown, Lebensdauer und gleichzeitiges Limit; Cancel-/Reset-Regel; kein unendlicher Trap-Stack |
+| RV-F markieren | kurze Information über schwach erkennbare Situation oder Zielpriorität, optional taktische Wirkung | Analyse-/Aktionszeit vs. sofortiges Feuer | Kernsignale immer ohne Fähigkeit lesbar, keine Geheimschwäche nötig |
+| RV-G überbrücken | eigene kontrollierte Zusatzreichweite zur **optionalen** Landefläche | alternative Route vs. Grundpfad | keine Kollisionstunnel; Pflichtpfad ohne Werkzeug; Rückweg und Reset gesichert |
+| RV-H unterbrechen | definierte anfällige Vorbereitungsaktion vor Aktivphase stoppen | gezielt timen vs. ausweichen | Cooldown/Resistenz, keine permanente Stunlock-Schleife; kein Abbruch versteckter aktiver Gefahren |
 
-Nur wenn ein Verb die bestehende Steuerung und Art Direction tatsächlich ergänzt. Insbesondere R01/R03/R07 sind eventuell keine reine Waffe; UI, Eingabebelegung, Animations- und Save-Komplexität müssen erst geklärt werden. Eine Zusatzmatrix mit mehreren simultanen Verben ist kein Erst-Sprint-Ziel. Ein Spezialverb, das keinen nachweisbaren situativen Vorteil hat, nicht als Pflichtcontent erzwingen. Falls der aktuelle Prototyp bereits eigene Werkzeuge definiert, diese Matrix ausschließlich zur Prüfung ihrer Rollenvielfalt nutzen.
+Nur wenn ein Verb die bestehende Steuerung und Art Direction tatsächlich ergänzt. Insbesondere RV-A/RV-C/RV-G sind eventuell keine reine Waffe; UI, Eingabebelegung, Animations- und Save-Komplexität müssen erst geklärt werden. Eine Zusatzmatrix mit mehreren simultanen Verben ist kein Erst-Sprint-Ziel. Ein Spezialverb, das keinen nachweisbaren situativen Vorteil hat, nicht als Pflichtcontent erzwingen. Falls der aktuelle Prototyp bereits eigene Werkzeuge definiert, diese Matrix ausschließlich zur Prüfung ihrer Rollenvielfalt nutzen.
 
 ### Situativer Nutzen statt Drehbuch-Schwäche
 Definiere pro Waffe mindestens zwei Situationen aus verschiedenen Stages, eine ungünstige Rolle, eine neutrale und einen regulären Bosstest. Vor der Kampagnenverteilung werden diese in einer neutralen, frei zugänglichen Testmap erprobt. Kandidaten (kein Versprechen, kein Schadenstableau):
 
 | Werkzeug | Beispiel-Gelegenheit 1 | Beispiel-Gelegenheit 2 | Keine dominante Lösung, weil |
 |---|---|---|---|
-| R01 | S03 angekündigter Schub bei sicherem Stand | S08 Stellungswechsel mit frei bleibender Zone | falsches Verankern eigenen Rückzug erschwert |
-| R02 | S02 freie seitliche Fluglinie | S04 sichtbares Ziel hinter alternativer Flanke | direkte Linie schneller ist |
-| R03 | S02 einzelnes geeignetes Geschoss | S05 vereinzelter bekannter Impuls | mehrere getrennte Gefahren nicht pauschal blockiert |
-| R04 | S04 zwei sichtbare Ziele im Korridor | S08 geeignete modulare Zielgruppe | isolierter Gegner keinen Mehrwert bietet |
-| R05 | S05 absehbares eigenes Zeitfenster | S01 erwartbare Öffnung | bewegliche Ziele entkommen können |
-| R06 | S06 temporäre Prioritätsinfo | S08 mehrere gleichzeitige sichtbare Ziele | Kennzeichnung keine Pflichtinformation ist |
-| R07 | S03 erreichbare optionale Landefläche | S07 alternative Abzweigung | Basisweg weiterhin vollständig ist |
-| R08 | S01 passende unterbrechbare Vorbereitung | S06 eindeutig sichtbare Vorphase | aktive oder nicht anfällige Zustände nicht unterbrochen werden |
+| RV-A | STG-C angekündigter Schub bei sicherem Stand | STG-H Stellungswechsel mit frei bleibender Zone | falsches Verankern eigenen Rückzug erschwert |
+| RV-B | STG-B freie seitliche Fluglinie | STG-D sichtbares Ziel hinter alternativer Flanke | direkte Linie schneller ist |
+| RV-C | STG-B einzelnes geeignetes Geschoss | STG-E vereinzelter bekannter Impuls | mehrere getrennte Gefahren nicht pauschal blockiert |
+| RV-D | STG-D zwei sichtbare Ziele im Korridor | STG-H geeignete modulare Zielgruppe | isolierter Gegner keinen Mehrwert bietet |
+| RV-E | STG-E absehbares eigenes Zeitfenster | STG-A erwartbare Öffnung | bewegliche Ziele entkommen können |
+| RV-F | STG-F temporäre Prioritätsinfo | STG-H mehrere gleichzeitige sichtbare Ziele | Kennzeichnung keine Pflichtinformation ist |
+| RV-G | STG-C erreichbare optionale Landefläche | STG-G alternative Abzweigung | Basisweg weiterhin vollständig ist |
+| RV-H | STG-A passende unterbrechbare Vorbereitung | STG-F eindeutig sichtbare Vorphase | aktive oder nicht anfällige Zustände nicht unterbrochen werden |
 
 Eigene Rollentestmatrix: B00 und alle verfügbaren Werkzeuge gegen (isoliert, Gruppe, Deckung, kurze Öffnung, bewegliche Fläche, sichtbare Projektilgefahr, Boss-Normalfenster, Ressourcenleerstand). Eine Option darf lokal sehr gut sein, solange sie nicht alles besser macht. Bei gleichem Skill-Niveau Verfügbarkeit, Nutzung, Erfolg, Zeit, Energie und Fehlerrisiko getrennt vergleichen (combat-depth, playtest-lab). Den Wert nicht einzig am DPS festmachen.
 

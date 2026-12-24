@@ -104,6 +104,9 @@ class Tests(unittest.TestCase):
     def test_small_topics(self):
         for topic in ["slice-movement","slice-combat","slice-stage","slice-art","autonomous-production"]:
             pack([topic],32000)
+    def test_portfolio_budget_and_refs(self):
+        _, m = pack(["stage-portfolio"], 32000)
+        self.assertEqual(set(m["source_ids"]), {"D01","D09","D18","D19","D20","D23","D26","D29","D30"})
     def test_invalid_budget(self):
         self.assertRaises(ValueError,pack,["movement"],0)
     def test_unsupported_topic(self):
