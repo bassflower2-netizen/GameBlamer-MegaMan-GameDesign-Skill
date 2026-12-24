@@ -39,3 +39,6 @@ jobs:
       - run: python scripts/select_context.py performance-budget
       - run: python scripts/check_art_manifest.py --self-test
       - run: python scripts/check_art_manifest.py --manifest examples/neutral-art-manifest.json
+      - run: python scripts/prepare_context.py --self-test
+      - run: python scripts/prepare_context.py cl11 --describe
+      - run: python scripts/select_context.py agent-eval

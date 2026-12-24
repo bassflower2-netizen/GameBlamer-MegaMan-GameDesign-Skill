@@ -43,6 +43,10 @@ def main():
     assert "engine/ue59-runtime-recipes.md" in select(["ue-runtime"])
     assert "engine/ue59-verification.md" in select(["ue-verify"])
     assert (ROOT / "scripts/check_ue_test_log.py").is_file()
+    assert "tests/agent-evaluation.md" in select(["agent-eval"])
+    assert (ROOT / "scripts/prepare_context.py").is_file()
+    for topic in ["slice-movement", "slice-combat", "slice-stage", "slice-art"]:
+        assert len(select([topic])) >= 3
     assert "exports/autonomous-production.md" in select(["autonomous-production"])
     assert "engine/ue59-runtime-budget.md" in select(["performance-budget"])
     assert (ROOT / "scripts/check_art_manifest.py").is_file()
@@ -67,7 +71,8 @@ def main():
               "research/sidescrolling.md", "tests/sidescrolling-protocol.md", "engine/unreal-engine-5.md"]:
         assert p in full, p
     assert not any(p.startswith("research/classic/CL") for p in full)
-    for path, prefix, count in [("rules/accessibility.md", "AC", 12),
+    for path, prefix, count in [("tests/agent-evaluation.md", "AE", 12),
+                                ("rules/accessibility.md", "AC", 12),
                                 ("rules/combat-depth.md", "CB", 12),
                                 ("rules/design-depth.md", "DD", 20),
                                 ("rules/classic-full.md", "F", 16),

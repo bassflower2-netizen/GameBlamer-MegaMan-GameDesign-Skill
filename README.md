@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.9.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.10.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,7 +12,15 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+Aktuell v0.10.0: alle elf Classic-Hauptspiele vertieft; 115 synthetische Selbsttests in sieben Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 181 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+
+Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Lokale Modelle – Kontext und Agentenprüfung (v0.10.0)
+- python scripts/prepare_context.py cl11 --describe: Modulgrößen und relevante IDs; python scripts/prepare_context.py cl11 --max-chars 32000 erzeugt vollständige Module mit den passenden Quellenzeilen, sofern das Zeichenbudget reicht. Zeichen sind keine Token.
+- Bei kleinem Kontext: slice-movement, slice-combat, slice-stage, slice-art; große Pakete werden nicht still abgeschnitten. --full-sources lädt bewusst vollständiges Register.
+- [A/B-Kompetenzprotokoll](tests/agent-evaluation.md) mit 12 Aufgaben für lokale Agenten; keine tatsächlichen Modellversuche in diesem Release.
+- 15 zusätzliche Context-Selbsttests: python scripts/prepare_context.py --self-test.
 
 ## Autonomie, Performance und Asset-Qualität (v0.9.0)
 - [Autonomer Produktionsbetrieb](exports/autonomous-production.md): größere autonome Arbeitsblöcke, sicheres Git, Wiederaufnahme und dokumentierte Blocker ohne Scheinfleiß.
@@ -64,7 +72,7 @@ v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Pro
 - [Gesamtsynthese](research/classic/full-comparison.md) · [Classic-Regeln F01–F16](rules/classic-full.md) · [Side-Scrolling-Forschung](research/sidescrolling.md) · [Kamera-Regeln S01–S18](rules/sidescrolling.md) · [16 Abnahmetests](tests/sidescrolling-protocol.md)
 - [Vergleich](research/classic/early-comparison.md) · [16 Regeln](rules/classic-early.md) · [Testprotokoll](tests/classic-early-protocol.md)
 - Qwen/Glimmer: `python scripts/select_context.py cl11` oder `python scripts/select_context.py classic-full sidescroll ue5 qa`. Für direkte Implementierung ohne Forschungsballast: `python scripts/select_context.py prototype`.
-- Für Bionic: installierten Snapshot kontrolliert durch v0.9.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
+- Für Bionic: installierten Snapshot kontrolliert durch v0.10.0 ersetzen, siehe [Ladeplan](exports/qwen-lm-studio.md).
 
 ## Roadmap
 1. Classic 1–11 quellenbasiert analysiert. Projektfokus aktuell Classic und moderner 2.5D-Sidescroller; als Nächstes eigener spielbarer Graybox-Vertikalschnitt und echte Tests nach G0–G5, erst dann Ausbau G6.

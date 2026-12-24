@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.10.0 – 2026-12-24
+- Selektive Kontextgenerierung mit relevanten Quellen-IDs, Budgetprüfung und 15 Selbsttests; Zeichenbudget statt behaupteter Tokenmessung.
+- Vier kleine Slice-Selektoren und zwölf A/B-Aufgaben AE01–AE12 zur tatsächlichen Agentenkompetenz, keine lokalen Modellmessungen.
+- Installations-/CI-Prüfungen aktualisiert.
+
 ## v0.9.0 – 2026-12-24
 - Autonomer Produktionsbetrieb mit zusammenhängenden Gates, persistentem Journal, sicheren Branch-/Build-Preflight und Kontextwiederaufnahme.
 - Runtime Budget, LFS-/Paketidentität, Art-Deklarationsprüfer mit 19 synthetischen Testfällen und optionaler Dateipräsenzprüfung.
