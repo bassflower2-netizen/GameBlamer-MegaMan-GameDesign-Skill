@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "source": "synthetic_fixture",
+  "consent_recorded": false,
+  "project_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "build_id": "toy-build",
+  "variant_id": "A",
+  "stage_id": "toy-stage",
+  "map_revision": "toy-revision",
+  "experience": "mixed-example",
+  "input_profile": "controller",
+  "difficulty": "default",
+  "route_profile": "base-only",
+  "rooms": [
+    "entry",
+    "challenge",
+    "finish",
+    "unreached"
+  ],
+  "weapons": [
+    "base",
+    "utility"
+  ],
+  "attempts": [
+    {
+      "participant": "p01",
+      "id": "a01",
+      "attempt_index": 1,
+      "visits": [
+        {
+          "room": "entry",
+          "outcome": "advance",
+          "active_s": 8,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "challenge",
+          "outcome": "death",
+          "active_s": 12,
+          "damage_events": 1,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          },
+          "cause": "gap"
+        }
+      ]
+    },
+    {
+      "participant": "p01",
+      "id": "a02",
+      "attempt_index": 2,
+      "visits": [
+        {
+          "room": "entry",
+          "outcome": "advance",
+          "active_s": 6,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "challenge",
+          "outcome": "advance",
+          "active_s": 9,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "finish",
+          "outcome": "clear",
+          "active_s": 10,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "participant": "p02",
+      "id": "a03",
+      "attempt_index": 1,
+      "visits": [
+        {
+          "room": "entry",
+          "outcome": "advance",
+          "active_s": 9,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "challenge",
+          "outcome": "backtrack",
+          "active_s": 10,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "entry",
+          "outcome": "advance",
+          "active_s": 3,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        },
+        {
+          "room": "challenge",
+          "outcome": "quit",
+          "active_s": 7,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "participant": "p03",
+      "id": "a04",
+      "attempt_index": 1,
+      "visits": [
+        {
+          "room": "entry",
+          "outcome": "interrupted",
+          "active_s": 2,
+          "damage_events": 0,
+          "available_weapons": {
+            "base": {
+              "uses": 2,
+              "effective_uses": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.17.0 – 2026-12-24
+- Playtest- und Iterationslabor mit methodischen Quellen D29–D31/P112–P115, UE5.9 lokaler Capture-Architektur, PT01–PT08 und 19 synthetischen Fällen.
+- Kohortenbezogene Deskriptivanalyse, unterschiedliche Expositionsnenner, Abbruch-/Retry-/Waffen-Verfügbarkeitskontrakte. Keine menschliche Playtest-Ausführung oder echte UE-Telemetrie.
+
 ## v0.16.0 – 2026-12-24
 - Zentraler Skill-Runner mit allen Suiten, Fixtures, sämtlichen Selektoren, JSON-Report und sechs Selbsttests; CI und Bionic-Update vereinfacht.
 - Release-Evidenzvertrag mit 22 Mindestpositionen G0–G5, 24 synthetischen Selbsttests, sicheren lokalen relativen Pfaden und Datei-Hash-Abgleich. Keine Authentisierung, Engine- oder reale Spielabnahme.

@@ -268,3 +268,14 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | D27 | https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/ | Entwicklerartikel über visuelle Hierarchie, Silhouetten und Übereinstimmung von Spielsignal/Hitbox; transferiertes allgemeines Designprinzip |
 | D28 | https://cdn.akamai.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf | NPAR 2007, abstrakte Hinweise zu Silhouette, luminanz- und farbbetonter 3D-Stilisierung; Abstract, kein Volltextreview |
 | P111 | https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102 | Xbox Accessibility Guideline 102, Kontrastempfehlungen und unterschiedliche Größen/Status; keine Zertifizierung |
+
+## Playtests und lokale Telemetrie (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| D29 | https://www.gamedeveloper.com/design/closing-the-loop-validating-design-decisions-using-player-data-for-a-platformer | Entwicklerbericht über Levelstart-, Death- und Heatmap-Telemetrie, keine Originallevels übernommen |
+| D30 | https://gamesuserresearch.com/choose-the-right-playtest-method/ | Beobachtung, Interview, Analytics, Befragung; Interpretation und methodische Grenzen |
+| D31 | https://gamesuserresearch.com/how-to-analyze-playtest-data/ | Kombination quantitativer/qualitativer Beobachtung und thematische Auswertung; Artikel, nicht Video-Vollanalyse |
+| P112 | https://dev.epicgames.com/documentation/unreal-engine/ingame-analytics-for-unreal-engine?application_version=5.9 | UE5.9 Analytics-Interface und optionale Provider |
+| P113 | https://dev.epicgames.com/documentation/unreal-engine/file-logging-analytics-provider-for-unreal-engine | Datei-Provider als Entwicklungswerkzeug, wachsender Speicher bei Release-Nutzung |
+| P114 | https://dev.epicgames.com/documentation/unreal-engine/using-the-gameplay-debugger-in-unreal-engine | Gameplay Debugger, Laufzeitzustand und Kategorien |
+| P115 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/FEngineAnalytics | Editor-Telemetriesingleton ausschließlich für Epic; eigene Game-Provider getrennt |

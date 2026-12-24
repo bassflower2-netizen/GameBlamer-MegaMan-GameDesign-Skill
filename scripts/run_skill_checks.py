@@ -17,7 +17,7 @@ SUITES = (
     "check_progression", "check_camera_contract", "check_shooter_contract",
     "check_ue_test_log", "check_balance_contract", "check_art_manifest",
     "prepare_context", "check_motion_trace", "check_campaign", "check_combat_trace",
-    "check_layout", "check_visual_palette", "check_release_evidence",
+    "check_layout", "check_visual_palette", "check_release_evidence", "analyze_playtest",
 )
 FIXTURES = (
     ("check_shooter_contract.py", "--stage", "examples/neutral-shooter-stage.json"),
@@ -29,6 +29,7 @@ FIXTURES = (
     ("check_layout.py", "--layout", "examples/neutral-layout.json"),
     ("check_visual_palette.py", "--palette", "examples/neutral-palette.json"),
     ("check_release_evidence.py", "--manifest", "examples/neutral-release-evidence.json", "--root", "."),
+    ("analyze_playtest.py", "--dataset", "examples/neutral-playtest.json"),
 )
 
 
@@ -63,7 +64,7 @@ class RunnerTests(unittest.TestCase):
     def test_manual(self): self.assertEqual(parse_count("PASS a\nPASS b\n"), (2,0))
     def test_skipped(self): self.assertEqual(parse_count("Ran 3 tests in 0s\nOK (skipped=1)"), (3,1))
     def test_empty(self): self.assertEqual(parse_count("Build succeeded"), (0,0))
-    def test_no_engine(self): self.assertTrue(all(x.startswith(("check_", "prepare_")) for x in SUITES))
+    def test_no_engine(self): self.assertTrue(all(x.startswith(("check_", "prepare_", "analyze_")) for x in SUITES))
 
 
 def main():

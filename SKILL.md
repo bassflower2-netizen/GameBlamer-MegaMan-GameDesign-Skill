@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.16.0
+# GameBlamer MegaMan GameDesign Skill – v0.17.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -57,6 +57,7 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | Layout-Export / Raumgeometrie / Pfadscreening | engine/ue59-layout-lab.md |
 | Zugänglichkeit / Controller / Difficulty / Fokus | rules/accessibility.md |
 | Autonomer Produktionslauf, Git und Wiederaufnahme | exports/autonomous-production.md |
+| Reale Playtests, Lernkurve, Balancing-Iteration | research/playtest-iteration.md |
 | Agentenkompetenz und Skill-A/B | tests/agent-evaluation.md |
 | Release-Evidenz / zentraler Skill-Check | engine/ue59-release-evidence.md |
 | Runtime Budget / Package-Identität / Art-Manifest | engine/ue59-runtime-budget.md |
@@ -76,6 +77,7 @@ Alle elf nummerierten Classic-Hauptspiele sind quellenbasiert vertieft (research
 Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py prüfen; Kamera-/Aktivierungsmodell mit scripts/check_camera_contract.py. Shooter-Deklarationen, Treffer- und Reset-Invarianten mit scripts/check_shooter_contract.py prüfen. Alle drei sind synthetische Referenzmodelle, kein Engine-Test. Die neutrale JSON ist eine Testfixture mit erfundenen Zahlen, kein fertiges UE-Level. Glimmer-Installation ist laut Nutzer ein lokaler Snapshot; Version ausdrücklich prüfen und neue GitHub-Version kontrolliert neu installieren.
 
 ## Freigabegate
+- Für menschliche Spielversuche playtest-lab und PT01–PT08: lokale Zustimmung, Expositionsnenner, getrennte Kohorten, Beobachtung plus Spielererklärung; keine simulierte Spielermeinung, kein automatisches Tuning nach reinen Zahlen.
 - Vor Skill-Installation python scripts/run_skill_checks.py. Für G0–G5 release-evidence: 22 minimale Belegpositionen, echte Projektprotokolle plus inhaltliche und manuelle Kontrolle; Dateiintegrität niemals mit Gameplay-PASS gleichsetzen.
 - Visualpass: visual-review und VR01–VR10. Tatsächliche Screens/Clips, korrekte Figurenidentität, getrennte menschliche Ästhetikabnahme; Graybox und Palette allein sind kein G4-PASS.
 - Basisfähigkeiten ermöglichen regulären Spielfortschritt; optionale Verstärker eröffnen Alternativen.
