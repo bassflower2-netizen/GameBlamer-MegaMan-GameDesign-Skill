@@ -1,0 +1,125 @@
+id	series	title	year_hint	platform_hint	category	status	sources
+CL01	Classic	Mega Man	1987	NES	main	preliminary	C1;C2;S1
+CL02	Classic	Mega Man 2	1988	NES	main	preliminary	C1;C2;S1
+CL03	Classic	Mega Man 3	1990	NES	main	preliminary	C1;C2;S1
+CL04	Classic	Mega Man 4	1991	NES	main	preliminary	C1;C2;S1
+CL05	Classic	Mega Man 5	1992	NES	main	preliminary	C1;C2;S1
+CL06	Classic	Mega Man 6	1993	NES	main	preliminary	C1;C2;S1
+CL07	Classic	Mega Man 7	1995	SNES	main	preliminary	C1;C2;S1
+CL08	Classic	Mega Man 8	1996	PS/Saturn	main	preliminary	C1;C2;S1
+CL09	Classic	Mega Man 9	2008	Wii/PS3/X360	main	preliminary	C1;C2;S1
+CL10	Classic	Mega Man 10	2010	Wii/PS3/X360	main	preliminary	C1;C2;S1
+CL11	Classic	Mega Man 11	2018	PC/PS4/XOne/Switch	main	preliminary	C1;C2;S1
+GB01	Classic	Dr. Wily's Revenge	1991	GB	handheld	queued	S1;S2
+GB02	Classic	Mega Man II	1991	GB	handheld	queued	S1;S2
+GB03	Classic	Mega Man III	1992	GB	handheld	queued	S1;S2
+GB04	Classic	Mega Man IV	1993	GB	handheld	queued	S1;S2
+GB05	Classic	Mega Man V	1994	GB	handheld	queued	S1;S2
+CS01	Classic	Mega Man & Bass	1998	SNES	spinoff	queued	S1;S2;S5
+CS02	Classic	Challengers from the Future	1999	WonderSwan	spinoff	queued	S1;S2;S5
+CS03	Classic	Mega Man (DOS)	1990	PC	spinoff	queued	S1;S2;S5
+CS04	Classic	Mega Man 3 (DOS)	1992	PC	spinoff	queued	S1;S2;S5
+CS05	Classic	Mega Man (Game Gear)	1995	Game Gear	spinoff	queued	S1;S2;S5
+CS06	Classic	Rockman Strategy	2001	PC	spinoff	queued	S1;S2;S5
+CS07	Classic	Wily & Right's RockBoard	1993	Famicom	spinoff	queued	S1;S2;S5
+CS08	Classic	Mega Man Soccer	1994	SNES	spinoff	queued	S1;S2;S5
+CS09	Classic	The Power Battle	1995	Arcade	spinoff	queued	S1;S2;S5
+CS10	Classic	The Power Fighters	1996	Arcade	spinoff	queued	S1;S2;S5
+CS11	Classic	Battle & Chase	1997	PS	spinoff	queued	S1;S2;S5
+CS12	Classic	Super Adventure Rockman	1998	PS/Saturn	spinoff	queued	S1;S2;S5
+CS13	Classic	Street Fighter X Mega Man	2012	PC	spinoff	queued	S1;S2;S5
+CS14	Classic	Rockman VR: A Targeted Virtual World!!	2020	VR	spinoff	queued	S1;S2;S5
+CS15	Classic	Panic Shot! Rockman	1992	Pinball	spinoff	queued	S1;S2;S5
+CS16	Classic	Pachislot Rockman Ability	2018	Pachislot	spinoff	queued	S1;S2;S5
+CR01	Classic	The Wily Wars	1994	Mega Drive	remake	queued	S1;S2;S5
+CR02	Classic	Mega Man Powered Up	2006	PSP	remake	queued	S1;S2;S5
+CR03	Classic	Mega Man Battle & Fighters	2000	NGPC	remake	queued	S1;S2;S5
+CM01	Classic	Rockman Bug Sweeper	2003	Mobile	mobile	queued	S2
+CM02	Classic	Rockman Panic Fire	2003	Mobile	mobile	queued	S2
+CM03	Classic	Rockman Slot	2003	Mobile	mobile	queued	S2
+CM04	Classic	Rockman GP	2004	Mobile	mobile	queued	S2
+CM05	Classic	Mega Man Pinball	2004	Mobile	mobile	queued	S2
+CM06	Classic	Mega Man Space Rescue	2004	Mobile	mobile	queued	S2
+CM07	Classic	Rockman Tennis	2007	Mobile	mobile	queued	S2
+CM08	Classic	Chokkan! Rockman	2008	Mobile	mobile	queued	S2
+CM09	Classic	Mega Man: Rush Marine	2009	Mobile	mobile	queued	S2
+CM10	Classic	Rockman no Dot Art Logic	2011	Mobile	mobile	queued	S2
+CM11	Classic	Rockman Diver	2011	Mobile	mobile	queued	S2
+CM12	Classic	Rockman Solitaire	2012	Mobile	mobile	queued	S2
+CM13	Classic	Rockman Poker	2012	Mobile	mobile	queued	S2
+X01	X	Mega Man X	1993	SNES	main	preliminary	S3;S5;C3
+X02	X	Mega Man X2	1994	SNES	main	preliminary	S3;S5;C3
+X03	X	Mega Man X3	1995	SNES	main	preliminary	S3;S5;C3
+X04	X	Mega Man X4	1997	PS/Saturn	main	preliminary	S3;S5;C3
+X05	X	Mega Man X5	2000	PS	main	preliminary	S3;S5;C3
+X06	X	Mega Man X6	2001	PS	main	preliminary	S3;S5;C3
+X07	X	Mega Man X7	2003	PS2	main	preliminary	S3;S5;C3
+X08	X	Mega Man X8	2004	PS2	main	preliminary	S3;S5;C3
+XS01	X	Mega Man Xtreme	2000	GBC	spinoff	queued	S3;S5
+XS02	X	Mega Man Xtreme 2	2001	GBC	spinoff	queued	S3;S5
+XS03	X	Mega Man X: Command Mission	2004	PS2/GC	spinoff	queued	S3;S5
+XS04	X	Mega Man Maverick Hunter X	2005	PSP	spinoff	queued	S3;S5
+XS05	X	Mega Man X DiVE	2020	Mobile/PC	spinoff	queued	S3;S5
+XS06	X	Mega Man X DiVE Offline	2023	PC/Mobile	spinoff	queued	S3;S5
+XS07	X	Mega Man X Mobile	2011	Mobile	spinoff	queued	S3;S5
+Z01	Zero	Mega Man Zero	2002	GBA	main	preliminary	C4;S1
+Z02	Zero	Mega Man Zero 2	2003	GBA	main	preliminary	C4;S1
+Z03	Zero	Mega Man Zero 3	2004	GBA	main	preliminary	C4;S1
+Z04	Zero	Mega Man Zero 4	2005	GBA	main	preliminary	C4;S1
+ZX01	ZX	Mega Man ZX	2006	DS	main	preliminary	C4;S1
+ZX02	ZX	Mega Man ZX Advent	2007	DS	main	preliminary	C4;S1
+L01	Legends	Mega Man Legends	1997	PS	main	preliminary	S1;S2;S5
+L02	Legends	Mega Man Legends 2	2000	PS	main	preliminary	S1;S2;S5
+L03	Legends	The Misadventures of Tron Bonne	1999	PS	main	preliminary	S1;S2;S5
+L04	Legends	Rockman DASH: Itsutsu no Shima no Daibōken!	2008	Mobile	main	preliminary	S1;S2;S5
+LM01	Legends	Kobun ga Tobun?	2001	Mobile	mobile	queued	S2
+LM02	Legends	Oshioki Kobun	2001	Mobile	mobile	queued	S2
+LM03	Legends	Kumitate Kobun	2001	Mobile	mobile	queued	S2
+LM04	Legends	Roll-chan no 15 Panel	2002	Mobile	mobile	queued	S2
+LM05	Legends	Rockman DASH Golf	2003	Mobile	mobile	queued	S2
+BN01	Battle Network	Mega Man Battle Network	2001	GBA	main	preliminary	C6;C7;S4
+BN02	Battle Network	Mega Man Battle Network 2	2001	GBA	main	preliminary	C6;C7;S4
+BN03	Battle Network	Mega Man Battle Network 3 White	2002	GBA	main	preliminary	C6;C7;S4
+BN04	Battle Network	Mega Man Battle Network 3 Blue (Black JP)	2002	GBA	main	preliminary	C6;C7;S4
+BN05	Battle Network	Mega Man Battle Network 4 Red Sun	2003	GBA	main	preliminary	C6;C7;S4
+BN06	Battle Network	Mega Man Battle Network 4 Blue Moon	2003	GBA	main	preliminary	C6;C7;S4
+BN07	Battle Network	Mega Man Battle Network 5 Team ProtoMan	2004	GBA	main	preliminary	C6;C7;S4
+BN08	Battle Network	Mega Man Battle Network 5 Team Colonel	2005	GBA	main	preliminary	C6;C7;S4
+BN09	Battle Network	Mega Man Battle Network 6 Cybeast Gregar	2005	GBA	main	preliminary	C6;C7;S4
+BN10	Battle Network	Mega Man Battle Network 6 Cybeast Falzar	2005	GBA	main	preliminary	C6;C7;S4
+BS01	Battle Network	Network Transmission	2003	GameCube	spinoff	queued	S4;S2
+BS02	Battle Network	Rockman EXE WS	2003	WonderSwan Color	spinoff	queued	S4;S2
+BS03	Battle Network	Battle Chip Challenge	2003	GBA	spinoff	queued	S4;S2
+BS04	Battle Network	Rockman EXE 4.5 Real Operation	2004	GBA	spinoff	queued	S4;S2
+BS05	Battle Network	Phantom of Network	2004	Mobile	spinoff	queued	S4;S2
+BS06	Battle Network	Rockman EXE The Medal Operation	2005	Arcade	spinoff	queued	S4;S2
+BS07	Battle Network	Rockman EXE Battle Chip Stadium	2005	Arcade	spinoff	queued	S4;S2
+BS08	Battle Network	Legend of Network	2007	Mobile	spinoff	queued	S4;S2
+BS09	Battle Network	Battle Chip Challenge N1 Battle	2003	WonderSwan Color	spinoff	queued	S4;S2
+BS10	Battle Network	Battle Network 5 Double Team DS	2005	DS	spinoff	queued	S4;S2
+BS11	Battle Network	Operate Shooting Star	2009	DS	spinoff	queued	S4;S2
+SF01	Star Force	Mega Man Star Force Pegasus	2006	DS	main	preliminary	C8;S1
+SF02	Star Force	Mega Man Star Force Leo	2006	DS	main	preliminary	C8;S1
+SF03	Star Force	Mega Man Star Force Dragon	2006	DS	main	preliminary	C8;S1
+SF04	Star Force	Mega Man Star Force 2 Zerker x Ninja	2007	DS	main	preliminary	C8;S1
+SF05	Star Force	Mega Man Star Force 2 Zerker x Saurian	2007	DS	main	preliminary	C8;S1
+SF06	Star Force	Mega Man Star Force 3 Black Ace	2008	DS	main	preliminary	C8;S1
+SF07	Star Force	Mega Man Star Force 3 Red Joker	2008	DS	main	preliminary	C8;S1
+CO01	Mixed	Rockman Complete Works	1999	PS	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO02	Mixed	Rockman Collection Special Box	2003	PS2	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO03	Mixed	Mega Man Anniversary Collection	2004	GC/PS2/Xbox	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO04	Mixed	Mega Man X Collection	2006	GC/PS2	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO05	Mixed	Mega Man Zero Collection	2010	DS	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO06	Mixed	Mega Man Legacy Collection	2015	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO07	Mixed	Mega Man Legacy Collection 2	2017	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO08	Mixed	Mega Man X Legacy Collection	2018	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO09	Mixed	Mega Man X Legacy Collection 2	2018	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO10	Mixed	Mega Man Zero/ZX Legacy Collection	2020	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO11	Mixed	Battle Network Legacy Collection Vol. 1	2023	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO12	Mixed	Battle Network Legacy Collection Vol. 2	2023	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+CO13	Mixed	Star Force Legacy Collection	2026	PC/Console	collection	queued	C1;C3;C4;C6;C8;S1;S5
+UN01	Mixed	Mega Man: Dual Override	TBA	TBA	unreleased	queued	S1;S3
+UN02	Mixed	Mega Man Legends 3	cancelled	3DS	unreleased	queued	S1;S3
+UN03	Mixed	Mega Man Universe	cancelled	PS3/X360	unreleased	queued	S1;S3
+UN04	Mixed	Mega Man Online	cancelled	PC	unreleased	queued	S1;S3
+UN05	Mixed	Mega Man Star Force 4	cancelled	DS	unreleased	queued	S1;S3
