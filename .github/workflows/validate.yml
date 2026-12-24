@@ -35,3 +35,7 @@ jobs:
       - run: python scripts/select_context.py art-pipeline
       - run: python scripts/select_context.py stage-authoring
       - run: python scripts/select_context.py accessibility
+      - run: python scripts/select_context.py autonomous-production
+      - run: python scripts/select_context.py performance-budget
+      - run: python scripts/check_art_manifest.py --self-test
+      - run: python scripts/check_art_manifest.py --manifest examples/neutral-art-manifest.json

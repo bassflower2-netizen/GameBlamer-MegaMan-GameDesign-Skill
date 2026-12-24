@@ -1,0 +1,4 @@
+{"schema": 1, "assets": [
+  {"id":"neutral-concept","kind":"reference","status":"REFERENCE","required_for_release":false,"permission":"self_created","source":"ArtSource/Concepts/neutral.png","ue_asset":null,"map":null,"review_evidence":[]},
+  {"id":"neutral-platform","kind":"static_mesh","status":"PROXY","required_for_release":true,"permission":"self_created","source":"ArtSource/Meshes/neutral.fbx","ue_asset":null,"map":null,"review_evidence":[]}
+]}

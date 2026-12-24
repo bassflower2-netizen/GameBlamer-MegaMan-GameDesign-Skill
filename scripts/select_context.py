@@ -26,6 +26,8 @@ MODULES = {
     "art-pipeline": ["engine/ue59-art-pipeline.md", "rules/presentation.md"],
     "stage-authoring": ["engine/ue59-stage-authoring.md", "rules/shooter-production.md"],
     "accessibility": ["rules/accessibility.md"],
+    "autonomous-production": ["exports/autonomous-production.md"],
+    "performance-budget": ["engine/ue59-runtime-budget.md", "examples/neutral-art-manifest.json"],
     "production-depth": ["rules/design-depth.md"],
     "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "rules/shooter-production.md", "rules/design-depth.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
     "shooter-level": ["research/sidescroller-encounters.md", "rules/shooter-production.md"],

@@ -43,6 +43,9 @@ def main():
     assert "engine/ue59-runtime-recipes.md" in select(["ue-runtime"])
     assert "engine/ue59-verification.md" in select(["ue-verify"])
     assert (ROOT / "scripts/check_ue_test_log.py").is_file()
+    assert "exports/autonomous-production.md" in select(["autonomous-production"])
+    assert "engine/ue59-runtime-budget.md" in select(["performance-budget"])
+    assert (ROOT / "scripts/check_art_manifest.py").is_file()
     assert "engine/ue59-stage-authoring.md" in select(["stage-authoring"])
     assert "rules/accessibility.md" in select(["accessibility"])
     assert "research/combat-balance.md" in select(["combat-depth"])
@@ -77,7 +80,7 @@ def main():
     source_keys = re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M)
     sources = set(source_keys)
     assert len(source_keys) == len(sources), "Duplicate source ID"
-    for path in ["rules/accessibility.md", "engine/ue59-stage-authoring.md", "research/combat-balance.md", "engine/ue59-art-pipeline.md", "engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
+    for path in ["exports/autonomous-production.md", "engine/ue59-runtime-budget.md", "rules/accessibility.md", "engine/ue59-stage-authoring.md", "research/combat-balance.md", "engine/ue59-art-pipeline.md", "engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
         source_mentions = set(re.findall(r"\b[PDR]\d{2}\b", (ROOT / path).read_text(encoding="utf-8")))
         assert source_mentions <= sources and len(source_mentions) >= 3, (path, source_mentions)
     with (ROOT / "research/catalog.tsv").open(encoding="utf-8", newline="") as fp:

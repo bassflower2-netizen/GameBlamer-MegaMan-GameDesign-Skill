@@ -225,3 +225,12 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P92 | https://dev.epicgames.com/documentation/ja-jp/unreal-engine/level-instancing-in-unreal-engine | UE5.9 Level Instancing und Packing, dokumentierter Mesh-only-Packing-Mechanismus; japanischer Seitenpfad mit englischem Suchauszug |
 | P93 | https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108 | Microsoft XAG 108, verschiedene Schwierigkeits- und Zugangsbarrieren, keine Aussage zum Originalspiel |
 | P94 | https://learn.microsoft.com/en-us/xbox/accessibility/xag-version-history | Microsoft XAG 107/108 Änderungslog, Remapping und Difficulty-Presets |
+
+## Betrieb, Performance und Paket (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P95 | https://dev.epicgames.com/documentation/unreal-engine/timing-insights-in-unreal-engine | UE5.9 Timing Insights, CPU/GPU-Frame- und Thread-Timing |
+| P96 | https://dev.epicgames.com/documentation/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine?lang=en-US | UE5.9 UAT RunUAT, Build/Cook/Package-Schritte und CLI |
+| P97 | https://git-scm.com/docs/git-worktree | Git-Dokumentation, unabhängige Working Trees |
+| P98 | https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage?platform=windows | GitHub-Dokumentation, git lfs track und gitattributes |
+| P99 | https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage | GitHub-Dokumentation, Pointer vs. Binärdaten |

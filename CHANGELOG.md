@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.0 – 2026-12-24
+- Autonomer Produktionsbetrieb mit zusammenhängenden Gates, persistentem Journal, sicheren Branch-/Build-Preflight und Kontextwiederaufnahme.
+- Runtime Budget, LFS-/Paketidentität, Art-Deklarationsprüfer mit 19 synthetischen Testfällen und optionaler Dateipräsenzprüfung.
+- Quellen P95–P99, neue Selektoren und CI. Keine reale UE- oder visuelle Abnahme.
+
 ## v0.8.0 – 2026-12-24
 - Alle elf Classic-Berichte um titelbezogene Entscheidungs- und Engine-Labore ergänzt.
 - UE5.9 Stage-Authoring: konkrete Map-/Datenarchitektur, Kalibrierung, Editor-/Cook-Validierung, wiederholbare Map-Arbeit.
