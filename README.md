@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.11.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.12.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,9 +12,14 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.11.0: alle elf Classic-Hauptspiele vertieft; 137 synthetische Selbsttests in acht Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 185 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.12.0: alle elf Classic-Hauptspiele vertieft; 164 synthetische Selbsttests in neun Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 187 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Kampagne und Save-Recovery (v0.12.0)
+- [Campaign/Save](engine/ue59-campaign-save.md) CP01–CP12: Missionswahl, stabile IDs, einmalige Rewards, A/B-Generationen, Recovery und verifizierte UI-Übergänge.
+- python scripts/check_campaign.py --self-test; python scripts/check_campaign.py --campaign examples/neutral-campaign.json.
+- 27 Modelltests; neutrale 8+Bonus+Final-Struktur mit 386 rechnerischen Clear-Mengen; keine reale Save-/Map-Ausführung. Selektor campaign-save.
 
 ## Bewegungslabor (v0.11.0)
 - [Motion Lab](engine/ue59-motion-lab.md), ML01–ML08: Controller-/Sprung-/Stop-/Framerate-Tests mit dokumentiertem Capture.

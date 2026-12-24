@@ -242,3 +242,9 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P101 | https://dev.epicgames.com/documentation/en-us/unreal-engine/characters-in-unreal-engine | UE5.9 Character, Capsule, Skeletal Mesh, CMC |
 | P102 | https://dev.epicgames.com/documentation/unreal-engine/trace-quick-start-guide-in-unreal-engine?lang=en-US | UE5.9 Trace.Bookmark und Steuerung von Trace-Aufnahmen |
 | P103 | https://dev.epicgames.com/documentation/unreal-engine/developer-guide-to-tracing-in-unreal-engine?lang=en-US | UE5.9 TRACE_BOOKMARK für seltene Zustandswechsel und strukturierte Trace-Events |
+
+## Kampagnen-Lifecycle (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P104 | https://dev.epicgames.com/documentation/unreal-engine/programming-subsystems-in-unreal-engine | UE5.9 Subsystem-Lebenszeiten; GameInstanceSubsystem |
+| P105 | https://dev.epicgames.com/documentation/unreal-engine/game-section-of-the-unreal-engine-project-settings?application_version=5.9 | UE5.9 Primary Asset Rules/Manager Settings |

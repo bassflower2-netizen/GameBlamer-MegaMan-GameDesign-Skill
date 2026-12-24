@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.12.0 – 2026-12-24
+- Kampagnengraph, idempotente Rewards und modelliertes A/B-Save-Protokoll mit 27 synthetischen Testfällen und CP01–CP12 für echte Engine-QA.
+- Quellen P104/P105, Selektor und CI. Keine reale Save-I/O- oder Map-Ausführung.
+
 ## v0.11.0 – 2026-12-24
 - Motion Lab mit acht Engine-Abnahmefällen, numerischer Capture-Policy, neutraler Trace-Fixture, 22 synthetischen Tests; keine tatsächlichen UE-Messwerte.
 - Quellen P100–P103, dreistellige Quellen-ID-Prüfung, Selektor und CI.

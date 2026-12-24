@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "catalog_id": "neutral-campaign-v1",
+  "base_weapon": "base",
+  "final_stage": "final",
+  "stages": [
+    {"id":"a","requires":[],"reward":"tool_a","required":true,"map":"/Game/Owned/StageA"},
+    {"id":"b","requires":[],"reward":"tool_b","required":true,"map":"/Game/Owned/StageB"},
+    {"id":"c","requires":[],"reward":"tool_c","required":true,"map":"/Game/Owned/StageC"},
+    {"id":"d","requires":[],"reward":"tool_d","required":true,"map":"/Game/Owned/StageD"},
+    {"id":"e","requires":[],"reward":"tool_e","required":true,"map":"/Game/Owned/StageE"},
+    {"id":"f","requires":[],"reward":"tool_f","required":true,"map":"/Game/Owned/StageF"},
+    {"id":"g","requires":[],"reward":"tool_g","required":true,"map":"/Game/Owned/StageG"},
+    {"id":"h","requires":[],"reward":"tool_h","required":true,"map":"/Game/Owned/StageH"},
+    {"id":"bonus","requires":["a"],"reward":"tool_bonus","required":false,"map":"/Game/Owned/Bonus"},
+    {"id":"final","requires":["a","b","c","d","e","f","g","h"],"reward":null,"required":true,"map":"/Game/Owned/Final"}
+  ]
+}
