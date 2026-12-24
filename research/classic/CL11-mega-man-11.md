@@ -27,3 +27,8 @@ CL09/10 zeigen den Wert reduzierter Grundregeln; CL11 zeigt, dass moderne visuel
 - T11-C: eine eigene Stage-Boss-Lerneinheit mit sicherer Einführung, Variation, Kombination und eindeutigem Bossfenster; erfasse Verständnis ohne zusätzliche Anleitung.
 - T11-D: Assistenz-Presets, getrennte Lesbarkeitsoptionen, deterministische State-Resets unter mehreren FPS; protokolliere echte Spieltests separat.
 Offen: exakte Gear-Dauer, Sonderregeln, Kameragrenzen, Timing, Leistungsfähigkeit einzelner Waffen und reale Spielerreaktionen. Keine Originalwerte oder konkrete Stage-Geometrien übernommen.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: moderne Ausdruckskraft braucht alte Klarheit.** D05/D23 beschreiben die Verbindung verständlicher Konzepte von Figur, Welt und Waffe; P18 temporäre Effekte. Eine neue 2.5D-Ästhetik ist dann sinnvoll, wenn ein Themenmotiv unmittelbar als Raum- oder Kampfproblem erkannt wird. Für jeden der acht eigenen Bosse festlegen: Form/Bewegungsmerkmal aus Distanz, mechanischer Schwerpunkt, wie Stage ihn lehrt, mögliche eigene Belohnung und deren Einsatz außerhalb des Bosses. Vor Bekleidung oder Detailarbeit ein Silhouetten-/Telegraph-Test mit Proxy. 
+UE: 3D-Mesh-Orientierung und Camera Side View entkoppeln. Für temporäre Verstärkungen zuerst Zeitdomänen prüfen: Physik, Eingabe, Gegner/Projektile, HUD, Pause, Cooldown; lieber eng adressierte eigene Zeit-/Effektparameter als pauschale globale Zeitänderung. Bei getrennten Zeitdomänen müssen Mündungsfeuer und echte Trefferfenster synchron bleiben. Erst nach Stufe stabiler Basisimplementierung. Keine Übernahme der bestehenden Formensprache oder genauen Gear-Regeln. Art-Pipeline und Input-/Bossprüfung als verpflichtender Produktionsnachweis.

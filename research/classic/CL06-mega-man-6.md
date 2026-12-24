@@ -26,3 +26,8 @@ R25 belegt die Rollen von Mehrfachrichtung, kurzzeitiger Unterbrechung und boden
 - T06-C: neutrale Landeflächen mit variabler Höhe/Distanz; quantifiziere Landefehler, Vorschauzeit und Abbruchmöglichkeiten bei 30/60/120 FPS. Vergleiche ohne alternative Bewegung.
 - T06-D: direkte Umschaltung versus Menü; messen Eingabezeit, falsche Auswahl und Unterbrechungen. Keine Übernahme originaler Transformationsassets.
 Offen: exakte Auswirkungen aller Modi, genaue Flugzeit, Varianten regionaler Ausgaben, tatsächliche Effektivität und fundortabhängige Abhängigkeiten. Alle Zahlen für eigene Mechanik separat messen.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: Werkzeugwechsel verlangt ehrliche Raumverträge.** P11 dokumentiert Alternativformen und Nachteile, R24 beschreibt optionale Routen. Ein eigener Mechanismus mit begrenzter Bewegungsressource erweitert nicht einfach die Sprungweite; er ändert die verfügbaren Landepositionen, Rückkehrkosten und Kampfmöglichkeiten. Entwerfe zulässige Zustandswechsel vor und nach Betreten enger oder gefährlicher Bereiche, einschließlich Budget null mitten im Flug. Weise Ausweichfläche und Mindestrestbudget aus, ohne exakte Karte zu kopieren.
+UE: Floor/ceiling sweep, zeitgebundener Verbrauch und Recovery als getrennte Verträge; kein Teleport aus Kollisionsfehlern als normale Lösung. Reiche eine Bewegungs-Kalibrierkarte mit konservativem gemessenem Landefenster ein. Eine optionale Route mit höherer Flexibilität darf einen normalen Weg abkürzen, aber nicht dessen Existenz kaschieren. Test: Basischarakter, eigener Bewegungsvorteil, Vorteil während der Passage beendet, Checkpoint nach Formwechsel. Das Modell beantwortet Ressourcenlogik; Gameplay-Landung braucht Engine-Video/Log.

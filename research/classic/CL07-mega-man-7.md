@@ -26,3 +26,8 @@ R40 beschreibt temporäre Bindung bestimmter Gegner, eine richtungsbeeinflussbar
 - T07-C: Miniwirtschaft mit optionalen Hilfen; prüfe Währung nie negativ, einmalige Sammelbelohnung, Transaktionspersistenz, Rückkehr nach Tod und Abschluss bei null Währung.
 - T07-D: optionales Umgebungsrätsel mit Hinweis, sichere Rückkehr und Boss ohne Zusatzkauf. Gegenprobe ohne Suchhilfe; erfasse Suchdauer und zufällige Interaktionen.
 Offen: sichtbare Weltgröße, Lauf- und Sprungspezifika, Kapitelgrenzen, konkrete Ökonomie und regionales Tuning. Keine Ausrüstungsliste, Preise oder Bossabfolge aus dem Original übernehmen.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: langfristige Ökonomie nicht mit Schadensökonomie verwechseln.** P12 dokumentiert einen Händler; R27 die gestufte Auswahl. Für das eigene Spiel nur dann eine Währung einführen, wenn die Basis-Slice bereits Spaß macht. Modell: gesicherter Kontostand, einmalige Erwerbs-ID, Kauftransaktion mit Preisprüfung und bestätigtem Save; im UI Grundfähigkeit, einmalig gekauftes Upgrade und Verbrauchsobjekt getrennt benennen. Lege vorab fest, welche Einnahmen bei Reset erhalten bleiben. Sonst kann der Spieler durch Retry triviale Einnahmen vervielfachen oder bei unklarem Verlust keine Hilfe mehr bekommen.
+UE-Test: exakt ausreichende Währung, knapper Kontostand, Doppelklick/Controller-Repeat, Kauf beim Save-Fehler, Exit und Resume. Ein bewusst kleines Einstiegsangebot kann Wahlüberlastung begrenzen, darf aber die Langzeitfreiheit nicht ohne Regel verbergen. Visuell sind Cinematic-/Porträtdetail und Gameplay-Kamera zwei unterschiedliche Anforderungen; A/B der Ansicht bei identischer Physik statt die Figur im Bild einfach größer machen.

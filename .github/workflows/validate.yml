@@ -33,3 +33,5 @@ jobs:
       - run: python scripts/check_balance_contract.py --balance examples/neutral-balance.json
       - run: python scripts/select_context.py combat-depth
       - run: python scripts/select_context.py art-pipeline
+      - run: python scripts/select_context.py stage-authoring
+      - run: python scripts/select_context.py accessibility

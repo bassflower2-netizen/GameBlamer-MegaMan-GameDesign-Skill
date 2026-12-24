@@ -26,3 +26,8 @@ R39 bestätigt einen an den Rutschzustand gekoppelten Angriff und ein Geschoss, 
 - T05-C: markierter optionaler Abzweig mit kontinuierlichem Scrolling, sichtbarer Rückkehrmöglichkeit und Checkpoint. Prüfe Rückwärtslauf, Despawn, erneuten Eintritt und persistierte Sammelstücke.
 - T05-D: ein eigener Traversal-Modifikator in ungefährlicher Einführung, Variation und Kombination; protokolliere Missverständnisse der Eingabe. Optionale Kamerabewegungen ausschaltbar.
 Offen: genaue Unterschiede der Waffenenergie, Bossfenster, Fassung, Eingabe- und Physikwerte. Keine Karten, Sammelpositionen oder Schadensmatrix übernehmen.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: Nebenmotiv darf Hauptfluss nicht zerstören.** P10/R22 zeigen das missionsübergreifende Sammelziel und Hilfen. Teile eigene Sammelobjekte in sichtbar/suchbar/erlernt; nie „zufällig hinter der Kamera“ als vierte Klasse. Lege je collectible eine Aussage fest: Welches Verhalten wird belohnt (Raum beobachten, Timing, optionale Risikoentscheidung)? Bewerte, ob der Spieler beim ersten Pass vermuten kann, dass ein Abzweig existiert. Wenn beim Weitergehen ein einseitiger Abschnitt beginnt, deklarierte Rückkehrmöglichkeit oder klare spätere Wiederholbarkeit. 
+UE: persistente stabile ID getrennt von temporärem Actor; Sammlung, Checkpoint, Tod, Stage-Abbruch und erneutes Betreten mit derselben ID testen. Die Freischaltung wird einmalig aus Menge bestätigter IDs abgeleitet, nicht aus Eventanzahl. Keine Hauptprogressionssperre durch die optionale Sammlung. Ein Support-Bonus wird gegen dieselben Szenarien mit/ohne Bonus getestet: verändert er eine Teilaufgabe oder erledigt er alle Gegner ohne Positionierung? Nur der erste Fall fördert das gewünschte Kernspiel.

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.8.0 – 2026-12-24
+- Alle elf Classic-Berichte um titelbezogene Entscheidungs- und Engine-Labore ergänzt.
+- UE5.9 Stage-Authoring: konkrete Map-/Datenarchitektur, Kalibrierung, Editor-/Cook-Validierung, wiederholbare Map-Arbeit.
+- Accessibility- und Controller-Regeln mit 12 Engine-/Hardware-Abnahmefällen AC01–AC12, P89–P94, Selektoren und CI. Keine reale Ausführung dieser zwölf Fälle.
+
 ## v0.7.0 – 2026-12-24
 - Combat-Balance-Lab, 12 überprüfbare Verträge CB01–CB12, synthetischer Boss-/Waffen-Zeitfensterprüfer mit 20 Gegenproben.
 - Eigenständige UE5.9 Art-Pipeline für Rig, Mesh, Pixel-Look, HUD, visuelle Nachweise; D26 und P76–P88 ergänzt.

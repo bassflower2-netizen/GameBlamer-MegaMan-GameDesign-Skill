@@ -68,3 +68,8 @@ Thementrennung erleichtert Orientierung, sofern sich die Räume auch funktional 
 
 ## 9. Forschungsgrenzen
 Keine empirischen Waffenmetriken, kein eigener NES-Test. Modus, Region, Controller, Save-Assist und Emulatorversion später im Protokoll festhalten. Prüfe alle acht Missionsstarts, Reserveverhalten, Energietransfer und die problematischen Sonderfälle. Die Kritikpunkte sind sekundäre Beobachtungen und eigene Designhypothesen, keine objektive Gesamtnote.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: gleiche Regel, wechselnder Kontext.** D01 beschreibt die Gestaltung über Gelände und Position, R09 die subjektive Beobachtung einer sehr attraktiven Waffe. Trenne deshalb Gegneranzahl von räumlicher Schwierigkeit. Eigene Versuchsreihe: eine Rolle und drei Graybox-Zustände, jeweils nur Standflächenbreite ODER Annäherungswinkel ODER Zeit für Ausweg ändern. Danach denselben Raum mit alternativem Werkzeug spielen. Vergleich: erster Treffer, Restgesundheit, Wechselrate, Zeitverlust und Fehlertyp. Der anspruchsvollste Fall braucht weiterhin eine erkennbare Antwort ohne Spezialwaffe. Wenn alle Fälle bei optionaler Waffe trivial und beim Standard frustrierend sind, zuerst Raum/Trefferfenster prüfen, nicht blind deren Schaden halbieren. Die Rolle der Pause zwischen Aufgaben ebenfalls messen: Kann ein Spieler nach einer stressigen Kombination wieder aufmerksam reagieren? D20 begründet das separat betrachtete Rücksetzdesign, nicht die tatsächliche Qualität dieses Titels.
+UE: eine einzige Encounter-Definition parametrieren, pro Konfiguration den Build und Seed speichern; in A/B dieselben Input- und Respawnregeln. Entscheidung nach realem Spieltest, nicht nach der Modell-Fixture.

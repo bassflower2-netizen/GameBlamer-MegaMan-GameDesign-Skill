@@ -215,3 +215,13 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P86 | https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine | Texture-Filter, Mips, Streaming, Compression |
 | P87 | https://dev.epicgames.com/documentation/unreal-engine/instanced-static-mesh-component-in-unreal-engine | Eigenschaften und Grenzen ISM |
 | P88 | https://dev.epicgames.com/documentation/unreal-engine/dpi-scaling-in-unreal-engine | DPI-Skalierung und Kurve |
+
+## Stage-Authoring und Spielzugang (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P89 | https://dev.epicgames.com/documentation/unreal-engine/data-validation-in-unreal-engine?application_version=5.9 | UE5.9 Data Validation Plugin, Editor und Commandlet |
+| P90 | https://dev.epicgames.com/documentation/unreal-engine/data-driven-gameplay-elements-in-unreal-engine | UE5.9 DataTable/CurveTable, datenbasierte Parameter |
+| P91 | https://dev.epicgames.com/documentation/unreal-engine/editor-utility-widgets-in-unreal-engine | UE5.9 Editor Utility Widgets, Beta, nicht für Runtime |
+| P92 | https://dev.epicgames.com/documentation/ja-jp/unreal-engine/level-instancing-in-unreal-engine | UE5.9 Level Instancing und Packing, dokumentierter Mesh-only-Packing-Mechanismus; japanischer Seitenpfad mit englischem Suchauszug |
+| P93 | https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108 | Microsoft XAG 108, verschiedene Schwierigkeits- und Zugangsbarrieren, keine Aussage zum Originalspiel |
+| P94 | https://learn.microsoft.com/en-us/xbox/accessibility/xag-version-history | Microsoft XAG 107/108 Änderungslog, Remapping und Difficulty-Presets |

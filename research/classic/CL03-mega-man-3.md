@@ -69,3 +69,8 @@ Nach der freien Eröffnungsphase folgt eine erweiterte Prüfung mit veränderten
 
 ## 9. Grenzen
 Keine eigene Session und keine originalen numerischen Bewegungsparameter. In späteren Tests echte Version, Eingaben, FPS, Controller und Phase protokollieren. Kombinationen der Zustandsmaschine und besondere Inventar-/Fortschrittsbedingungen prüfen. Erst mit nachvollziehbarer eigener Evidenz auf verified setzen.
+
+## Vertiefung v0.8.0 – Entscheidungs- und Engine-Labor (H)
+
+**Entwurfsentscheidung: Zustandskomplexität als Preis neuer Bewegungsfreiheit.** P03 belegt den erweiterten Werkzeugkasten, R12/R14 seine Traversalvarianten. Eine zusätzliche Taste ist nicht unbedingt zusätzliche Tiefe, wenn dadurch zehn Übergänge unsauber werden. Entwerfe ein eigenes Action-Transition-Spreadsheet: Ground/Air/LowClearance/Hurt/Dead/Paused × Jump/Move/Fire/Special; jede Zeile bekommt Allow/Reject/Buffer und eine eindeutige Rückkehrregel. Speziell prüfen: Verlassen einer Plattform im Impuls, gehaltenes Feuern während Treffer, blockiertes Zurückkehren zur großen Collision-Hülle. Neben guter Animation müssen dieselben Inputfolgen gleiche Gameplayzustände erzeugen. 
+UE: ein funktionales Testlevel mit neutralen niedrigen Durchgängen und offenen sicheren Endzonen; Blueprint/CMC Zustände protokollieren, Capsule vor und nach Wechsel messen. Vergleiche zunächst Basis und genau eine Ergänzung, ohne alle späteren Systeme einzubauen. Der Agent soll jede neue Aktion auch wieder entfernen können, wenn sie alle Grundrätsel trivialisieren würde.
