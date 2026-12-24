@@ -6,6 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = {
     "classic": ["research/classic.md"],
+    "cl01": ["research/classic/CL01-mega-man.md"],
+    "cl02": ["research/classic/CL02-mega-man-2.md"],
+    "cl03": ["research/classic/CL03-mega-man-3.md"],
+    "classic-early": ["research/classic/early-comparison.md", "rules/classic-early.md", "tests/classic-early-protocol.md"],
     "x": ["research/x-series.md"],
     "zero": ["research/zero-zx.md"],
     "zx": ["research/zero-zx.md"],
@@ -23,7 +27,7 @@ MODULES = {
     "qa": ["tests/acceptance.md"],
     "qwen": ["exports/qwen-lm-studio.md"],
 }
-SERIES = {"classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
+SERIES = {"cl01", "cl02", "cl03", "classic-early", "classic", "x", "zero", "zx", "legends", "network", "starforce", "spinoffs"}
 
 def select(topics):
     invalid = set(topics) - MODULES.keys()

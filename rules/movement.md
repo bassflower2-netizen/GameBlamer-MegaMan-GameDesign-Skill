@@ -6,3 +6,5 @@ M04: Coyote-Time und Eingabepuffer als optionale, eigenständige Komfortparamete
 M05: Kamera: begrenzter Bewegungsvorlauf, stabile vertikale Orientierung, sichtbarer Landepunkt; Effekte dürfen die Spielinformation nicht verschleiern.
 M06: Controller und Tastatur gleichwertig unterstützen; Deadzones, Rebinding, digitale/analoge Variation testen.
 M07: State Machine: Idle/Move/Air plus explizite Sonderzustände; definierte Übergangsprioritäten, Unterbrechungen und Abbruchbedingungen; Zustände in Tests reproduzieren.
+
+M08: Für neue Bewegungszustände E05/E13 aus rules/classic-early.md anwenden. Übergänge bei Kante, blockiertem Raum, gleichzeitigem Angriff und Trefferwirkung separat testen; keine Originalparameter übernehmen.

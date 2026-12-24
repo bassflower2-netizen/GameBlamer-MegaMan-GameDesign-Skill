@@ -1,7 +1,7 @@
 id	series	title	year_hint	platform_hint	category	status	sources
-CL01	Classic	Mega Man	1987	NES	main	preliminary	C1;C2;S1
-CL02	Classic	Mega Man 2	1988	NES	main	preliminary	C1;C2;S1
-CL03	Classic	Mega Man 3	1990	NES	main	preliminary	C1;C2;S1
+CL01	Classic	Mega Man	1987	NES	main	researched	P01;P04;D01;R01;R02;R03;R04;R05
+CL02	Classic	Mega Man 2	1988	NES	main	researched	P02;P05;D01;D02;D03;R06;R07;R08;R09;R10;R11
+CL03	Classic	Mega Man 3	1990	NES	main	researched	P03;P06;P07;R12;R13;R14;R15;R16;R17;R18;R19
 CL04	Classic	Mega Man 4	1991	NES	main	preliminary	C1;C2;S1
 CL05	Classic	Mega Man 5	1992	NES	main	preliminary	C1;C2;S1
 CL06	Classic	Mega Man 6	1993	NES	main	preliminary	C1;C2;S1

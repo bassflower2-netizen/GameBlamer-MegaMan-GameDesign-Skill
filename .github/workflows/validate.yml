@@ -14,3 +14,5 @@ jobs:
           python-version: '3.12'
       - run: python scripts/validate.py
       - run: python scripts/select_context.py classic movement boss qa
+      - run: python scripts/select_context.py cl02
+      - run: python scripts/check_progression.py --self-test

@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.1.0
+# GameBlamer MegaMan GameDesign Skill – v0.2.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -18,7 +18,12 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | Auftrag | Pflichtmodule |
 |---|---|
 | Titelinventar / Analyse | research/catalog.tsv, research/methodology.md, research/sources.md; passendes Reihenmodul |
-| Classic | research/classic.md |
+| Classic – Übersicht | research/classic.md |
+| CL01 / Mega Man 1 | research/classic/CL01-mega-man.md |
+| CL02 / Mega Man 2 | research/classic/CL02-mega-man-2.md |
+| CL03 / Mega Man 3 | research/classic/CL03-mega-man-3.md |
+| Classic 1–3 Vergleich | research/classic/early-comparison.md, rules/classic-early.md |
+| Classic 1–3 Prototyp oder QA | rules/classic-early.md, tests/classic-early-protocol.md |
 | X / actionorientierte Mobilität | research/x-series.md |
 | Zero / ZX | research/zero-zx.md |
 | Legends | research/legends.md |
@@ -33,6 +38,9 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 
 ## Transferprozess
 Für jede Regel: Erkenntnis → möglicher Wirkmechanismus → eigenständige Variante → prüfbare Erwartung → Test → Entscheidung. Baue nicht blind mehrere widersprüchliche Systeme zusammen. Priorisiere die Identität und Spielschleife des eigenen Projekts. Ein ausgewogenes Beispiel ist kein Beweis, dass es für jede Zielgruppe funktioniert.
+
+## Forschungsstand und Modulwahl
+Die frühe Classic-Trilogie ist quellenbasiert vertieft (researched), aber ohne eigenen Playtest. Verwende den Titel-Selektor cl01, cl02, cl03; classic-early lädt nur die Synthese und neuen Prüfregeln. Bei allen Designs aus diesen Spielen rules/classic-early.md beachten. Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py in abstrakten Modellen prüfen. Keine echten Spielewerte daraus ableiten.
 
 ## Freigabegate
 - Basisfähigkeiten ermöglichen regulären Spielfortschritt; optionale Verstärker eröffnen Alternativen.

@@ -20,3 +20,38 @@ Die Quellen dienen der sachlichen Einordnung. Kein Anspruch auf vollständige Me
 | S6 | https://en.wikipedia.org/wiki/Mega_Man | Reihenabgrenzung und Einordnung |
 
 Offene Aufgaben: offizielle Handbücher pro Spiel erschließen, Erstveröffentlichungen und Regionsvarianten validieren, Mobile-Katalog mit mehreren Quellen abgleichen. Für einzelne Spielmerkmale in Erstanalysen ohne spezifische Fundstelle gilt H (Transfer- oder Recherchehypothese).
+
+## Vertiefung CL01–CL03 (2026-12-24)
+A: Hersteller/Handbuch. D: Entwicklerzeugnis, ggf. übersetzt oder sekundär berichtet; dokumentiert Absicht, nicht Ergebnis. C: Sekundärquelle. Suchauszüge sind begrenzte Fundstellen und nicht als vollständig gelesene Seiten auszugeben.
+
+| ID | Quelle | Fundstelle/Evidenz |
+|---|---|---|
+| P01 | https://captown.capcom.com/en/classic_games/4 | A; Capcom, englische Produktseite: Levelwahl und Belohnungswaffen |
+| P02 | https://captown.capcom.com/en/classic_games/6 | A; Capcom: acht Hauptgegner, Heilreserve, Passwort |
+| P03 | https://captown.capcom.com/en/classic_games/42 | A; Capcom: Rutschen, Begleiter und neue Figuren |
+| P04 | https://www.digitpress.com/library/manuals/nes/Mega%20Man.pdf | A; US-Handbuch, Spielhinweise S. 4–5; Suchauszug geprüft |
+| P05 | https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NABBE.pdf | A; Nintendo-gehostetes NES-Handbuch, v.a. Getting Started, Special Items, Passwords, Weapons S. 15; abgerufen |
+| P06 | https://www.vgmuseum.com/mrp/manual-mm3.htm | A; Transkription des US-NES-Handbuchs (nicht GB!), Suchauszug Playing the Game; direkter Abruf fehlgeschlagen |
+| P07 | https://frameadvance.net/sources/mega-man-3-nes-manual/ | Quellenindex für archiviertes US-NES-Handbuch: S. 4–7 Eingabe, 8–9 Energie, 10–11 Rush, 12 Passwörter; Suchauszug |
+| D01 | https://shmuplations.com/megaman/ | D; übersetztes Kitamura-Interview (2011), Level Design and Replayability und Creating Mega Man; direkt gelesen |
+| D02 | https://automaton-media.com/en/news/this-wasnt-something-capcom-forced-me-to-do-mega-man-2-creator-talks-about-why-the-game-was-made-in-only-three-months/ | D/C; Bericht zu Kitamuras Rückblick über Entwicklungsbasis und Levelarbeit; Suchauszug |
+| D03 | https://www.patreon.com/ak_blueprints/posts/mm-35-level-5-177200941?l=uk-UA | D; AK's Blueprints, Level Design 5; ausschließlich öffentlich sichtbarer Auszug, kein Zugriff auf gesperrten Rest |
+| R01 | https://www.megamanwiki.com/wiki/Mega_Man_%28video_game%29 | C; CL01 Weapons, Robot Master stages, erneute Bosskämpfe; Suchauszug |
+| R02 | https://strategywiki.org/wiki/Mega_Man/Walkthrough | C; sechs wählbare Missionen, Schwächen und vier Finalabschnitte; Suchauszug |
+| R03 | https://www.neoseeker.com/mega-man/faqs/74639-enemy.html | C; CL01 Spieler-FAQ zu Stacheln und Pflichtwerkzeug; Suchauszug |
+| R04 | https://www.gameindustry.com/editorials/save-state/save-state-battles-the-robot-masters-of-mega-man-one/ | C; retrospektive Beobachtungen zu Missionen und Werkzeugen; Suchauszug |
+| R05 | https://strategywiki.org/wiki/Mega_Man/Wily_Fortress_1 | C; Pflichtwerkzeug und Rückkehrmöglichkeit; Suchauszug, keine Layoutübernahme |
+| R06 | https://retromaggedon.com/index.php/mega-man-2-nes-passwords/ | C; Grenzen des Passwortfortschritts; Suchauszug |
+| R07 | https://www.mobygames.com/game/5084/mega-man-2/ | C; Nutzer-/Rezensionsbeschreibung der Levelsysteme, keine Publisherquelle; Suchauszug |
+| R08 | https://gamesense15.substack.com/p/mega-retrospective-2-mega-man-2-1988 | C; Retroanalyse, Terrain und Bewegungsverhalten; Suchauszug |
+| R09 | https://www.anatomyofgames.com/2014/06/05/the-anatomy-of-mega-man-2-iii-rearmed/ | C; Jeremy Parish, Kritik an dominanter Spezialwaffe; Suchauszug |
+| R10 | https://www.anatomyofgames.com/2014/07/16/the-anatomy-of-mega-man-2-xv-passive-threats/ | C; Jeremy Parish, Pflichtressourcen und Bossrätsel; Suchauszug |
+| R11 | https://www.heypoorplayer.com/2017/06/03/mega-man-2-retro-review/ | C; Rezension und Reibung bei Spezialmunitionsmangel; Suchauszug |
+| R12 | https://gamefaqs.gamespot.com/nes/563443-mega-man-3/faqs/23481 | C; NES-FAQ: Traversalvarianten und Energie; Suchauszug |
+| R13 | https://www.gameindustry.com/editorials/save-state/save-state-continues-his-mega-man-series-marathon-with-mega-man-three/3/ | C; Rezension der Zusatzphase und Schwierigkeitsentwicklung; Suchauszug |
+| R14 | https://mmhp.net/GameHints/MM3.html | C; mehrere Schwächenkreise, Adapter und Progressionsphasen; Suchauszug |
+| R15 | https://conservancy.umn.edu/server/api/core/bitstreams/702f7be3-1f96-42c0-8652-72c143096cae/content#page=68 | C; University of Minnesota Repository, S. 55–57, pädagogische Levelstruktur; einschlägiger Abschnitt gelesen |
+| R16 | https://www.mmhp.net/GameHints/MM3-Data.html | C; qualitative Bossrollen und Effekte; Suchauszug |
+| R17 | https://videogamecritic.com/nesmm.htm | C; subjektive NES-Rezension, technische und Designbeobachtungen; Suchauszug |
+| R18 | https://strategywiki.org/wiki/Mega_Man_3/Weapons | C; qualitative Waffenrollen; Suchauszug, keine Schadensmatrix übernommen |
+| R19 | https://gamefaqs.gamespot.com/nes/563443-mega-man-3/reviews/165300 | C; kritische Rezension der Zusatzphase; Suchauszug |

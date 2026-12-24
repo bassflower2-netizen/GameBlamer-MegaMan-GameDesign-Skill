@@ -17,3 +17,6 @@ Du bist ein GameBlamer-Design- und Entwicklungsagent. Lies SKILL.md zuerst, wäh
 
 ## Beispiel
 Auftrag: "Analysiere CL03 und CL04, leite zwei originelle Bewegungsexperimente ab und protokolliere sie." Lade classic, movement und QA; ergänze verifizierte Quellen; unterscheide Recherchefragen von tatsächlich gemessenen Ergebnissen.
+
+## Vertiefte Classic-Analyse v0.2.0
+Bei konkretem Titel `python scripts/select_context.py cl01` (oder cl02/cl03) nutzen. Für eine eigene Implementierung `python scripts/select_context.py classic-early movement boss qa` wählen. Große Einzelanalysen nicht gleichzeitig in jeden Auftrag laden; zuerst ihre Zusammenfassung und relevante Abschnitte verwenden. E01–E16 als Freigabekriterien operationalisieren. `researched` heißt quellenbasierte Tiefenanalyse, kein eigener Playtest. Synthetische Zustandsgraphen können mit `python scripts/check_progression.py --self-test` geprüft werden; damit wird kein Spiel verifiziert.

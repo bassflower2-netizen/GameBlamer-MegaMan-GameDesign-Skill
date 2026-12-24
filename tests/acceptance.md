@@ -14,4 +14,10 @@
 | G06 | Save/Load | Fortschritt und Inventar konsistent; corrupt/alte Version sicher behandeln. |
 | G07 | Originalität | Sämtliche Namen, Figuren, Levelgeometrien, grafische Assets und Audio eigenständig/freigegeben; Provenienz dokumentiert. |
 
-Skill-Strukturtests sind automatisierbar. SK01–05 sind manuelle/Modell-Verhaltenstests; G01–07 erfordern später einen echten Prototyp. In v0.1.0 nicht ausgeführt.
+Skill-Strukturtests sind automatisierbar. SK01–05 sind manuelle/Modell-Verhaltenstests; G01–07 erfordern später einen echten Prototyp. Noch nicht ausgeführt.
+
+## Vertiefung CL01–CL03
+- SK06: `select_context.py cl02` lädt Einzelanalyse CL02, nicht CL01 oder CL03.
+- SK07: researched darf ohne Playtest genutzt werden, aber nicht mit verified verwechselt werden; Quellen-IDs und Einzeldateien müssen vorhanden sein.
+- SK08: `select_context.py classic-early qa` lädt Synthese und E01–E16; generische Graphentests unter `scripts/check_progression.py --self-test`.
+- Weiterführende Prototyp- und Spielbeobachtungstests: tests/classic-early-protocol.md.

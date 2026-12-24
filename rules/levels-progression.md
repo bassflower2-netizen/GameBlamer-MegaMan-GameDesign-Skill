@@ -6,3 +6,6 @@ L04: Baue Checkpoints so, dass Wiederholungen den relevanten Lernschritt erneut 
 L05: Unterscheide Schwierigkeit nach Reaktion, Planung, Präzision und Ressourcenmanagement; erhöhe nicht alle Dimensionen gleichzeitig.
 L06: Speichere Fortschritt versioniert, atomar und wiederherstellbar; erneutes Laden darf weder Belohnungen duplizieren noch regulären Fortschritt blockieren.
 L07: Zugänglichkeit: Rebinding, Farb-/Formcodes, Untertitel, optionale Effektreduktion, transparente Hilfen; Kernkampf auf mindestens zwei Schwierigkeitsprofilen testen.
+
+L08: Verpflichtende Ressourcenwege als abstraktes Zustandsmodell beschreiben und alle erreichbaren Nicht-Zielzustände auf Rückkehr/Sieg prüfen; E01–E03 aus rules/classic-early.md und scripts/check_progression.py nutzen.
+L09: Wiederholung mit neuer Entscheidung rechtfertigen, nach hoher Belastung einen Kompetenzmoment anbieten (E09/E15); Prüfergebnis nicht aus angenommener Spielqualität ableiten.
