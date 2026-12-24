@@ -248,3 +248,9 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 |---|---|---|
 | P104 | https://dev.epicgames.com/documentation/unreal-engine/programming-subsystems-in-unreal-engine | UE5.9 Subsystem-Lebenszeiten; GameInstanceSubsystem |
 | P105 | https://dev.epicgames.com/documentation/unreal-engine/game-section-of-the-unreal-engine-project-settings?application_version=5.9 | UE5.9 Primary Asset Rules/Manager Settings |
+
+## Combat Runtime und Ereignisfolgen (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P106 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/EMontageNotifyTickType__Type | UE5.9 MontageNotifyTickType Queued und BranchingPoint |
+| P107 | https://dev.epicgames.com/documentation/unreal-engine/random-streams-in-unreal-engine?application_version=5.9 | UE5.9 Random Streams, seedbasierte wiederholbare Zufallszahlen |

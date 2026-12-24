@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.12.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.13.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,9 +12,14 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.12.0: alle elf Classic-Hauptspiele vertieft; 164 synthetische Selbsttests in neun Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 187 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.13.0: alle elf Classic-Hauptspiele vertieft; 192 synthetische Selbsttests in zehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 189 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Combat Runtime Lab (v0.13.0)
+- [Combat Runtime](engine/ue59-combat-runtime-lab.md), RT01–RT10: Attack-Auswahl, ThreatSlots, Telegraph, Hitresolver, Damage, IFrames, Reset-/Death-Epochen.
+- python scripts/check_combat_trace.py --self-test; Beispiel: python scripts/check_combat_trace.py --trace examples/neutral-combat-trace.json --policy examples/neutral-combat-policy.json.
+- 28 synthetische Ledger-Prüfungen; tatsächliche Runtime-Capture, Visual- und Physics-Checks separat. Selektor combat-runtime.
 
 ## Kampagne und Save-Recovery (v0.12.0)
 - [Campaign/Save](engine/ue59-campaign-save.md) CP01–CP12: Missionswahl, stabile IDs, einmalige Rewards, A/B-Generationen, Recovery und verifizierte UI-Übergänge.

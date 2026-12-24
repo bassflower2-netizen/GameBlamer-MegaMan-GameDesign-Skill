@@ -48,3 +48,6 @@ jobs:
       - run: python scripts/select_context.py campaign-save
       - run: python scripts/check_campaign.py --self-test
       - run: python scripts/check_campaign.py --campaign examples/neutral-campaign.json
+      - run: python scripts/select_context.py combat-runtime
+      - run: python scripts/check_combat_trace.py --self-test
+      - run: python scripts/check_combat_trace.py --trace examples/neutral-combat-trace.json --policy examples/neutral-combat-policy.json

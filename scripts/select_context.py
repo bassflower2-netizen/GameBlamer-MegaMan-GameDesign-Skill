@@ -49,6 +49,7 @@ MODULES = {
     "starforce": ["research/network-starforce.md"],
     "spinoffs": ["research/spinoffs.md"],
     "research": ["research/methodology.md", "research/catalog.tsv", "research/catalog-notes.md", "research/sources.md"],
+    "combat-runtime": ["engine/ue59-combat-runtime-lab.md", "rules/combat-depth.md", "examples/neutral-combat-policy.json"],
     "campaign-save": ["engine/ue59-campaign-save.md", "rules/levels-progression.md", "examples/neutral-campaign.json"],
     "motion-lab": ["engine/ue59-motion-lab.md", "rules/movement.md", "examples/neutral-motion-policy.json"],
     "movement": ["rules/movement.md"],

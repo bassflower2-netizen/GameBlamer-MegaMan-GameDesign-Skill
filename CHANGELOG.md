@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.13.0 – 2026-12-24
+- Combat Runtime Lab: eigener Attack-State-Vertrag, geordnete Ereignis-Capture und 28 synthetische Ledger-Prüfungen; RT01–RT10 echte Projektabnahme.
+- Quellen P106/P107, Selektor und CI. Kein realer Combat-/Render-Test.
+
 ## v0.12.0 – 2026-12-24
 - Kampagnengraph, idempotente Rewards und modelliertes A/B-Save-Protokoll mit 27 synthetischen Testfällen und CP01–CP12 für echte Engine-QA.
 - Quellen P104/P105, Selektor und CI. Keine reale Save-I/O- oder Map-Ausführung.

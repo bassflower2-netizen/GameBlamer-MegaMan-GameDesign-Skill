@@ -1,0 +1,11 @@
+{
+  "schema":1,
+  "threat_limit":1,
+  "attacks":{
+    "enemy_arc":{"team":"enemy","telegraph_ms":400,"active_min_ms":150,"active_max_ms":300,"recovery_ms":200,"damage":3},
+    "player_bolt":{"team":"player","telegraph_ms":0,"active_min_ms":40,"active_max_ms":300,"recovery_ms":100,"damage":6}
+  },
+  "required_outcomes":["applied","duplicate_event","duplicate_target","invulnerable","stale_epoch","inactive","friendly"],
+  "min_epochs":2,
+  "min_deaths":1
+}
