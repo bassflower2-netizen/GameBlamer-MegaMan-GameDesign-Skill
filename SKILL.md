@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.5.0
+# GameBlamer MegaMan GameDesign Skill – v0.6.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -36,6 +36,8 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | Side-Scrolling Implementierung / QA | rules/sidescrolling.md, engine/unreal-engine-5.md, tests/sidescrolling-protocol.md |
 | Shooter-Level, Begegnungen, Lernrhythmus | research/sidescroller-encounters.md, rules/shooter-production.md |
 | UE5.9 Bewegung, Kampf, Projektile, Gegner, Stage/Save | engine/ue59-gameplay.md, rules/shooter-production.md |
+| UE5.9 konkrete Runtime-Rezepte | engine/ue59-runtime-recipes.md, rules/design-depth.md |
+| UE5.9 tatsächliche Testnachweise und Automation | engine/ue59-verification.md, tests/shooter-production-protocol.md |
 | UE5.9 Pixel-Look, Profiling, Build/Cook/Package | engine/ue59-production.md, rules/shooter-production.md |
 | Shooter Abnahme / Datenvertrag | tests/shooter-production-protocol.md, examples/neutral-shooter-stage.json |
 | Classic 1–3 Vergleich | research/classic/early-comparison.md, rules/classic-early.md |
@@ -65,5 +67,5 @@ Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py prüfen; K
 - Treffer, Gefahren, Zustände und Zeitfenster sind klar erkennbar. Scheitern erklärt sich aus Regeln, nicht aus verborgenem Wissen oder Technikfehlern.
 - Jede neue Mechanik hat ein Messverfahren, Grenzfälle und mindestens einen automatisierbaren Test.
 - Keine geschützten Assets oder nachgebauten Levels; keine originalgetreue Kopie einer konkreten Spielidentität.
-- Führe python scripts/validate.py, die drei Modell-Selbsttests und die JSON-Deklarationsprüfung aus. Dies prüft die Wissensdatenbank und synthetische Invarianten, nicht die tatsächliche Spielqualität. Bei Implementierung SC01–SC16 und SH01–SH24 soweit anwendbar im Engine-Projekt ausführen, Testreport inkl. erwarteter Test-IDs prüfen und tatsächliche Ergebnisse kennzeichnen. Ein leerer Report, nur Exit 0 oder ein gestarteter Editor ist kein Testnachweis.
+- Führe python scripts/validate.py, die drei Modell-Selbsttests und die JSON-Deklarationsprüfung aus. Dies prüft die Wissensdatenbank und synthetische Invarianten, nicht die tatsächliche Spielqualität. Bei Implementierung SC01–SC16 und SH01–SH24 soweit anwendbar im Engine-Projekt ausführen, Testreport inkl. erwarteter Test-IDs prüfen und tatsächliche Ergebnisse kennzeichnen. Für konkrete Umsetzung ue-runtime (abschnittsweise), für Nachweise ue-verify laden; scripts/check_ue_test_log.py als konservativen Logmarker-Prüfer verwenden, tatsächlichen Report/Provenienz zusätzlich prüfen. Ein leerer Report, nur Exit 0 oder ein gestarteter Editor ist kein Testnachweis.
 - Bericht: bearbeitete Dateien, Evidenz, Tests mit Ergebnissen, offene Punkte, nächster sinnvoller Schritt. Bei fehlender Engine oder Live-Messung nur tatsächlich ausgeführte Prüfungen als bestanden melden.

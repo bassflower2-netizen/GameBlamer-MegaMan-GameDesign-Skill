@@ -166,3 +166,33 @@ Relektüre D01 (Kitamura, Abschnitt Level Design and Replayability) und D05 (Oda
 | P50 | https://www.vgmuseum.com/mrp/manual-mm5.htm | A (Transkription); US-NES-Handbuch, S. 9–13, Waffen/Hilfsgeräte/optionale Sammlung/Ressourcen; Textpassagen gelesen |
 | P51 | https://gunvolt.com/en/GV2/character/ | A; Inti Creates, Waffen-/Zielmarkierungsbeziehung; Suchauszug |
 | P52 | https://www.gunvolt.com/en/GV1/steam/update00.html | A; Steam-Varianten und optionale Score-/Speedrun-Modi; Suchauszug, versionsspezifisch |
+
+## UE 5.9 – Implementierungsdetails und beweisbare Abnahme (2026-12-24)
+
+A: offizielle Epic-Dokumentation bzw. API-Referenz. Suchauszüge sind begrenzt; konkrete installierte 5.9-Header und Engine-Lauf bleiben die Autorität. In zwei Fällen war nur die ältere API-Seite greifbar: als versionsgebundene Recherchehinweise gekennzeichnet, keine behauptete 5.9-Kompatibilität. API-Rezepte unten sind eigene, unkompilierte Entwurfsreferenzen.
+
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P53 | https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/UMovementComponent/SetPlaneConstraintNormal | UE 5.9; Normale setzt Custom-Achse, Ebene muss aktiviert sein |
+| P54 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/ACharacter/GetJumpMaxHoldTime | UE 5.9; gehaltenes Springen und StopJumping |
+| P55 | https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Character/StopJumping | UE 5.9; Release beendet weitere Jump-Z-Velocity-Anwendung |
+| P56 | https://dev.epicgames.com/documentation/en-us/unreal-engine/comparing-mover-and-character-movement-component-in-unreal-engine | UE 5.9; Mover experimentell, alternative Bewegungsarchitektur |
+| P57 | https://dev.epicgames.com/documentation/unreal-engine/gameplay-framework-in-unreal-engine?application_version=5.9 | UE 5.9; Lebensdauern GameInstance/GameMode/State/Controller |
+| P58 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UProjectileMovementComponent/ShouldUseSubStepping?lang=en-US | UE 5.9; Substep-Auswahl für Projektilbewegung |
+| P59 | https://dev.epicgames.com/documentation/unreal-engine/traces-in-unreal-engine---overview | UE 5.9; Trace-Kanal, initiale Überlappung und Hit Result |
+| P60 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/Engine/UWorld/SweepMultiByChannel?application_version=5.5 | **UE 5.5**, Multi-Sweep Ergebnis/erster Block; 5.9-API-Abruf fehlgeschlagen, lokal verifizieren |
+| P61 | https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Plugins/EnhancedInput/FModifyContextOptions/bIgnoreAllPressedKeysUntilReleas-?application_version=5.5 | **UE 5.5**, Kontextwechsel mit gehaltenen Tasten; 5.9 lokal verifizieren |
+| P62 | https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/EnhancedInput/IEnhancedInputSubsystemInterface/InjectInputForAction?lang=en-US | UE 5.9; Action-Injection mit Modifiers/Triggers; Signatur gelesen |
+| P63 | https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes?application_version=5.9 | UE 5.9; Hinweise CommonUI/Input-Routing (Beta), UMG View Models (Experimental); kein Feature-Zwang |
+| P64 | https://dev.epicgames.com/documentation/unreal-engine/commonui-input-technical-guide-for-unreal-engine?application_version=5.9 | UE 5.9; UI-Input-Routing und Fokuspfad |
+| P65 | https://dev.epicgames.com/documentation/unreal-engine/referencing-assets-in-unreal-engine | UE 5.9; Hard-/Soft-Referenzen |
+| P66 | https://dev.epicgames.com/documentation/unreal-engine/asset-management-in-unreal-engine?application_version=5.9 | UE 5.9; Asset-Manager, Primary/Secondary Assets, Audit und Cook |
+| P67 | https://dev.epicgames.com/documentation/unreal-engine/cplusplus-cooking-development-reference | UE 5.9; PrimaryAssetLabel/CookRule/Chunking |
+| P68 | https://dev.epicgames.com/documentation/unreal-engine/overview-of-state-tree-in-unreal-engine | UE 5.9; hierarchische Zustände/Tasks/Transitions |
+| P69 | https://dev.epicgames.com/documentation/unreal-engine/review-test-results-in-unreal-engine | UE 5.9; dokumentierte Log-Start/End-/Exit-Muster und Reportformat |
+| P70 | https://dev.epicgames.com/documentation/unreal-engine/run-automation-tests-in-unreal-engine | UE 5.9; CLI RunTest, ReportExportPath, ResumeRunTest; CLI-Abschnitt gelesen |
+| P71 | https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine | UE 5.9; vorhandene Builds separat mit Gauntlet starten/prüfen |
+| P72 | https://dev.epicgames.com/documentation/unreal-engine/gauntlet-controller-in-unreal-engine | UE 5.9; optionaler Runtime-Testcontroller und EndTest |
+| P73 | https://dev.epicgames.com/documentation/unreal-engine/screenshot-comparison-tool-in-unreal-engine?application_version=5.9 | UE 5.9; Screenshot-Functional-Test und kontrollierter Vergleich |
+| P74 | https://dev.epicgames.com/documentation/unreal-engine/write-cplusplus-tests-in-unreal-engine | UE 5.9; C++-Automation-Makros; Testtyp und Kontext |
+| P75 | https://dev.epicgames.com/documentation/unreal-engine/automation-driver-in-unreal-engine | UE 5.9; Desktop-Eingaben (Keyboard/Maus), weitergehende Controller-Unterstützung nicht behaupten |

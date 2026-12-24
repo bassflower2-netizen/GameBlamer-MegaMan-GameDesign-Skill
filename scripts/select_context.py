@@ -20,6 +20,8 @@ MODULES = {
     "classic-full": ["research/classic/full-comparison.md", "rules/classic-full.md", "rules/classic-early.md"],
     "classic-depth": ["research/classic/design-dna.md", "rules/design-depth.md"],
     "genre-design": ["research/genre-comparison.md", "rules/design-depth.md"],
+    "ue-runtime": ["engine/ue59-runtime-recipes.md", "rules/design-depth.md"],
+    "ue-verify": ["engine/ue59-verification.md", "tests/shooter-production-protocol.md"],
     "production-depth": ["rules/design-depth.md"],
     "prototype": ["rules/classic-early.md", "rules/classic-full.md", "rules/sidescrolling.md", "rules/shooter-production.md", "rules/design-depth.md", "engine/unreal-engine-5.md", "tests/sidescrolling-protocol.md"],
     "shooter-level": ["research/sidescroller-encounters.md", "rules/shooter-production.md"],

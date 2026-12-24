@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 – 2026-12-24
+- 23 weitere offizielle API-/Dokumentationsfundstellen (P53–P75); zwei ältere API-Abrufe ausdrücklich versionsgebunden und lokal zu verifizieren.
+- UE5.9 Runtime-Rezepte: exakte Zuständigkeiten, Input-Kanten, Jump- und Dash-Verträge, Kamera, Collider/Sweep, Damage-Epoch, stabile Reward-IDs, sichere Saves und Cook-Referenzen.
+- Echte QA-Ebenen, Functional Testing, Input-Injection, Render-/Package-Nachweise und konservativer Logmarker-Prüfer mit 19 synthetischen Negativ-/Positivtests; neue Kontextselektoren.
+- Keine Unreal-Kompilierung, kein Spieltest und keine Leistungswerte behauptet.
+
 ## 0.5.0 – 2026-12-24
 - Classic Design-DNA als titelübergreifende, differenzierte Synthese mit sieben Entwicklungsfragen und fünf zeitlichen Entscheidungsebenen.
 - 14 zusätzliche Quellen, darunter gelesene Entwicklerpassagen zu MM9/10, Shovel Knight, 20XX, MM11 und MM5-Handbuchtranskription.

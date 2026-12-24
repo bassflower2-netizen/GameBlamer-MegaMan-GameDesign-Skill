@@ -26,3 +26,6 @@ jobs:
       - run: python scripts/check_camera_contract.py --self-test
       - run: python scripts/check_shooter_contract.py --self-test
       - run: python scripts/check_shooter_contract.py --stage examples/neutral-shooter-stage.json
+      - run: python scripts/check_ue_test_log.py --self-test
+      - run: python scripts/select_context.py ue-runtime
+      - run: python scripts/select_context.py ue-verify
