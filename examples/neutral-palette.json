@@ -1,0 +1,19 @@
+{
+  "schema":1,"source":"swatch_proposal","profile":"neutral-original-proposal",
+  "colors":{"ui_bg":"#171B2D","ui_text":"#F5F2FF","ui_muted":"#A8B1CA","focus":"#FFE39D",
+    "hero_main":"#7533B9","hero_accent":"#F29BE8","danger":"#FFD269","dark_world":"#20233A",
+    "light_world":"#C5CCDF","danger_dark_outline":"#25152C","neutral_platform":"#60728A"},
+  "checks":[
+    {"id":"hud-text","fg":"ui_text","bg":"ui_bg","category":"critical_standard","min_ratio":4.5},
+    {"id":"hud-secondary","fg":"ui_muted","bg":"ui_bg","category":"critical_standard","min_ratio":4.5},
+    {"id":"focus-large","fg":"focus","bg":"ui_bg","category":"critical_large","min_ratio":3.0},
+    {"id":"hazard-light-dark","fg":"danger","bg":"dark_world","category":"project_visual","min_ratio":3.0},
+    {"id":"hazard-outline-light","fg":"danger_dark_outline","bg":"light_world","category":"project_visual","min_ratio":3.0}
+  ],
+  "signals":[
+    {"id":"danger","critical":true,"channels":["shape","motion","color"],"description":"scharfe keilartige Kontur und pulsierende Begrenzung"},
+    {"id":"focus","critical":true,"channels":["outline","text","color"],"description":"klarer Fokusrahmen mit beschrifteter Aktion"},
+    {"id":"invulnerability","critical":true,"channels":["icon","shape","motion"],"description":"sichtbare Schutzkontur plus Statussymbol ohne erzwungenes Blinken"},
+    {"id":"player_identity","critical":false,"channels":["shape","color"],"description":"lila/pinkes eigenes Rüstungsdesign"}
+  ]
+}

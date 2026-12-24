@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.14.0
+# GameBlamer MegaMan GameDesign Skill – v0.15.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -61,6 +61,7 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | Runtime Budget / Package-Identität / Art-Manifest | engine/ue59-runtime-budget.md |
 | Level / Progression / Schwierigkeit | rules/levels-progression.md |
 | Kampagnenlogik / Save / Missionswahl | engine/ue59-campaign-save.md |
+| Visuelle Abnahme, Pixelprofil, eigener Look | engine/ue59-visual-review.md |
 | Grafik / Lesbarkeit / Audio | rules/presentation.md |
 | Unreal-Implementierung | engine/unreal-engine-5.md |
 | Qualitätsprüfung | tests/acceptance.md |
@@ -74,6 +75,7 @@ Alle elf nummerierten Classic-Hauptspiele sind quellenbasiert vertieft (research
 Pflichtressourcen und Erreichbarkeit mit scripts/check_progression.py prüfen; Kamera-/Aktivierungsmodell mit scripts/check_camera_contract.py. Shooter-Deklarationen, Treffer- und Reset-Invarianten mit scripts/check_shooter_contract.py prüfen. Alle drei sind synthetische Referenzmodelle, kein Engine-Test. Die neutrale JSON ist eine Testfixture mit erfundenen Zahlen, kein fertiges UE-Level. Glimmer-Installation ist laut Nutzer ein lokaler Snapshot; Version ausdrücklich prüfen und neue GitHub-Version kontrolliert neu installieren.
 
 ## Freigabegate
+- Visualpass: visual-review und VR01–VR10. Tatsächliche Screens/Clips, korrekte Figurenidentität, getrennte menschliche Ästhetikabnahme; Graybox und Palette allein sind kein G4-PASS.
 - Basisfähigkeiten ermöglichen regulären Spielfortschritt; optionale Verstärker eröffnen Alternativen.
 - Treffer, Gefahren, Zustände und Zeitfenster sind klar erkennbar. Scheitern erklärt sich aus Regeln, nicht aus verborgenem Wissen oder Technikfehlern.
 - Jede neue Mechanik hat ein Messverfahren, Grenzfälle und mindestens einen automatisierbaren Test.

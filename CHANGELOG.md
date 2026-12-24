@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.15.0 – 2026-12-24
+- Visual Review Lab: eigene Art Direction, Gameplay-Capture, Kontrast-/Signalvertrag, VR01–VR10; 18 synthetische Farbprüfungen, keine Renderanalyse.
+- D27/D28/P111, Selektor und CI.
+
 ## v0.14.0 – 2026-12-24
 - Layout-Lab: konservatives statisches X/Z-Screening, Graph, Anlauf und kombinierte Hülle, kontinuierliche Segmentprüfung und Checkpoint-Freiheit; 25 Modelltests und acht echte QA-Fälle.
 - P108–P110, Selektor und CI. Keine reale UE-Map-/Physics-Messung.

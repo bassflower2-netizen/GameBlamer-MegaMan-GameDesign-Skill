@@ -261,3 +261,10 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P108 | https://dev.epicgames.com/documentation/unreal-engine/simple-versus-complex-collision-in-unreal-engine?lang=en-US | UE5.9 Simple und Complex Collision, Settings und Query-Verhalten |
 | P109 | https://dev.epicgames.com/documentation/unreal-engine/scripting-and-automating-the-unreal-editor | UE5.9 Editor-Scripting via Blueprint/Python, Automatisierung |
 | P110 | https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/EditorScriptingUtilities/UEditorLevelLibrary/GetAllLevelActor- | UE5.9 GetAllLevelActorsComponents, nur geladene Editor-Komponenten und Deprecation-Hinweis |
+
+## Visuelle Lesbarkeit (2026-12-24)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| D27 | https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/ | Entwicklerartikel über visuelle Hierarchie, Silhouetten und Übereinstimmung von Spielsignal/Hitbox; transferiertes allgemeines Designprinzip |
+| D28 | https://cdn.akamai.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf | NPAR 2007, abstrakte Hinweise zu Silhouette, luminanz- und farbbetonter 3D-Stilisierung; Abstract, kein Volltextreview |
+| P111 | https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102 | Xbox Accessibility Guideline 102, Kontrastempfehlungen und unterschiedliche Größen/Status; keine Zertifizierung |

@@ -54,3 +54,6 @@ jobs:
       - run: python scripts/select_context.py layout-lab
       - run: python scripts/check_layout.py --self-test
       - run: python scripts/check_layout.py --layout examples/neutral-layout.json
+      - run: python scripts/select_context.py visual-review
+      - run: python scripts/check_visual_palette.py --self-test
+      - run: python scripts/check_visual_palette.py --palette examples/neutral-palette.json
