@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "source": "synthetic_fixture",
+  "project_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "project_id": "neutral-fictional-prototype",
+  "engine_version": "5.9.0",
+  "build_id": "synthetic-build",
+  "run_id": "synthetic-run",
+  "platform": "test",
+  "map_id": "synthetic-map",
+  "settings_id": "synthetic-settings",
+  "hardware_id": "synthetic-hardware",
+  "evidence": [
+    {
+      "id": "engine-preflight",
+      "gate": "G0",
+      "kind": "log",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "project-identity",
+      "gate": "G0",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "motion-runtime",
+      "gate": "G1",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "camera-runtime",
+      "gate": "G1",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "movement-playtest",
+      "gate": "G1",
+      "kind": "video",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "combat-runtime",
+      "gate": "G2",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "combat-playtest",
+      "gate": "G2",
+      "kind": "video",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "stage-layout",
+      "gate": "G3",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "stage-flow",
+      "gate": "G3",
+      "kind": "video",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "checkpoint-save",
+      "gate": "G3",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "boss-reward",
+      "gate": "G3",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "visual-gameplay",
+      "gate": "G4",
+      "kind": "video",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "visual-hud",
+      "gate": "G4",
+      "kind": "image",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "visual-review",
+      "gate": "G4",
+      "kind": "manual_review",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "build-log",
+      "gate": "G5",
+      "kind": "log",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "cook-log",
+      "gate": "G5",
+      "kind": "log",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "automation-log",
+      "gate": "G5",
+      "kind": "log",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "automation-review",
+      "gate": "G5",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "package-identity",
+      "gate": "G5",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "launch-log",
+      "gate": "G5",
+      "kind": "log",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "hardware-profile",
+      "gate": "G5",
+      "kind": "report",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    },
+    {
+      "id": "packaged-playtest",
+      "gate": "G5",
+      "kind": "manual_review",
+      "status": "NOT_RUN",
+      "observation": "Synthetic example only; no engine run."
+    }
+  ]
+}

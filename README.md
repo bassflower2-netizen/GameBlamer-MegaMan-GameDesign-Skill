@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.15.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.16.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -9,12 +9,17 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Recherche: [Katalog](research/catalog.tsv), [Methodik](research/methodology.md), [Quellen](research/sources.md).
 - Qwen: [Agent-Vertrag und Ladeplan](exports/qwen-lm-studio.md).
 - UE5: [Implementierungsleitfaden](engine/unreal-engine-5.md).
-- Prüfen: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
+- Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.15.0: alle elf Classic-Hauptspiele vertieft; 235 synthetische Selbsttests in zwölf Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 195 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.16.0: alle elf Classic-Hauptspiele vertieft; 265 synthetische Selbsttests in vierzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 195 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
+
+## Release Evidence und Skill-Runner (v0.16.0)
+- [Evidenzvertrag](engine/ue59-release-evidence.md) mit 22 Pflichtpositionen G0–G5, klarer Build- und Run-Identität sowie Datei-Hash-Abgleich.
+- python scripts/run_skill_checks.py --json-out skill-checks-local.json: sämtliche Suiten, Fixtures, Selektoren. 83 Kommandos lokal geprüft, kein Unreal-/Glimmer-Lauf.
+- python scripts/check_release_evidence.py --self-test: 24 synthetische Fälle; sechs weitere Runner-Selbsttests. Neutrales Inventar enthält nur NOT_RUN. Hash-/Deklarationsprüfung ist kein Abnahmepass. Selektor release-evidence.
 
 ## Visual Review Lab (v0.15.0)
 - [Visuelle Abnahme](engine/ue59-visual-review.md): originelle 2.5D-Art-Direction, eigene Figurenidentität, tatsächliche Spielscreens, Bewegungsclips und VR01–VR10.

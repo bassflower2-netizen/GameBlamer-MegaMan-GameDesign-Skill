@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.16.0 – 2026-12-24
+- Zentraler Skill-Runner mit allen Suiten, Fixtures, sämtlichen Selektoren, JSON-Report und sechs Selbsttests; CI und Bionic-Update vereinfacht.
+- Release-Evidenzvertrag mit 22 Mindestpositionen G0–G5, 24 synthetischen Selbsttests, sicheren lokalen relativen Pfaden und Datei-Hash-Abgleich. Keine Authentisierung, Engine- oder reale Spielabnahme.
+
 ## v0.15.0 – 2026-12-24
 - Visual Review Lab: eigene Art Direction, Gameplay-Capture, Kontrast-/Signalvertrag, VR01–VR10; 18 synthetische Farbprüfungen, keine Renderanalyse.
 - D27/D28/P111, Selektor und CI.

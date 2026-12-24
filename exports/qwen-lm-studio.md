@@ -23,12 +23,8 @@ Bei konkretem Titel `python scripts/select_context.py cl01` (oder jeder Titel bi
 
 ## Bionic / Glimmer (lokaler Snapshot)
 Der Nutzer berichtete, dass Bionic die installierte Version als lokalen Ordner-Snapshot behandelt. GitHub-Commits aktualisieren diesen Snapshot nicht automatisch. Kein Claude Code oder kostenpflichtiger Dienst erforderlich. Vor der Aufgabe Versionsüberschrift in tatsächlich installiertem SKILL.md prüfen. Repository in separatem Prüfverzeichnis frisch klonen oder kontrolliert aktualisieren; Diff und Changelog prüfen; folgende Prüfkommandos ausführen:
-- python scripts/validate.py
-- python scripts/check_progression.py --self-test
-- python scripts/check_camera_contract.py --self-test
-- python scripts/check_shooter_contract.py --self-test
-- python scripts/check_shooter_contract.py --stage examples/neutral-shooter-stage.json
-Erst bei Erfolg über den verfügbaren Bionic-Installationsweg neu installieren und eine eventuelle Überschreibungsbestätigung beachten; fremde lokale Änderungen sichern. Bionic-UI und Installationsformat wurden hier nicht selbst getestet. Bei Bedarf Glimmer den Verzeichnispfad für den Skill und den lokalen Projekt-/Enginepfad separat zugänglich machen. Startprompt: „Prüfe, dass v0.15.0 installiert ist. Lade den kompakten Selektor prototype; ziehe classic-full und sidescroll bei Forschungsfragen hinzu. Prüfe G0 (lokalen Engine- und Projektzugriff), arbeite nach G1–G5 in zusammenhängenden Blöcken, dokumentiere tatsächliche Build- und Testresultate. Starte klein mit eigener Stage und einem eigenen Boss; G6 erst nach Abnahme. Keine echte Engineprüfung behaupten, wenn nur das Python-Modell geprüft wurde.“ Bei kleinerem Kontext zunächst SKILL.md, rules/sidescrolling.md, relevante Teilabschnitte; keine elf Berichte auf einmal laden.
+- python scripts/run_skill_checks.py --json-out skill-checks-local.json (alle Suiten/Fixtures, nicht nur Struktur). Neu installieren erst nach Abschluss des laufenden Projektblocks. PASS_WITH_SKIPS separat dokumentieren.
+Erst bei Erfolg über den verfügbaren Bionic-Installationsweg neu installieren und eine eventuelle Überschreibungsbestätigung beachten; fremde lokale Änderungen sichern. Bionic-UI und Installationsformat wurden hier nicht selbst getestet. Bei Bedarf Glimmer den Verzeichnispfad für den Skill und den lokalen Projekt-/Enginepfad separat zugänglich machen. Startprompt: „Prüfe, dass v0.16.0 installiert ist. Lade den kompakten Selektor prototype; ziehe classic-full und sidescroll bei Forschungsfragen hinzu. Prüfe G0 (lokalen Engine- und Projektzugriff), arbeite nach G1–G5 in zusammenhängenden Blöcken, dokumentiere tatsächliche Build- und Testresultate. Starte klein mit eigener Stage und einem eigenen Boss; G6 erst nach Abnahme. Keine echte Engineprüfung behaupten, wenn nur das Python-Modell geprüft wurde.“ Bei kleinerem Kontext zunächst SKILL.md, rules/sidescrolling.md, relevante Teilabschnitte; keine elf Berichte auf einmal laden.
 
 ## Tiefenanalyse v0.5.0
 Für grundlegende Designentscheidungen classic-depth, genre-design verwenden; für Implementierung production-depth als kurzes Regelmodul. Das kompakte prototype lädt DD-Regeln automatisch, nicht die langen Forschungstexte.
@@ -62,3 +58,6 @@ Für reale Graybox-Map und Geometrie layout-lab wählen. check_layout.py --self-
 
 ## Visual Review v0.15.0
 Für Artpass visual-review wählen; VR01–VR10 am realen Build, Farbmodell separat. Eigene Figuren anhand korrekter Referenzen, keine fertige Grafik behaupten, wenn nur Graybox oder synthetische Palette vorliegt.
+
+## Release-Evidenz v0.16.0
+release-evidence wählen: G0–G5 als 22 minimale Belegpositionen. Lokale Datei-/Hash-/Deklarationsprüfung ergänzt, ersetzt nie echte Engine- und manuelle Spieltests. Keine Architekturänderung am laufenden Projekt allein wegen eines Skill-Updates.
