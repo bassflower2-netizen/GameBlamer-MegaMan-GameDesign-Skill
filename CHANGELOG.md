@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.22.0 – 2026-12-25
+- Abgleich der UE-Kollisionsboxen. Blueprint-Aufruf über C++-Vorlage in examples/ue59 und Python-Vergleich mit dem Layout. BX01–BX08 lokal in UE prüfen.
+
 ## v0.21.0 – 2026-12-25
 - Gemeinsame Ausweichwege. Bewegte Trefferflächen über ganze X/Z-Bahnen prüfen. Beispiel mit zwei Gefahren und drei Aktionen, ER01–ER08.
 

@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.21.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.22.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,18 +12,20 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.21.0: alle elf Classic-Hauptspiele vertieft; 307 synthetische Selbsttests in sechzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 204 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.22.0: alle elf Classic-Hauptspiele vertieft; 323 synthetische Selbsttests in siebzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 207 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
 
-## Classic-Werkstatt für Level und Gegner (v0.19.0)
-[encounter-workshop](research/classic/encounter-workshop.md) · Eigene Prüfbrücke, fünf Gegnerrollen, zwei Varianten für die Landung und EW01–EW08. Erst A bis C erproben.
+## Praktischer Einstieg für Glimmer
 
-## Gegnersteuerung für UE 5.9 (v0.20.0)
-[enemy-implementation](engine/ue59-enemy-implementation.md) · C++17-Beispiel unter examples/cpp mit eigenem Compiler-Test, Blueprint-Ablauf und EI01–EI10. UE-Anbindung lokal prüfen.
+| Aufgabe | Modul | Ergebnis |
+|---|---|---|
+| Eine spielbare Strecke planen | [encounter-workshop](research/classic/encounter-workshop.md) | Eigene Prüfbrücke und Alternativen für Gegnerplatzierung |
+| Geplante und gebaute Flächen vergleichen | [stage-box-probe](engine/ue59-stage-box-probe.md) | UE-C++-Vorlage und Vergleich von Boxen und Spielerkapsel |
+| Einen Gegner implementieren | [enemy-implementation](engine/ue59-enemy-implementation.md) | Portabler C++17-Kern und Ablauf für Blueprints |
+| Mehrere Gefahren kombinieren | [encounter-routes](engine/ue59-encounter-routes.md) | Überlebende Bewegungspfade und widersprüchliche Gegnerpaare |
 
-## Gemeinsame Ausweichwege (v0.21.0)
-[encounter-routes](engine/ue59-encounter-routes.md) · Bewegte Trefferflächen über ganze X/Z-Bahnen prüfen. Beispiel mit zwei Gefahren und drei Aktionen, ER01–ER08.
+Pro Arbeitsblock ein Modul laden. Der C++17-Test ist ein eigener CI-Schritt mit 45 Assertions zusätzlich zu den Python-Tests. Für die UE-Vorlage stehen Kompilierung und Spielprobe im Zielprojekt aus.
 
 ## Acht-Stage-Portfolio (v0.18.0)
 - [Portfolio-Werkzeug](rules/stage-portfolio.md): acht hypothetische originelle Raum-/Boss-Fragen und acht mögliche Reward-Verben, Lernbogen, Rollenmatrix, PF01–PF10, Boss-Formular.

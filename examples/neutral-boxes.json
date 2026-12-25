@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "source": "synthetic",
+  "build_id": "fixture-only",
+  "map": "neutral-test",
+  "profile": "neutral",
+  "plane_y": 0,
+  "radius": 20,
+  "height": 80,
+  "player_query": true,
+  "upright": true,
+  "boxes": [
+    {
+      "id": "start",
+      "component": "Synthetic_Start",
+      "center": [
+        120.0,
+        0,
+        -15.0
+      ],
+      "half": [
+        120.0,
+        40,
+        15.0
+      ],
+      "unrotated": true,
+      "stationary": true,
+      "query": true,
+      "blocks_player": true,
+      "player_blocks": true
+    },
+    {
+      "id": "bridge",
+      "component": "Synthetic_Bridge",
+      "center": [
+        450.0,
+        0,
+        25.0
+      ],
+      "half": [
+        90.0,
+        40,
+        15.0
+      ],
+      "unrotated": true,
+      "stationary": true,
+      "query": true,
+      "blocks_player": true,
+      "player_blocks": true
+    },
+    {
+      "id": "goal",
+      "component": "Synthetic_Goal",
+      "center": [
+        807.5,
+        0,
+        -15.0
+      ],
+      "half": [
+        142.5,
+        40,
+        15.0
+      ],
+      "unrotated": true,
+      "stationary": true,
+      "query": true,
+      "blocks_player": true,
+      "player_blocks": true
+    },
+    {
+      "id": "wall",
+      "component": "Synthetic_Wall",
+      "center": [
+        590.0,
+        0,
+        250.0
+      ],
+      "half": [
+        20.0,
+        40,
+        50.0
+      ],
+      "unrotated": true,
+      "stationary": true,
+      "query": true,
+      "blocks_player": true,
+      "player_blocks": true
+    }
+  ]
+}
