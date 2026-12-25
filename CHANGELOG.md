@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.24.0 – 2026-12-25
+- Gegner am Kamerarand. Projizierte Warnung, HUD-Verdeckung und Rücklauf mit check_cue.py und CV01–CV08 auswerten.
+
 ## v0.23.0 – 2026-12-25
 - Bewegliche Plattformen und Absprungfenster. Horizontale Fähre, Bewegungsbasis, bewegte Warnflächen und FM01–FM08. Kandidatenzeiten mit check_ferry.py berechnen.
 

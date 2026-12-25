@@ -298,3 +298,8 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 |---|---|---|
 | P121 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UCharacterMovementComponent/GetImpartedMovementBaseVelocity | CMC, übertragene Basisgeschwindigkeit beim Absprung, abgerufene Fassung 5.8, lokal gegen 5.9 prüfen |
 | P122 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/AActor/SetActorLocation?application_version=5.5 | Sweep der Root-Komponente, ältere API-Dokumentation 5.5, Verhalten im lokalen 5.9-Projekt verifizieren |
+
+## Kamera und Warnflächen (2026-12-25)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P123 | https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Game/Player/ConvertWorldLocationToScreenLoca-?lang=en-US | UE 5.9, Convert World Location To Screen Location und Player Viewport Relative |

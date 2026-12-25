@@ -89,7 +89,7 @@ def main():
               "research/sidescrolling.md", "tests/sidescrolling-protocol.md", "engine/unreal-engine-5.md"]:
         assert p in full, p
     assert not any(p.startswith("research/classic/CL") for p in full)
-    for path, prefix, count in [("engine/ue59-ferry.md", "FM", 8), ("engine/ue59-stage-box-probe.md", "BX", 8), ("engine/ue59-encounter-routes.md", "ER", 8), ("engine/ue59-enemy-implementation.md", "EI", 10), ("research/classic/encounter-workshop.md", "EW", 8), ("rules/stage-portfolio.md", "PF", 10),
+    for path, prefix, count in [("engine/ue59-cue-visibility.md", "CV", 8), ("engine/ue59-ferry.md", "FM", 8), ("engine/ue59-stage-box-probe.md", "BX", 8), ("engine/ue59-encounter-routes.md", "ER", 8), ("engine/ue59-enemy-implementation.md", "EI", 10), ("research/classic/encounter-workshop.md", "EW", 8), ("rules/stage-portfolio.md", "PF", 10),
                                 ("research/playtest-iteration.md", "PT", 8),
                                 ("engine/ue59-visual-review.md", "VR", 10),
                                 ("engine/ue59-layout-lab.md", "LY", 8),
@@ -110,7 +110,7 @@ def main():
     source_keys = re.findall(r"^\| ([CSPDR]\d+) \|", (ROOT / "research/sources.md").read_text(encoding="utf-8"), re.M)
     sources = set(source_keys)
     assert len(source_keys) == len(sources), "Duplicate source ID"
-    for path in ["engine/ue59-encounter-routes.md", "engine/ue59-enemy-implementation.md", "research/classic/encounter-workshop.md", "engine/ue59-stage-box-probe.md", "engine/ue59-ferry.md", "rules/stage-portfolio.md", "research/playtest-iteration.md", "engine/ue59-release-evidence.md", "engine/ue59-visual-review.md", "engine/ue59-layout-lab.md", "engine/ue59-combat-runtime-lab.md", "engine/ue59-campaign-save.md", "engine/ue59-motion-lab.md", "exports/autonomous-production.md", "engine/ue59-runtime-budget.md", "rules/accessibility.md", "engine/ue59-stage-authoring.md", "research/combat-balance.md", "engine/ue59-art-pipeline.md", "engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
+    for path in ["engine/ue59-encounter-routes.md", "engine/ue59-enemy-implementation.md", "research/classic/encounter-workshop.md", "engine/ue59-stage-box-probe.md", "engine/ue59-ferry.md", "engine/ue59-cue-visibility.md", "rules/stage-portfolio.md", "research/playtest-iteration.md", "engine/ue59-release-evidence.md", "engine/ue59-visual-review.md", "engine/ue59-layout-lab.md", "engine/ue59-combat-runtime-lab.md", "engine/ue59-campaign-save.md", "engine/ue59-motion-lab.md", "exports/autonomous-production.md", "engine/ue59-runtime-budget.md", "rules/accessibility.md", "engine/ue59-stage-authoring.md", "research/combat-balance.md", "engine/ue59-art-pipeline.md", "engine/ue59-runtime-recipes.md", "engine/ue59-verification.md", "research/classic/design-dna.md", "research/genre-comparison.md", "research/sidescroller-encounters.md", "engine/ue59-gameplay.md", "engine/ue59-production.md"]:
         source_mentions = set(re.findall(r"\b[PDR]\d{2,3}\b", (ROOT / path).read_text(encoding="utf-8")))
         assert source_mentions <= sources and len(source_mentions) >= 3, (path, source_mentions)
     with (ROOT / "research/catalog.tsv").open(encoding="utf-8", newline="") as fp:
