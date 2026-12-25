@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.29.0 – 2026-12-25
+- SKILL.md gekürzt, ausführliche Routen und Prüfanweisungen nach exports/module-index.md ausgelagert. --plan und --part für vollständige Themenpakete. Sechs neue Tests einschließlich aller Selektoren und der 211 Quellenzeilen.
+
 ## v0.28.0 – 2026-12-25
 - Gegner bei Rückkehr. C++17-Beispiel EncounterSlot, Blueprint-Ablauf und RS01–RS08 für Rücklauf, alte Ladeantworten und Neustart.
 

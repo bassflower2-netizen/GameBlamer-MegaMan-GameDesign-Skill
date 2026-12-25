@@ -24,6 +24,8 @@ SUITES = (
     "check_stage_boxes", "check_encounter_routes", "check_layout", "check_visual_palette", "check_release_evidence", "analyze_playtest",
 )
 FIXTURES = (
+    ("prepare_context.py", "prototype", "--plan"),
+    ("prepare_context.py", "prototype", "--part", "2"),
     ("crossing_report.py", "--check-demo"),
     ("check_crossing.py", "--crossing", "examples/neutral-crossing.json"),
     ("check_boss.py", "--boss", "examples/neutral-boss.json"),

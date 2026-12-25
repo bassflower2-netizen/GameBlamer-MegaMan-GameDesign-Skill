@@ -135,7 +135,7 @@ def main():
     for i in range(1, 12):
         matches = [r for r in rows if r["id"] == f"CL{i:02d}"]
         assert len(matches) == 1 and matches[0]["status"] in {"researched", "verified"}, matches
-    for p in re.findall(r"\b(?:research|rules|engine|tests|exports|examples)/[a-zA-Z0-9._/-]+", skill):
+    for p in re.findall(r"\b(?:research|rules|engine|tests|exports|examples)/[a-zA-Z0-9._/-]+", skill + "\n" + (ROOT / "exports/module-index.md").read_text(encoding="utf-8")):
         assert (ROOT / p.rstrip(".")).is_file(), p
     print("PASS frontmatter, module paths, context routing, unique catalog IDs and source references")
     print("Catalog:", len(rows), dict(Counter(r["status"] for r in rows)))
