@@ -1,5 +1,8 @@
 # Prüfbrücke als gemeinsamer Versuch
 
+## Interaktive Ansicht
+Öffne examples/Pruefbruecke.html lokal. Beim Absprung bei 600 ms zeigt die Seite den ersten Kontakt. Vergleiche den Absprung bei 800 ms und den späten Versuch bei 1200 ms. Der Zeitregler erlaubt Zwischenpositionen. Die Werte nach dem ersten Kontakt zeigen die ungestörte hypothetische Bahn. Der Sicherheitsrand gehört zur Scannerprüfung. Die Deckreserve wird im Python-Modell separat berücksichtigt. Die Ausgabe verwendet die Größen und Abstände der Beispieldatei, keine Kamera- oder Bildmessung.
+
 ## Fragestellung
 
 Ist eine sichtbare, ausführbare Entscheidung möglich, wenn Deck und Gegner gleichzeitig arbeiten? Die Synthese verbindet die Platzierung aus D01, die angekündigte Reaktion aus D09 und die Kamerafrage aus D07. P32 und P123 sind die technischen Anker für die zeitliche Zuordnung von Bewegung und Projektion. Die Zahlen sind eigene Testdaten. Die Analyse läuft vollständig lokal ohne Unreal.

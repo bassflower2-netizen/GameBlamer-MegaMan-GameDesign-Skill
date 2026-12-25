@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.26.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.27.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,7 +12,7 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.26.0: alle elf Classic-Hauptspiele vertieft; 379 synthetische Selbsttests in einundzwanzig Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.27.0: alle elf Classic-Hauptspiele vertieft; 379 synthetische Selbsttests in einundzwanzig Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
 
@@ -36,6 +36,16 @@ Pro Arbeitsblock ein Modul laden. Der C++17-Test ist ein eigener CI-Schritt mit 
 | Bossentscheidungen erproben | [boss-decisions](engine/ue59-boss-decisions.md) | python scripts/check_boss.py --boss examples/neutral-boss.json |
 
 Arbeitsfolge für Glimmer ab v0.25.0. Erst die stationäre Strecke prüfen. Bei der Fähre ein Absprungfenster und zwei Randversuche auswählen. Den Gegner nach der Landung einzeln zuschalten. Eine echte Aufnahme der Warnung auswerten. Zuletzt die Bossvariante aus Grundwaffe, sichtbarer Warnung und sicherer Endposition ableiten. Die drei Beispiele prüfen unabhängige Modellannahmen. Für die kombinierte Plattformprobe ab v0.26.0 crossing-lab wählen. Der Bossgraph bleibt eine eigene Prüfung.
+
+## Prüfbrücke im Browser (v0.27.0)
+
+[Pruefbruecke.html](examples/Pruefbruecke.html) aus dem Skillordner lokal öffnen. In der GitHub-Dateiansicht zuerst die Rohdatei herunterladen. Die Seite arbeitet offline. Wähle einen Absprung und verwende den Zeitregler oder die Messpunkte. Die Zeitwerte stammen aus der gemeinsamen Modellprüfung.
+
+Für eine veränderte Testkopie im Skillordner ausführen
+
+    python scripts/crossing_report.py --model examples/neutral-crossing.json --out MeineProbe.html
+
+Der Generator verlangt einen neuen Dateinamen. python scripts/crossing_report.py --check-demo prüft die gespeicherte Demo gegen Vorlage und Modell. python scripts/test_crossing_page.py prüft die Bedienung separat in einem installierten Chrome. Dieser Browserschritt gehört zum GitHub-Workflow. Die Seite illustriert die nominelle Bahn und die modellierte Scannerwirkung. Sie enthält keine UE-Aufnahme.
 
 ## Gemeinsamer Levelversuch (v0.26.0)
 [crossing-lab](engine/ue59-crossing.md) · Prüfbrücke mit einer Uhr für Warnung, Eingabe, Flugbahn und Deck. check_crossing.py und CX01–CX08.

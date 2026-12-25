@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.27.0 – 2026-12-25
+- Offline-Ansicht der Prüfbrücke mit wählbarer Zeit, Kontakt- und Landemarken. Neuaufbau aus JSON, Abgleich und separater Chrome-Test.
+
 ## v0.26.0 – 2026-12-25
 - Gemeinsamer Levelversuch. Prüfbrücke mit einer Uhr für Warnung, Eingabe, Flugbahn und Deck. check_crossing.py und CX01–CX08.
 

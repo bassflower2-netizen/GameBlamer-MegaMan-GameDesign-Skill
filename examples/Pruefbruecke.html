@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prüfbrücke · GameBlamer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10131f;color:#f5f4ff;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1040px,94%);margin:32px auto}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.04em;margin:8px 0}
+p{margin:6px 0 16px;color:#c6cce2}header,.bar,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small{font-size:13px;font-weight:650;letter-spacing:.04em;color:#c8cadf}
+section{padding:clamp(14px,3vw,26px);border:1px solid #393e56;background:#191e30;border-radius:14px;margin:18px 0}
+button{color:#f3f5ff;font:inherit;background:#262d43;border:1px solid #525b77;border-radius:7px;cursor:pointer;padding:7px 12px}
+button:hover{background:#37405b}button:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:3px}
+#options{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:7px;margin:15px 0}
+#options button{padding:8px 2px;font:600 16px monospace;border-bottom:3px solid #fbb570}
+#options button.good{border-bottom-color:#68ebcf}
+#options button[aria-pressed=true]{background:#e2c5ff;color:#211738;border-color:#e2c5ff}
+#result{font-size:19px;font-weight:700}canvas{width:100%;height:clamp(218px,31vw,330px);display:block;background:#101522;border-radius:8px;margin:12px 0}
+input{width:100%;accent-color:#e1acff;cursor:pointer;margin:14px 0 22px}
+nav button{flex:1;white-space:nowrap;font-size:14px}output{font:bold 20px monospace}
+footer{justify-content:flex-start;font-size:14px}.pink{color:#f8a9eb}.mint{color:#68ebcf}.amber{color:#ffbf7e}
+@media(max-width:600px){main{margin:16px auto}nav{gap:6px}nav button{font-size:13px;padding:8px}}
+</style>
+<main>
+<header><small>GAMEBLAMER / LEVELDESIGN</small><small>Synthetisches Modell · Zeit in ms</small></header>
+<h1>Prüfbrücke</h1>
+<p>Wähle einen Absprung und untersuche die Flugbahn bis zur Landung.</p>
+<section>
+<div class="bar"><strong>Absprungzeit</strong><span id="summary"></span></div>
+<div id="options"></div>
+<div id="result" aria-live="polite"></div>
+<p id="detail"></p>
+<footer><span class="pink">■ Figur mit Sicherheitsrand</span><span class="amber">▧ Scanner</span><span class="mint">▬ Förderdeck</span></footer>
+<canvas aria-label="Seitenansicht von Flugbahn, Scanner und Deck zum gewählten Zeitpunkt"></canvas>
+<div class="bar"><label for="clock">Versuchszeit</label><output id="time" for="clock"></output></div>
+<input type="range" id="clock" min="0" step="any">
+<nav aria-label="Messpunkte"></nav>
+</section>
+<p>Gestrichelte Kontur am Scanner bedeutet inaktiv. Die Darstellung endet beim geplanten Aufsetzen. Nach einem Treffer zeigt sie die hypothetische weitere Bahn. Kontakt, Warnung und Deck werden aus den Beispieldaten berechnet. Die tatsächliche UE-Bewegung muss im Spiel geprüft werden.</p>
+</main>
+<script>
+const data={"rows":[{"input_ms":320,"launch_ms":360,"phase_ms":1360,"landing_ms":840,"contact_ms":null,"blocked_by":["early_input"]},{"input_ms":400,"launch_ms":440,"phase_ms":1440,"landing_ms":920,"contact_ms":null,"blocked_by":["early_input"]},{"input_ms":440,"launch_ms":480,"phase_ms":1480,"landing_ms":960,"contact_ms":null,"blocked_by":[]},{"input_ms":480,"launch_ms":520,"phase_ms":1520,"landing_ms":1000,"contact_ms":720.0,"blocked_by":["contact"]},{"input_ms":520,"launch_ms":560,"phase_ms":1560,"landing_ms":1040,"contact_ms":720.0,"blocked_by":["contact"]},{"input_ms":560,"launch_ms":600,"phase_ms":1600,"landing_ms":1080,"contact_ms":720.0,"blocked_by":["contact"]},{"input_ms":600,"launch_ms":640,"phase_ms":1640,"landing_ms":1120,"contact_ms":739.2,"blocked_by":["contact"]},{"input_ms":640,"launch_ms":680,"phase_ms":1680,"landing_ms":1160,"contact_ms":779.2,"blocked_by":["contact"]},{"input_ms":680,"launch_ms":720,"phase_ms":1720,"landing_ms":1200,"contact_ms":null,"blocked_by":[]},{"input_ms":720,"launch_ms":760,"phase_ms":1760,"landing_ms":1240,"contact_ms":null,"blocked_by":[]},{"input_ms":760,"launch_ms":800,"phase_ms":1800,"landing_ms":1280,"contact_ms":null,"blocked_by":[]},{"input_ms":800,"launch_ms":840,"phase_ms":1840,"landing_ms":1320,"contact_ms":null,"blocked_by":[]},{"input_ms":1160,"launch_ms":1200,"phase_ms":2200,"landing_ms":1680,"contact_ms":null,"blocked_by":["deck"]}],"visible":160,"earliest":410,"jump":[[0,110,30],[120,170,105],[240,230,130],[360,290,105],[480,350,30]],"hazard":[[720,175,140],[780,175,140]],"size":[18,15],"body":[20,30],"margin":3,"deck":[[0,320],[900,500],[1200,500],[2100,320],[2400,320]],"width":80,"top":0,"period":2400,"phase":1000};
+const get=id=>document.getElementById(id),canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+const rows=data.rows,clock=get('clock'),fmt=n=>Number(n.toFixed(2)).toLocaleString('de-DE')+' ms';
+const reasons={early_input:'Eingabe vor Ablauf der Reaktionszeit',warning:'Warnung zu kurz',deck:'Deckfenster verfehlt',contact:'Kontakt mit dem Scanner'};
+let current;
+function interp(points,t){
+ if(t<=points[0][0])return points[0].slice(1);
+ for(let i=1;i<points.length;i++){
+  const a=points[i-1],b=points[i];
+  if(t<=b[0])return a.slice(1).map((v,j)=>v+(b[j+1]-v)*(t-a[0])/(b[0]-a[0]));
+ }
+ return points.at(-1).slice(1);
+}
+function draw(){
+ const t=Number(clock.value),w=canvas.clientWidth,h=canvas.clientHeight,k=window.devicePixelRatio||1;
+ get('time').textContent=fmt(t);
+ canvas.width=Math.round(w*k);canvas.height=Math.round(h*k);ctx.scale(k,k);
+ const [rx,rz]=data.body,[hx,hz]=data.size,m=data.margin;
+ const xs=data.jump.map(p=>[p[1]-rx-m,p[1]+rx+m]).concat(data.deck.map(p=>[p[1]-data.width,p[1]+data.width]),data.hazard.map(p=>[p[1]-hx,p[1]+hx])).flat();
+ const zs=data.jump.map(p=>[p[2]-rz-m,p[2]+rz+m]).concat(data.hazard.map(p=>[p[2]-hz,p[2]+hz]),[[data.top-15,data.top]]).flat();
+ const x0=Math.min(...xs),z0=Math.min(...zs),dx=Math.max(...xs)-x0,dz=Math.max(...zs)-z0;
+ const s=Math.min((w-32)/dx,(h-32)/dz),X=x=>(x-x0)*s+(w-dx*s)/2,Z=z=>h-(z-z0)*s-(h-dz*s)/2;
+ ctx.strokeStyle='#222b40';ctx.lineWidth=1;
+ for(let x=0;x<w;x+=32){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}
+ for(let y=0;y<h;y+=32){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}
+ function rect(x,z,a,b,c,fill){
+  ctx.strokeStyle=c;ctx.fillStyle=c;ctx.lineWidth=2;
+  const r=[X(x-a),Z(z+b),2*a*s,2*b*s];if(fill)ctx.fillRect(...r);else ctx.strokeRect(...r)
+ }
+ const deck=interp(data.deck,(data.phase+t)%data.period)[0];
+ rect(deck,data.top-6,data.width,6,'#68ebcf',true);
+ const [x,z]=interp(data.jump,t-current.launch_ms);
+ const [u,v]=interp(data.hazard,t),active=t>=data.hazard[0][0]&&t<=data.hazard.at(-1)[0];
+ ctx.setLineDash(active?[]:[5,4]);rect(u,v,hx,hz,'#ffb665',active);
+ ctx.setLineDash([4,5]);ctx.strokeStyle='#e2adff';ctx.beginPath();
+ data.jump.forEach((p,i)=>i?ctx.lineTo(X(p[1]),Z(p[2])):ctx.moveTo(X(p[1]),Z(p[2])));ctx.stroke();
+ rect(x,z,rx+m,rz+m,'#f8a9eb',false);ctx.setLineDash([]);rect(x,z,rx,rz,'#a85dec',true);
+ rect(x,z+rz*.36,rx*.75,rz*.14,'#ffd3f4',true);
+}
+function show(i){
+ current=rows[i];
+ [...get('options').children].forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
+ const r=current,hit=r.contact_ms;
+ get('result').textContent=r.blocked_by.map(k=>reasons[k]).join(' · ')||'Absprung im Modell möglich';
+ get('result').className=r.blocked_by.length?'amber':'mint';
+ get('detail').textContent='Eingabe bei '+fmt(r.input_ms)+' · Abheben bei '+fmt(r.launch_ms)+' · Landung bei '+fmt(r.landing_ms)+(hit===null?'':' · Erster Kontakt bei '+fmt(hit));
+ clock.max=r.landing_ms;clock.value=hit??r.landing_ms;
+ const nav=document.querySelector('nav');nav.replaceChildren();
+ for(const [name,value] of [['Erste Sicht',data.visible],['Eingabe',r.input_ms],['Absprung',r.launch_ms],['Scanbeginn',data.hazard[0][0]],['Kontakt',hit],['Landung',r.landing_ms]]){
+  if(value===null)continue;
+  const b=document.createElement('button');b.textContent=name;b.onclick=()=>{clock.value=value;draw()};nav.append(b);
+ }
+ draw();
+}
+get('summary').textContent=rows.filter(r=>!r.blocked_by.length).length+' von '+rows.length+' im Modell möglich';
+rows.forEach((r,i)=>{
+ const b=document.createElement('button'),ok=!r.blocked_by.length;
+ b.textContent=(ok?'✓ ':'× ')+r.launch_ms;
+ b.className=ok?'good':'';b.onclick=()=>show(i);get('options').append(b);
+});
+clock.oninput=draw;window.addEventListener('resize',draw);
+show(Math.max(0,rows.findIndex(r=>r.contact_ms!==null)));
+</script>
+</html>
