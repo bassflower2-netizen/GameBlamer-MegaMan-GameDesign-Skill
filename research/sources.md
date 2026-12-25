@@ -303,3 +303,8 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | ID | Quelle | Evidenz/Fundstelle |
 |---|---|---|
 | P123 | https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Game/Player/ConvertWorldLocationToScreenLoca-?lang=en-US | UE 5.9, Convert World Location To Screen Location und Player Viewport Relative |
+
+## Lebensdauer und Rückkehr (2026-12-25)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P124 | https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle | UE 5.9 Actor Lifecycle, EndPlay beim Entladen und mögliche Wiederverwendung desselben Actors mit alten Variablen |

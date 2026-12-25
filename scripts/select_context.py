@@ -57,6 +57,7 @@ MODULES = {
     "cue-visibility": ["engine/ue59-cue-visibility.md"],
     "boss-decisions": ["engine/ue59-boss-decisions.md"],
     "crossing-lab": ["engine/ue59-crossing.md"],
+    "enemy-return": ["engine/ue59-enemy-return.md"],
     "stage-portfolio": ["rules/stage-portfolio.md"],
     "playtest-lab": ["research/playtest-iteration.md", "examples/neutral-playtest.json"],
     "release-evidence": ["engine/ue59-release-evidence.md", "examples/neutral-release-evidence.json"],

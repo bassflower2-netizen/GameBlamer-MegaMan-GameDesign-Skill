@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.28.0 – 2026-12-25
+- Gegner bei Rückkehr. C++17-Beispiel EncounterSlot, Blueprint-Ablauf und RS01–RS08 für Rücklauf, alte Ladeantworten und Neustart.
+
 ## v0.27.0 – 2026-12-25
 - Offline-Ansicht der Prüfbrücke mit wählbarer Zeit, Kontakt- und Landemarken. Neuaufbau aus JSON, Abgleich und separater Chrome-Test.
 
