@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.21.0 – 2026-12-25
+- Gemeinsame Ausweichwege. Bewegte Trefferflächen über ganze X/Z-Bahnen prüfen. Beispiel mit zwei Gefahren und drei Aktionen, ER01–ER08.
+
 ## v0.20.0 – 2026-12-25
 - Gegnersteuerung für UE 5.9. C++17-Beispiel unter examples/cpp mit eigenem Compiler-Test, Blueprint-Ablauf und EI01–EI10. UE-Anbindung lokal prüfen.
 

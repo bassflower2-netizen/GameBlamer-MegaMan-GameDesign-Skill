@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "source": "synthetic_fixture",
+  "duration_ms": 1200,
+  "cue_ms": 100,
+  "response_ms": 250,
+  "player_half_cm": [15,30],
+  "margin_cm": 3,
+  "routes": [
+    {"id":"hold","decision_ms":350,"points":[[0,0,30],[350,0,30],[1200,0,30]]},
+    {"id":"jump","decision_ms":350,"points":[[0,0,30],[350,0,30],[550,0,110],[750,0,110],[950,0,30],[1200,0,30]]},
+    {"id":"back","decision_ms":350,"points":[[0,0,30],[350,0,30],[550,-100,30],[1200,-100,30]]}
+  ],
+  "threats": [
+    {"id":"low","half_cm":[10,10],"points":[[550,60,25],[750,-60,25]]},
+    {"id":"high","half_cm":[20,12],"points":[[550,0,115],[750,0,115]]}
+  ]
+}

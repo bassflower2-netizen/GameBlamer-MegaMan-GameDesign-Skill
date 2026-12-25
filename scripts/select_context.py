@@ -51,6 +51,7 @@ MODULES = {
     "research": ["research/methodology.md", "research/catalog.tsv", "research/catalog-notes.md", "research/sources.md"],
     "encounter-workshop": ["research/classic/encounter-workshop.md"],
     "enemy-implementation": ["engine/ue59-enemy-implementation.md"],
+    "encounter-routes": ["engine/ue59-encounter-routes.md"],
     "stage-portfolio": ["rules/stage-portfolio.md"],
     "playtest-lab": ["research/playtest-iteration.md", "examples/neutral-playtest.json"],
     "release-evidence": ["engine/ue59-release-evidence.md", "examples/neutral-release-evidence.json"],
