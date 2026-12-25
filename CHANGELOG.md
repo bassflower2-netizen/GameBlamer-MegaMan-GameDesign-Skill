@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.25.0 – 2026-12-25
+- Bossentscheidungen und Lerntransfer. Gemeinsame Reaktionen auf Angriffssignale und garantierten Fortschritt mit check_boss.py prüfen. BD01–BD10 im Projekt erproben.
+
 ## v0.24.0 – 2026-12-25
 - Gegner am Kamerarand. Projizierte Warnung, HUD-Verdeckung und Rücklauf mit check_cue.py und CV01–CV08 auswerten.
 

@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.24.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.25.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,7 +12,7 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.24.0: alle elf Classic-Hauptspiele vertieft; 349 synthetische Selbsttests in neunzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.25.0: alle elf Classic-Hauptspiele vertieft; 363 synthetische Selbsttests in zwanzig Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
 
@@ -27,11 +27,15 @@ Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt v
 
 Pro Arbeitsblock ein Modul laden. Der C++17-Test ist ein eigener CI-Schritt mit 45 Assertions zusätzlich zu den Python-Tests. Für die UE-Vorlage stehen Kompilierung und Spielprobe im Zielprojekt aus.
 
-## Bewegliche Plattformen und Absprungfenster (v0.23.0)
-[moving-platforms](engine/ue59-ferry.md) · Horizontale Fähre, Bewegungsbasis, bewegte Warnflächen und FM01–FM08. Kandidatenzeiten mit check_ferry.py berechnen.
+## Von der Prüfbrücke zum Boss
 
-## Gegner am Kamerarand (v0.24.0)
-[cue-visibility](engine/ue59-cue-visibility.md) · Projizierte Warnung, HUD-Verdeckung und Rücklauf mit check_cue.py und CV01–CV08 auswerten.
+| Schritt | Selektor | Prüfung im Skillordner |
+|---|---|---|
+| Absprung vom Anleger kalibrieren | [moving-platforms](engine/ue59-ferry.md) | python scripts/check_ferry.py --ferry examples/neutral-ferry.json |
+| Warnung im Spielbild kontrollieren | [cue-visibility](engine/ue59-cue-visibility.md) | python scripts/check_cue.py --cue examples/neutral-cue.json |
+| Bossentscheidungen erproben | [boss-decisions](engine/ue59-boss-decisions.md) | python scripts/check_boss.py --boss examples/neutral-boss.json |
+
+Arbeitsfolge für Glimmer ab v0.25.0. Erst die stationäre Strecke prüfen. Bei der Fähre ein Absprungfenster und zwei Randversuche auswählen. Den Gegner nach der Landung einzeln zuschalten. Eine echte Aufnahme der Warnung auswerten. Zuletzt die Bossvariante aus Grundwaffe, sichtbarer Warnung und sicherer Endposition ableiten. Die drei Beispiele prüfen unabhängige Modellannahmen. Ein Datenexport zwischen diesen Werkzeugen erfolgt nicht automatisch.
 
 ## Acht-Stage-Portfolio (v0.18.0)
 - [Portfolio-Werkzeug](rules/stage-portfolio.md): acht hypothetische originelle Raum-/Boss-Fragen und acht mögliche Reward-Verben, Lernbogen, Rollenmatrix, PF01–PF10, Boss-Formular.

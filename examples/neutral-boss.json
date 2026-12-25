@@ -1,0 +1,24 @@
+{
+ "schema":1,
+ "start":["entry","edge"],
+ "states":{
+  "entry":[
+   {"attack":"scan-left","cue":"stripe","replies":{"leave-stripe":["open"],"hold":["edge"]}},
+   {"attack":"scan-right","cue":"stripe","replies":{"leave-stripe":["open"]}},
+   {"attack":"sweep","cue":"low-bar","replies":{"jump":["open","edge"]}}
+  ],
+  "edge":[
+   {"attack":"return","cue":"open-rail","replies":{"step-in":["open"],"wait":["edge"]}}
+  ],
+  "open":[
+   {"attack":"vent","cue":"vent-open","replies":{"fire-base":["phase-two"],"wait":["entry"]}}
+  ],
+  "phase-two":[
+   {"attack":"double-scan","cue":"paired-stripes","replies":{"cross-on-clear":["final-open"]}},
+   {"attack":"short-sweep","cue":"low-bar","replies":{"jump":["final-open"]}}
+  ],
+  "final-open":[
+   {"attack":"shutdown","cue":"core-open","replies":{"fire-base":["WIN"]}}
+  ]
+ }
+}
