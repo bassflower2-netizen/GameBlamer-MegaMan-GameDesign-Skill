@@ -1,0 +1,7 @@
+{
+  "period_ms": 2400, "step_ms": 20,
+  "platform_x_cm": [[0,320],[900,500],[1200,500],[2100,320],[2400,320]],
+  "half_width_cm": 80, "radius_cm": 20, "margin_cm": 10,
+  "foot_x_cm": [340,360], "flight_ms": [440,520],
+  "arrival_error_ms": 40, "min_window_ms": 220
+}

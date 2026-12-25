@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.23.0 – 2026-12-25
+- Bewegliche Plattformen und Absprungfenster. Horizontale Fähre, Bewegungsbasis, bewegte Warnflächen und FM01–FM08. Kandidatenzeiten mit check_ferry.py berechnen.
+
 ## v0.22.0 – 2026-12-25
 - Abgleich der UE-Kollisionsboxen. Blueprint-Aufruf über C++-Vorlage in examples/ue59 und Python-Vergleich mit dem Layout. BX01–BX08 lokal in UE prüfen.
 

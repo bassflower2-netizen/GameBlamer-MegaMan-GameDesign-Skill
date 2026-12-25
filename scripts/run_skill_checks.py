@@ -14,12 +14,14 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SUITES = (
+    "check_ferry",
     "check_progression", "check_camera_contract", "check_shooter_contract",
     "check_ue_test_log", "check_balance_contract", "check_art_manifest",
     "prepare_context", "check_motion_trace", "check_campaign", "check_combat_trace",
     "check_stage_boxes", "check_encounter_routes", "check_layout", "check_visual_palette", "check_release_evidence", "analyze_playtest",
 )
 FIXTURES = (
+    ("check_ferry.py", "--ferry", "examples/neutral-ferry.json"),
     ("check_stage_boxes.py", "--layout", "examples/neutral-layout.json", "--snapshot", "examples/neutral-boxes.json"),
     ("check_encounter_routes.py", "--scene", "examples/neutral-encounter.json"),
     ("check_shooter_contract.py", "--stage", "examples/neutral-shooter-stage.json"),

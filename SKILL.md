@@ -3,7 +3,7 @@ name: gameblamer-megaman-gamedesign
 description: Analysiere Mega Man und Rockman über alle Spielreihen hinweg; nutze belegte Designprinzipien für originelle 2D-, 2.5D- und 3D-Action-Plattformspiele, insbesondere mit Qwen und Unreal Engine. Verwenden für Forschung, Mechanikentwurf, Bossdesign, Leveldesign, Balancing, Tests und autonome Implementierung.
 ---
 
-# GameBlamer MegaMan GameDesign Skill – v0.22.0
+# GameBlamer MegaMan GameDesign Skill – v0.23.0
 
 ## Verbindlicher Auftrag
 Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Unterscheide Beobachtung, Interpretation, Hypothese und eigene Designentscheidung. Entwickle ein eigenständiges Spiel mit selbst entworfenen Figuren, Welten, Levels, Bossen, Benutzeroberfläche, Story, Code und audiovisuellen Assets. Reproduziere keine konkreten bestehenden Spiele, Levels, Figuren, Grafiken, Musik oder Dialoge. Verwende keine extrahierten Assets, ROMs oder dekompilierten Quellcodes.
@@ -65,6 +65,7 @@ Untersuche die Reihe als Designreferenz, nicht als Bauplan zum Kopieren. Untersc
 | Gegnersteuerung für UE 5.9 (enemy-implementation) | engine/ue59-enemy-implementation.md |
 | Gemeinsame Ausweichwege (encounter-routes) | engine/ue59-encounter-routes.md |
 | Abgleich der UE-Kollisionsboxen (stage-box-probe) | engine/ue59-stage-box-probe.md |
+| Bewegliche Plattformen und Absprungfenster (moving-platforms) | engine/ue59-ferry.md |
 | Acht-Stage-Portfolio / originelle Boss- und Verbvielfalt | rules/stage-portfolio.md |
 | Level / Progression / Schwierigkeit | rules/levels-progression.md |
 | Kampagnenlogik / Save / Missionswahl | engine/ue59-campaign-save.md |

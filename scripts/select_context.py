@@ -53,6 +53,7 @@ MODULES = {
     "enemy-implementation": ["engine/ue59-enemy-implementation.md"],
     "encounter-routes": ["engine/ue59-encounter-routes.md"],
     "stage-box-probe": ["engine/ue59-stage-box-probe.md"],
+    "moving-platforms": ["engine/ue59-ferry.md"],
     "stage-portfolio": ["rules/stage-portfolio.md"],
     "playtest-lab": ["research/playtest-iteration.md", "examples/neutral-playtest.json"],
     "release-evidence": ["engine/ue59-release-evidence.md", "examples/neutral-release-evidence.json"],

@@ -292,3 +292,9 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P118 | https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Components/Box/GetScaledBoxExtent | UE 5.9, Box-Ausdehnung einschließlich Komponentenskalierung |
 | P119 | https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Collision/GetCollisionResponsetoChannel | UE 5.9, Kollisionsantwort einer PrimitiveComponent für einen Kanal |
 | P120 | https://dev.epicgames.com/documentation/unreal-engine/BlueprintAPI/Collision/GetCollisionEnabled | UE 5.9, aktiver Kollisionsmodus einer Komponente |
+
+## Bewegte Plattformen (2026-12-25)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P121 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UCharacterMovementComponent/GetImpartedMovementBaseVelocity | CMC, übertragene Basisgeschwindigkeit beim Absprung, abgerufene Fassung 5.8, lokal gegen 5.9 prüfen |
+| P122 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/GameFramework/AActor/SetActorLocation?application_version=5.5 | Sweep der Root-Komponente, ältere API-Dokumentation 5.5, Verhalten im lokalen 5.9-Projekt verifizieren |
