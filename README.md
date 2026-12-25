@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.19.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.20.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,12 +12,15 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.19.0: alle elf Classic-Hauptspiele vertieft; 285 synthetische Selbsttests in fünfzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 202 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.20.0: alle elf Classic-Hauptspiele vertieft; 285 synthetische Selbsttests in fünfzehn Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 204 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
 
 ## Classic-Werkstatt für Level und Gegner (v0.19.0)
 [encounter-workshop](research/classic/encounter-workshop.md) · Eigene Prüfbrücke, fünf Gegnerrollen, zwei Varianten für die Landung und EW01–EW08. Erst A bis C erproben.
+
+## Gegnersteuerung für UE 5.9 (v0.20.0)
+[enemy-implementation](engine/ue59-enemy-implementation.md) · C++17-Beispiel unter examples/cpp mit eigenem Compiler-Test, Blueprint-Ablauf und EI01–EI10. UE-Anbindung lokal prüfen.
 
 ## Acht-Stage-Portfolio (v0.18.0)
 - [Portfolio-Werkzeug](rules/stage-portfolio.md): acht hypothetische originelle Raum-/Boss-Fragen und acht mögliche Reward-Verben, Lernbogen, Rollenmatrix, PF01–PF10, Boss-Formular.

@@ -13,3 +13,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/run_skill_checks.py
+      - run: g++ -std=c++17 -Wall -Wextra -Werror -pedantic examples/cpp/TestAttackWindow.cpp -o /tmp/attack-window && /tmp/attack-window

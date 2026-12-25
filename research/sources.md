@@ -279,3 +279,9 @@ D26 ist ein publizierter Designbericht mit Entwicklerperspektive; P76–P88 sind
 | P113 | https://dev.epicgames.com/documentation/unreal-engine/file-logging-analytics-provider-for-unreal-engine | Datei-Provider als Entwicklungswerkzeug, wachsender Speicher bei Release-Nutzung |
 | P114 | https://dev.epicgames.com/documentation/unreal-engine/using-the-gameplay-debugger-in-unreal-engine | Gameplay Debugger, Laufzeitzustand und Kategorien |
 | P115 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/FEngineAnalytics | Editor-Telemetriesingleton ausschließlich für Epic; eigene Game-Provider getrennt |
+
+## Gegnersteuerung und Abfragen (2026-12-25)
+| ID | Quelle | Evidenz/Fundstelle |
+|---|---|---|
+| P116 | https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UKismetSystemLibrary/SphereTraceMulti | UE 5.9, Sweep bis einschließlich erstem blockierendem Treffer |
+| P117 | https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Utilities/Time/ClearandInvalidateTimerbyHandle | UE 5.9, Timer per Handle beenden und Handle invalidieren |

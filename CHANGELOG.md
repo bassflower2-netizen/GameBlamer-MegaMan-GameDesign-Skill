@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.20.0 – 2026-12-25
+- Gegnersteuerung für UE 5.9. C++17-Beispiel unter examples/cpp mit eigenem Compiler-Test, Blueprint-Ablauf und EI01–EI10. UE-Anbindung lokal prüfen.
+
 ## v0.19.0 – 2026-12-25
 - Classic-Werkstatt für Level und Gegner. Eigene Prüfbrücke, fünf Gegnerrollen, zwei Varianten für die Landung und EW01–EW08. Erst A bis C erproben.
 
