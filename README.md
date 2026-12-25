@@ -1,6 +1,6 @@
 # GameBlamer-MegaMan-GameDesign-Skill
 
-Version **0.25.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
+Version **0.26.0** · Forschungsgrundlage für Dennis / GameBlamer und lokale KI-Agenten (Qwen via LM Studio / Glimmer in Bionic).
 
 Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematisch erforschen und überprüfbare Prinzipien für ein eigenes, visuell und inhaltlich eigenständiges Action-Spiel gewinnen. Keine Kopie und kein offizielles Capcom-Projekt.
 
@@ -12,7 +12,7 @@ Ziel: die Designentscheidungen der gesamten Mega-Man-/Rockman-Familie systematis
 - Komplett prüfen: `python scripts/run_skill_checks.py`; Struktur allein: `python scripts/validate.py`; Modulauswahl z. B. `python scripts/select_context.py classic movement boss qa`.
 
 ## Stand
-Aktuell v0.25.0: alle elf Classic-Hauptspiele vertieft; 363 synthetische Selbsttests in zwanzig Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
+Aktuell v0.26.0: alle elf Classic-Hauptspiele vertieft; 379 synthetische Selbsttests in einundzwanzig Prüfsuiten plus Kontextselektor, Struktur-/Datenprüfungen und Engine-/Hardware-Abnahmeprotokolle. Keine realen Engine- oder Modellläufe. 210 katalogisierte Quellenzeilen (Hersteller, Entwicklerberichte, Sekundärquellen und technische Dokumentation); nicht alle Volltexte gelesen.
 
 Historischer Meilenstein v0.4.0 behält alle elf Classic-Analysen und ergänzt vertiefte Side-Shooter-Produktionsforschung, 24 neue Produktionsregeln, 24 UE5.9-Abnahmefälle, ein neutrales Stage-Datenmodell, 23 synthetische Shooter-Selbsttests sowie getrennte technische Handbücher. Katalog: 124 Einträge, 11 researched, 35 preliminary, 78 queued, 0 verified. Kein eigener Spieltest und keine empirischen Physikmessungen. Katalog und regionale Fassungen noch nicht vollständig abgeglichen. Arbeitsstand pro Titel: queued (inventarisiert), preliminary (qualitative Ersthypothese), researched (vertiefte dokumentengestützte Analyse ohne empirische Spielmessung), verified (quellengeprüft mit eigener Analyse und ausgeführtem Prüfprotokoll).
 
@@ -35,7 +35,10 @@ Pro Arbeitsblock ein Modul laden. Der C++17-Test ist ein eigener CI-Schritt mit 
 | Warnung im Spielbild kontrollieren | [cue-visibility](engine/ue59-cue-visibility.md) | python scripts/check_cue.py --cue examples/neutral-cue.json |
 | Bossentscheidungen erproben | [boss-decisions](engine/ue59-boss-decisions.md) | python scripts/check_boss.py --boss examples/neutral-boss.json |
 
-Arbeitsfolge für Glimmer ab v0.25.0. Erst die stationäre Strecke prüfen. Bei der Fähre ein Absprungfenster und zwei Randversuche auswählen. Den Gegner nach der Landung einzeln zuschalten. Eine echte Aufnahme der Warnung auswerten. Zuletzt die Bossvariante aus Grundwaffe, sichtbarer Warnung und sicherer Endposition ableiten. Die drei Beispiele prüfen unabhängige Modellannahmen. Ein Datenexport zwischen diesen Werkzeugen erfolgt nicht automatisch.
+Arbeitsfolge für Glimmer ab v0.25.0. Erst die stationäre Strecke prüfen. Bei der Fähre ein Absprungfenster und zwei Randversuche auswählen. Den Gegner nach der Landung einzeln zuschalten. Eine echte Aufnahme der Warnung auswerten. Zuletzt die Bossvariante aus Grundwaffe, sichtbarer Warnung und sicherer Endposition ableiten. Die drei Beispiele prüfen unabhängige Modellannahmen. Für die kombinierte Plattformprobe ab v0.26.0 crossing-lab wählen. Der Bossgraph bleibt eine eigene Prüfung.
+
+## Gemeinsamer Levelversuch (v0.26.0)
+[crossing-lab](engine/ue59-crossing.md) · Prüfbrücke mit einer Uhr für Warnung, Eingabe, Flugbahn und Deck. check_crossing.py und CX01–CX08.
 
 ## Acht-Stage-Portfolio (v0.18.0)
 - [Portfolio-Werkzeug](rules/stage-portfolio.md): acht hypothetische originelle Raum-/Boss-Fragen und acht mögliche Reward-Verben, Lernbogen, Rollenmatrix, PF01–PF10, Boss-Formular.

@@ -14,6 +14,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SUITES = (
+    "check_crossing",
     "check_boss",
     "check_cue",
     "check_ferry",
@@ -23,6 +24,7 @@ SUITES = (
     "check_stage_boxes", "check_encounter_routes", "check_layout", "check_visual_palette", "check_release_evidence", "analyze_playtest",
 )
 FIXTURES = (
+    ("check_crossing.py", "--crossing", "examples/neutral-crossing.json"),
     ("check_boss.py", "--boss", "examples/neutral-boss.json"),
     ("check_cue.py", "--cue", "examples/neutral-cue.json"),
     ("check_ferry.py", "--ferry", "examples/neutral-ferry.json"),

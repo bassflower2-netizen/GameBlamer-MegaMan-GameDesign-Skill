@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.26.0 – 2026-12-25
+- Gemeinsamer Levelversuch. Prüfbrücke mit einer Uhr für Warnung, Eingabe, Flugbahn und Deck. check_crossing.py und CX01–CX08.
+
 ## v0.25.0 – 2026-12-25
 - Bossentscheidungen und Lerntransfer. Gemeinsame Reaktionen auf Angriffssignale und garantierten Fortschritt mit check_boss.py prüfen. BD01–BD10 im Projekt erproben.
 
